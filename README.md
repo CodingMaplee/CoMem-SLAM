@@ -2,6 +2,14 @@
 
 CoMem-Fine registers a current LiDAR submap to a fixed map reference. CoMem-Fine A1 fuses up to three earlier submaps. CoMem-Fine A2 additionally calibrates fine matching scores. All three methods in the core comparison share the HOTFLoc++ encoder, original Top-20 retrieval and MSGV reference selection.
 
+## 3D registration examples
+
+![Oblique views of the same reference map and current LiDAR submap under HOTFLoc++, A1 and A2, in CS-Karawatha, Riverside and DCC](results/registration-gallery/highlights.webp)
+
+Blue-gray points are the reference map. Orange points show the current submap at the predicted pose. Each row uses the same input points, camera and scale across methods. Numbers above the panels show translation and rotation error. A1 and A2 both recover the CS-Karawatha example. In the Riverside and DCC examples, A2 is the only method to meet the registration success threshold.
+
+[All 12 examples from the paper and case metadata](results/registration-gallery/README.md)
+
 ![Paired registration gains](results/paired-registration-gains.png)
 
 ## 1. Audit the reported results with Python 3
