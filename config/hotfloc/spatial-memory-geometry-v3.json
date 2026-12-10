@@ -1,0 +1,22 @@
+{
+  "name": "Expanded real Samford geometry supervision v3",
+  "output": "/output/hotfloc/spatial-memory-geometry-v3",
+  "model": {"dim": 128, "num_heads": 4, "hidden_dim": 256, "initial_spatial_scale_m": 5.0, "residual_bound": 0.1},
+  "architecture": "Unchanged frozen SpatialTemporalMemoryV2; feature-only injection before original GeoTransformer",
+  "seed": 42,
+  "updates": 200,
+  "accumulate": 2,
+  "evaluate_every": 20,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "objectives": ["circle", "geometry"],
+  "modes": ["memory", "current-only"],
+  "geometry_loss": {"circle_weight": 0.1, "cost_weight": 0.25, "distance_cap_m": 20.0},
+  "sampling_weights": {"registration_failure_with_support": 4, "precision_hard": 2, "strict_success": 1},
+  "training_order": "Seeded weighted permutation without replacement each epoch; same exact sample order for all four arms",
+  "data": "All 352 train and208 validation queries from original spatially isolated supports; all use original current MSGV reference, including failures. No successful-reference substitution and no synthetic inputs.",
+  "zero_support_policy": "Keep in natural registration evaluation and data audit; cannot train a local coarse matcher to invent overlap; exclude from both objective loss denominators, explicitly report counts",
+  "selection": "Minimum natural validation objective including step0; also report fixed last200. Registration metrics never select weights.",
+  "limits": "Geometric patch-selection surrogate, not end-to-end final pose training. Same original normalization, fine features, current geometry and five-step solver. Inspected Samford development; no untouched-scene claim. All old sources/results remain unchanged."
+}

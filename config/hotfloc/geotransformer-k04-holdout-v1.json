@@ -1,0 +1,18 @@
+{
+  "output": "/output/hotfloc/geotransformer-k04-holdout-v1",
+  "dataset": "/datasets/hotfloc/geotransformer-k04-holdout-v1",
+  "forest": "Karawatha",
+  "ground_run": "K-04",
+  "aerial_run": "2024_07_10_aerial_sample10m",
+  "polygon_rule": "Official Karawatha test polygon with smallest minimum easting; choose from metadata only, never from outcomes.",
+  "query_boundary_margin_m": 35.0,
+  "gallery_boundary_buffer_m": 40.0,
+  "history_row_offsets": [-12, -8, -4, 0],
+  "maximum_selected_gap_seconds": 3.0,
+  "query_min_spacing_m": 10.0,
+  "maximum_queries": 48,
+  "sampling_seed": 20261019,
+  "maximum_payload_bytes": 3221225472,
+  "models": "The frozen Samford-trained memory/current-only checkpoints for seeds42,43,44 and each independently trained temporal-off checkpoint; include original baseline, untrained history, and same-weight repeat-current controls.",
+  "scope": "Prospective new-recording/new-region evaluation for the current memory method. Karawatha is a published backbone training forest, not an unseen-place generalization claim. No K-04 point clouds or outcomes used for selection. A local fixed aerial region is a reduced gallery and must not be called the full official benchmark. Never select a checkpoint or tune parameters on this test."
+}

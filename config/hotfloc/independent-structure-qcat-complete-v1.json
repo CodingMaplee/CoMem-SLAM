@@ -1,0 +1,12 @@
+{
+  "output": "/output/hotfloc/independent-structure-qcat-complete-v1",
+  "frozen_experiment": "/output/hotfloc/independent-structure-branch-v1",
+  "scene": "qcat",
+  "queries": 753,
+  "initialization_seed": 42,
+  "selected_updates": {"memory": 150, "repeat-current": 0},
+  "methods": ["memory-nonlearning", "memory-learned", "repeat-current-nonlearning", "repeat-current-learned"],
+  "authorization": "2026-10-28 user explicitly selected: 保留反例、冻结模型，补齐QCAT全部对照（推荐）. Complete the already planned 753 QCAT queries for all four frozen controls. Record and count every severe error; do not stop this frozen evaluation again on registration failures.",
+  "scope": "Evaluation only. No new training, checkpoint selection, sampling changes, model/solver changes, active profile replacement, Git commit or push. Preserve the old STOPPED.json and partial results. Recompute all queries and compare the complete old 247-query prefix exactly.",
+  "metrics": {"main": "RTE < 2m and RRE < 5deg", "strict": "RTE < 1m and RRE < 2deg", "new_severe": "original main success and new RTE > 10m"}
+}

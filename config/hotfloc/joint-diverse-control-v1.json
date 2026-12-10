@@ -1,0 +1,10 @@
+{
+  "output": "/output/hotfloc/joint-diverse-control-v1",
+  "parent": "/output/hotfloc/geotransformer-full-controls-v2",
+  "scenes": ["samford", "qcat", "k04"],
+  "budgets": [3, 6],
+  "diversity_translation_m": 1.0,
+  "diversity_rotation_deg": 5.0,
+  "rule": "Rank every captured original LGR local pose using the unchanged joint frame-balanced correspondence consensus, before refinement. Ties use native votes then slot/index. Compare top3/top6 with and without pose suppression against original-current/native-history and already chosen poses. Two poses share a suppressed basin only if both translation difference<1m and rotation difference<5deg. No truth, learned head, success label or inserted reference. Underfilled distinct-pose budgets are logged, never padded. All original candidates and evidence remain unchanged.",
+  "scope": "Stronger nonlearned development control on all984 previously inspected queries, introduced after top-native-vote controls. No new independent test. Untrained input is deterministic and reused once after checking identity across all three archived runs; compare it to all three memory seeds without multiplying the query denominator. Charge joint local-pool scoring and suppression cost separately; historical matching itself is still needed. Do not silently replace the primary method based on these outcomes."
+}

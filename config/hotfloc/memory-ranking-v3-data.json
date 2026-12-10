@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "Karawatha K-03 fixed regional galleries, first mining batch",
+  "seed": 73,
+  "train_windows": 16,
+  "validation_windows": 10,
+  "query_min_spacing_m": 10.0,
+  "query_map_margin_m": 30.0,
+  "prior_training_guard_m": 120.0,
+  "prior_validation_query_guard_m": 25.0,
+  "minimum_split_centre_separation_m": 100.0,
+  "history_offsets": [-12, -8, -4, 0],
+  "maximum_history_gap_seconds": 3.0,
+  "regions_xy": {
+    "train": [506280.0, 6943260.0, 506780.0, 6943400.0],
+    "validation": [506780.0, 6942900.0, 506960.0, 6943120.0]
+  },
+  "gallery_policy": "All official aerial tiles with centres in the fixed split rectangle, outside official test polygons plus 30 m; validation also excludes the fixed 120 m buffer around all prior training centres; no query-dependent reference selection",
+  "scope": "New-module spatial holdout in baseline pretraining geography; same physical K-03 recording; 10 m spaced windows are correlated and not independent runs",
+  "expansion_policy": "Report every completed batch including zero recovery. If supply is insufficient, add a complete predeclared region or recording and rerun the original baseline for its fixed gallery. Do not append only baseline failures to the natural validation set."
+}

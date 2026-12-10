@@ -1,0 +1,16 @@
+{
+  "output": "/output/hotfloc/geotransformer-retained-hypotheses-v1",
+  "parent": "/output/hotfloc/geotransformer-memory-v1",
+  "repeat": "/output/hotfloc/geotransformer-memory-repeat-v2",
+  "parent_no_temporal": "/output/hotfloc/geotransformer-memory-v1-no-temporal-training",
+  "k04": "/output/hotfloc/geotransformer-k04-holdout-v1",
+  "seeds": [42, 43, 44],
+  "scenes": ["samford", "qcat", "k04"],
+  "arms": ["memory", "inference-temporal-off", "trained-temporal-off"],
+  "retained": "All available unrefined history-0/history-1/history-2 estimates from the fixed untrained-history branch, composed with the same predicted H->current transforms. Retain every past slot, never select by quality, truth, baseline success or history certificate.",
+  "fusion": "Keep every original current and learned-history candidate. Add each retained initial pose and its five-step refinement on only the unchanged arm-specific current+history correspondences. Preserve original frame masses, exact pair deduplication, acceptance radius, score, tie rule and refinements. No retained-pose correspondences or additional evidence mass.",
+  "controls": "The same retained original-history initial poses are given to memory, same-weight inference-temporal-off and independently-trained-temporal-off. Check all original five-step predictions reproduce before adding any initial pose. Untrained-history already includes these exact initial poses and is retained as the unchanged strong control.",
+  "selection": "All984 already-evaluated natural queries: Samford208, QCAT753 and K04 pilot23, all three frozen training seeds. No case selection or new checkpoint selection. This follow-up is motivated by the six post-hoc switch cases and is development validation, never a new blind test.",
+  "stopping": "Stop the complete batch at the first new memory result changing an original-baseline success into translation error above10m. Preserve the completed chronological prefix and ask the user before continuation.",
+  "scope": "Frozen numerical network, no training, downloads, encoder changes, gates or external odometry. The additional original-history matching requires extra runtime; retaining its cached estimates here does not make that deployment cost free. Do not attribute solver initial-pose gains to neural attention."
+}

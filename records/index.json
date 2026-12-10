@@ -1,0 +1,50 @@
+{
+  "cs-karawatha": {
+    "all": 9549,
+    "eligible": 9549,
+    "sequences": 4,
+    "archived_inputs_digest": "6f43ed24929effddb463011e3f434084b861c804f1199529046dc5e6da9e943c"
+  },
+  "cs-venman": {
+    "all": 6398,
+    "eligible": 6398,
+    "sequences": 4,
+    "archived_inputs_digest": "beb86d886822f30d226861f5d6f336c4725fb624a3b2d9a1b319705f65918f73"
+  },
+  "qcat": {
+    "all": 753,
+    "eligible": 753,
+    "sequences": 1,
+    "archived_inputs_digest": "2156e758a7e4b65a92eee424d0b5d282b5bcf81fd08731fab8c76b7101ac4025"
+  },
+  "samford": {
+    "all": 1309,
+    "eligible": 1309,
+    "sequences": 1,
+    "archived_inputs_digest": "8280b5f3323cf8c180f6ea27ef8cf36b611605b8aa7f44d17e126cd314545111"
+  },
+  "riverside": {
+    "all": 470,
+    "eligible": 465,
+    "sequences": 1,
+    "archived_inputs_digest": "9f918d87f4df8109311fd555fa43db3309bf949f8d62491eebf96c2de4f733dd"
+  },
+  "dcc": {
+    "all": 307,
+    "eligible": 307,
+    "sequences": 1,
+    "archived_inputs_digest": "b3da29ab6d83e8e08ec5ac675e70977692fed291053fdb5f76c73746839cfc70"
+  },
+  "wild-karawatha": {
+    "all": 28926,
+    "eligible": 24442,
+    "sequences": 12,
+    "archived_inputs_digest": "fe9b60f9f1955f34064e3d8a1d6e7d8703e499105ca5b9c3d8ec49c6a344846b"
+  },
+  "wild-venman": {
+    "all": 19185,
+    "eligible": 18803,
+    "sequences": 12,
+    "archived_inputs_digest": "34d2a9c2413d85735f5c9a9f85ff160a5dc67c248b7d975c3baf6b55fbc7dc9c"
+  }
+}

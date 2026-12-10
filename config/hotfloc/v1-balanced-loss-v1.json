@@ -1,0 +1,20 @@
+{
+  "output": "/output/hotfloc/v1-balanced-loss-v1",
+  "parent": "/output/hotfloc/geotransformer-memory-v1",
+  "seed": 42,
+  "arms": ["memory-original", "memory-balanced", "current-original", "current-balanced"],
+  "updates": 200,
+  "accumulate": 2,
+  "evaluate_every": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "coarse_loss_weight": 0.1,
+  "initialization": "Original V1 initialization for this seed; retrain matched original-loss controls, rather than comparing further training against a frozen old checkpoint. All four arms share their initial state and query/history-slot draws.",
+  "fine_objective": "Mean true-pair NLL and mean unmatched/dustbin NLL receive equal group weights when both exist. Keep negative-only observations. A fixed per-representation scale, calibrated from train-only step0 means, matches initial original fine loss magnitude. Coarse weight unchanged.",
+  "selection": "At steps0/50/100/150/200 rank actual registration on all208 Samford validation queries: fewer new >10m errors, more <2m/5deg successes, more <1m/2deg strict successes, smaller mean RTE then RRE on the fixed original-success set; ties retain earlier step. All arms use this same selector. QCAT and spatial test do not select checkpoints.",
+  "inference": "Unchanged old V1 per-history matching, up to3 histories,128 coarse/2048fine/64pairs per history, original current branch and fixed Top20/MSGV reference. Same original solver with all untrained-history initial poses retained for every arm, including current-only controls. No structural selection prototype.",
+  "evaluation": ["samford-validation-208", "samford-spatial-test-250", "qcat-development-753"],
+  "stopping": "Pause batch on any newly computed arm changing an original-success query to RTE>10m. Preserve completed outputs, including counterexamples; do not continue training or expand evaluation automatically.",
+  "scope": "Previously inspected development data; spatial-test query/history sources are disjoint from old V1 training and validation. Not a blind test. Seed42 is a bounded first experiment; additional seeds or full benchmarks depend on its actual registration results. No new downloads; no active model replacement; no git commit/push."
+}

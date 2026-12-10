@@ -1,0 +1,12 @@
+{
+  "output": "/output/hotfloc/v1-local-detail-correction-v1",
+  "prior": "/output/hotfloc/v1-local-detail-v1",
+  "scenes": ["samford", "qcat"],
+  "arms": ["cross", "within", "zero"],
+  "scope": "Frozen old200-step weights only. Actually compute complete formal V1, then independently compute each local-detail branch and append V1 final pose unchanged. No refinement from the appended pose, no added correspondence mass, unchanged score and old candidate order. Fixed original Top20 and MSGV reference; original split and every query retained.",
+  "control": "Cross and within have equal trained parameter count/budget. Zero is the same initialized but untrained detail layer and a real second OT/LGR/fusion pass: an additional-compute V1 removal control. Each receiving branch plus a complete V1 branch executes the same point/patch/refinement budgets; time is measured rather than claiming identical wall time. Zero is not a new independent nonlearning-history algorithm.",
+  "stop": "Any newly evaluated final RTE>10m on an original-current or formal-V1 successful query: save partial and stop before further training or expansion. Models, original results and active profile remain frozen. No Git commit/push.",
+  "training": false,
+  "git_commit_or_push": false,
+  "active_backend_replaced": false
+}

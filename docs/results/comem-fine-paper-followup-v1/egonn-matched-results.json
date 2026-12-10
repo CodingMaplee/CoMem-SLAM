@@ -1,0 +1,134 @@
+{
+  "qcat": {
+    "egonn": {
+      "n": 753,
+      "main": 432,
+      "strict": 297,
+      "rejected": 0,
+      "median_rte": 0.7913993611190009,
+      "median_rre": 2.8978241387103587
+    },
+    "matched": {
+      "baseline": {
+        "main": 670,
+        "strict": 633
+      },
+      "memory-42": {
+        "main": 698,
+        "strict": 679
+      },
+      "absolute-42": {
+        "main": 701,
+        "strict": 682
+      },
+      "kiss": {
+        "main": 0,
+        "strict": 0
+      },
+      "cast": {
+        "main": 30,
+        "strict": 26
+      }
+    },
+    "no_ransac_inliers": 0
+  },
+  "samford": {
+    "egonn": {
+      "n": 1309,
+      "main": 1145,
+      "strict": 150,
+      "rejected": 0,
+      "median_rte": 1.2012159167057768,
+      "median_rre": 1.50592097285763
+    },
+    "matched": {
+      "baseline": {
+        "main": 1231,
+        "strict": 312
+      },
+      "memory-42": {
+        "main": 1241,
+        "strict": 323
+      },
+      "absolute-42": {
+        "main": 1242,
+        "strict": 323
+      },
+      "kiss": {
+        "main": 0,
+        "strict": 0
+      },
+      "cast": {
+        "main": 111,
+        "strict": 9
+      }
+    },
+    "no_ransac_inliers": 0
+  },
+  "cs-karawatha-local": {
+    "egonn": {
+      "n": 588,
+      "main": 158,
+      "strict": 46,
+      "rejected": 0,
+      "median_rte": 5.127725569749412,
+      "median_rre": 24.28710399475753
+    },
+    "matched": {
+      "baseline": {
+        "main": 372,
+        "strict": 207
+      },
+      "memory-42": {
+        "main": 383,
+        "strict": 213
+      },
+      "absolute-42": {
+        "main": 384,
+        "strict": 213
+      },
+      "kiss": {
+        "main": 0,
+        "strict": 0
+      },
+      "cast": {
+        "main": 0,
+        "strict": 0
+      }
+    },
+    "no_ransac_inliers": 0
+  },
+  "cs-venman-local": {
+    "egonn": {
+      "n": 75,
+      "main": 10,
+      "strict": 4,
+      "rejected": 0,
+      "median_rte": 10.117793381073499,
+      "median_rre": 84.93046919898023
+    },
+    "matched": {
+      "baseline": {
+        "main": 70,
+        "strict": 61
+      },
+      "memory-42": {
+        "main": 71,
+        "strict": 68
+      },
+      "absolute-42": {
+        "main": 71,
+        "strict": 70
+      },
+      "kiss": {
+        "main": 0,
+        "strict": 0
+      },
+      "cast": {
+        "main": 0,
+        "strict": 0
+      }
+    },
+    "no_ransac_inliers": 0
+  }
+}

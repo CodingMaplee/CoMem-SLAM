@@ -1,0 +1,23 @@
+{
+  "output": "/output/hotfloc/final-memory-selector-v1",
+  "parent": "/output/hotfloc/memory-retriever-v1",
+  "geometry": "/output/hotfloc/retrieval-geometry-supervision-v1",
+  "multiscene": "/output/hotfloc/retrieval-multiscene-dev-v1",
+  "conditions": ["train", "validation", "natural-k03", "natural-crossrun", "natural-venman"],
+  "evidence_shards": 2,
+  "top_k": 20,
+  "model": {"dim": 256, "hidden_dim": 64, "spectral_dim": 896, "spatial_dim": 3, "residual_bound": 4.0},
+  "seeds": [42, 43, 44],
+  "modes": ["memory", "current-only"],
+  "updates": 200,
+  "evaluate_every": 20,
+  "batch_size": 16,
+  "hard_queries_per_batch": 8,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "loss": {"distillation_weight": 0.05, "residual_weight": 0.001},
+  "checkpoint_selection": "Earliest minimum of full Samford208 validation composite objective, including step0. Ranking component averages informative positive/negative pools only. Legacy forests and the47-case pilot do not select weights, seeds, bounds or hyperparameters.",
+  "scope": "Fixed original descriptor Top20, original completeCPU MSGV evidence, original current-only GeoTransformer/LGR. Only the final residual selector is trained. No encoder or retrieval-head training, external odometry, GT inference input, data download, QCAT, Samford250 test or V04. Read raw896-dimensional spectral vectors,3 spatial consistency scores and current/reference/history global descriptors. Memory is at most3 past observations, not persistent memory. Prior node-based rankingV5 already used MSGV+memory with actual success labels; this pilot adds explicit multi-scale MSGV evidence and reference-conditioned temporal reading on Samford352/208, not a claim of a new idea by renaming.",
+  "stopping": "Train all six200-update controls. During validation scoring, if a best-selected real-history memory arm turns an original success into an over10m failure, finish that natural query's controls then stop downstream evaluation and ask. Otherwise evaluate the frozen47-case development pilot, original failures first; stop after a natural query if a real-history memory arm introduces an over10m failure. Do not retrain to hide a regression. Continue from47 to the remaining205 development queries only if all three memory arms strictly improve the main count and none loses an original main success; always report current-only and same-weight repeated-current controls."
+}

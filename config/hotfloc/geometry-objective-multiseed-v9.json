@@ -1,0 +1,10 @@
+{
+  "output": "/output/hotfloc/geometry-objective-multiseed-v9",
+  "expanded_parent": "/output/hotfloc/absolute-expanded-v7",
+  "control_parent": "/output/hotfloc/relative-expanded-controls-v8",
+  "network_seeds": [43, 44],
+  "observation_seed": 42,
+  "arms": ["absolute-within", "relative-within", "calibration-within"],
+  "fixed_weights": {"absolute": 7.812731213358732, "relative": 1.1211852045533361, "calibration": 0.0},
+  "scope": "V7/V8 within-observation objective replication. Only added6788-parameter head initialization changes43/44; frozen encoder/V1, data462/validation961, source proposals1024x4, context sampling42,512 draws/targets,256 updates,optimizer,coefficients fixed from seed42,teacher,Top20/MSGV,solver and checkpoints0/128/256 remain exact. Seed42 results reused transparently from sealed V7/V8. No cross-context rerun, no new data/downloads, no active replacement or Git commit/push. Stop cohort on any new final>10m on original-current/formal-V1 success."
+}

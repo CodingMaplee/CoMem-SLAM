@@ -1,0 +1,23 @@
+{
+  "name": "Complete structural-memory pilot controls: native previous V1 and same-architecture current-only training",
+  "output": "/output/hotfloc/structural-memory-controls-v2",
+  "parent": "/output/hotfloc/structural-memory-v1",
+  "seed": 42,
+  "updates": 200,
+  "evaluate_every": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "current_control": "Same StructuralGeoTransformer and103393 trainable parameters. Read/write current-only voxel subgroups, not fake past observations. Age=0, independent observation count=1. Current/reference input only, no historical positions, identities, features or relative motion.",
+  "matching_budget": "Same maximum128source coarse/1024fine points, reference128/2048,64coarse proposals,5refinement steps. Construct current features independently of historical point counts. Record unavoidable sparse training shortfalls rather than padding fabricated points; evaluation budgets must match exactly. Same frozen full-current hypothesis and consensus fusion.",
+  "training": "Reuse exact48train/24validation IDs and200draw order, same initialization, optimizer, loss and checkpoint cadence. Current-only geometric supervision is recomputed for its current-only node identities. QCAT never selects weights.",
+  "previous_v1": "Frozen active memory-42 with up to3 separately matched128node/2048point histories and retained untrained history poses. Re-run on exact parent query/reference/history inputs. This is a native whole-system reference, not an equal-compute or equal-training-data ablation.",
+  "conditions": [
+    "ordinary-validation24",
+    "ordinary-qcat24",
+    "original-raw-crop16"
+  ],
+  "crop": "Reuse exact previously frozen raw crop files. Re-encode current, rebuild current-map-conditioned context, and verify all recomputed H->C estimates against original raw-crop receipts. Never reuse unoccluded current context for V1.",
+  "selection": "Minimum current-only Samford validation correspondence loss including step0. Existing structural memory best150 and oldV1 weights are frozen. No additional seeds, data or downloads.",
+  "stop": "Do not replace activeV1. Complete the fixed matched control comparison, preserve failures, and do not expand if new original-success >10m errors occur or memory lacks advantage over current-only training."
+}

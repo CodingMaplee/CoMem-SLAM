@@ -1,0 +1,26 @@
+{
+  "output": "/output/hotfloc/independent-v02-exact-msgv-v2",
+  "manifest": "/datasets/hotfloc/independent-v02-v1/manifest.json",
+  "reservation": "/output/hotfloc/independent-record-reservation-v1/reservation.json",
+  "parent": "/output/hotfloc/geotransformer-memory-v1",
+  "repeat": "/output/hotfloc/geotransformer-memory-repeat-v2",
+  "parent_no_temporal": "/output/hotfloc/geotransformer-memory-v1-no-temporal-training",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "history_slots": "Use the latest three of the five reserved past submaps, preserving original128-node/2048-fine/64-patch budgets. The two older slots remain available for later predeclared length controls.",
+  "methods": [
+    "baseline",
+    "untrained-history",
+    "memory-retained",
+    "capacity-current-retained",
+    "inference-off-retained",
+    "trained-off-retained",
+    "untrained-local-one"
+  ],
+  "stopping": "After completing all methods and seeds for each natural chronological query, stop if any primary memory-retained model changes original baseline success into RTE above10m. Keep the complete prefix, do not auto-resume or inspect V04 final outcomes.",
+  "scope": "First prospective evaluation of frozen Samford-trained memory heads on unused V02 recording and official Venman held-out regions, with65m separation from every old Venman ground input. Shared forest with original backbone pretraining, fixed regional1481-tile gallery; not unseen-forest or full official benchmark. V02 is independent development, V04 remains reserved final test. No new training, external odometry, GT reference substitution or quality gate.",
+  "msgv_implementation": "Unmodified original complete Top20 CPU inference. V1 GPU-chunk/CPU check differed by0.00019248, though all20 ranks and winner agreed. Do not relax numerical tolerance; switch all new queries to original full CPU computation before any V02 registration outcome is read."
+}

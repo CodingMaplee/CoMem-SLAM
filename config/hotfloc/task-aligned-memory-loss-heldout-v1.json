@@ -1,0 +1,13 @@
+{
+  "output": "/output/hotfloc/task-aligned-memory-loss-heldout-v1",
+  "population": "/output/hotfloc/samford-memory-heldout-v1",
+  "initial": "/output/hotfloc/task-aligned-memory-loss-v1",
+  "repeats": "/output/hotfloc/task-aligned-memory-loss-repeat-v1",
+  "seeds": [42, 43, 44],
+  "arms": ["memory-original", "memory-balanced", "current-original", "current-balanced"],
+  "reason": "Three seeds consistently improve QCAT strict count versus the matched original objective, without new severe errors in the pilot. Expand evaluation before mixing in a new node-selection architecture.",
+  "policy": "All250previously frozen spatial-test queries, original regional gallery/Top20/MSGV reference and full-current evidence. Reuse sample tensors and history alignments; no new encodings, retrieval, relative registration, downloads, training or weight selection. Empty-history windows fall back to the same original-current pose in all arms. Record sparse auxiliary counts.",
+  "scope": "Query/history files disjoint from this experiment's48/24train/validation observations; already used by earlier research, so expanded held-out development evidence, not a newly blind forest or the full1309task.",
+  "stop": "Complete all12arm/seed predictions for each chronological query. Stop before the next query if any memory-balanced model turns an original-success query into RTE>10m. Preserve prefix and all failures; no automatic resume without user direction.",
+  "git_commits_or_pushes_authorized": false
+}

@@ -1,0 +1,16 @@
+{
+  "output": "/output/hotfloc/structure-retention-v1",
+  "seed": 42,
+  "updates": 200,
+  "evaluate_every": 50,
+  "learning_rate": 0.001,
+  "frozen_matcher": "/output/hotfloc/task-aligned-memory-loss-v1/memory-balanced/best.pt",
+  "parent": "/output/hotfloc/structural-memory-v1",
+  "controls": "/output/hotfloc/structural-memory-controls-v2",
+  "representations": ["memory", "current"],
+  "pool": "Memory: keep all existing128/2048history views in fixed-anchor voxels before capacity pruning. Current: real current points not already in the64/512core. No fabricated nodes. Same matcher for all four rule/learned arms.",
+  "selector": "Current-neighbor and reference-feature-conditioned binary support predictor. Every singleton receives sigmoid support supervision. Train-only fine support labels use1.6mNN; coarse support means >=3supporting fine candidates. Positive/negative node groups receive equal mean weight. No GT enters forward or ranking.",
+  "budget": "Retain64current coarse/512fine plus up to64context coarse/512fine; preserve real positions. Fine allocation uses identical per-selected-coarse quotas in rule and learned modes. Final reference128/2048,64proposals and fixed fusion. Candidate pool sizes and preprocessing are reported separately; not equal total FLOPs to the old pilot.",
+  "selection": "Same Samford24registration rank as loss experiment at0/50/100/150/200, including step0. QCAT and16fixed crops never choose weights.200matched query draws per head; if a sparse current example has no extra candidates at either level, keep it in evaluation and record a no-action optimizer skip, never fabricate nodes. Effective updates are reported. Matching network frozen.",
+  "evaluation": "Complete bounded known-development comparison rule-memory/learned-memory/rule-current/learned-current. No expansion if new original-success >10m errors or no clear advantage. Keep all outcomes, activeV1 unchanged and no Git commit/push."
+}

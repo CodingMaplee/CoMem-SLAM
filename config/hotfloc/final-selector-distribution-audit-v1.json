@@ -1,0 +1,14 @@
+{
+  "output": "/output/hotfloc/final-selector-distribution-audit-v1",
+  "parent": "/output/hotfloc/final-memory-selector-v1",
+  "scene_index": "/output/hotfloc/samford-v1/scene-index.json",
+  "conditions": ["train", "validation"],
+  "history_evidence_shards": 2,
+  "history_evidence_selection": "Train: every original-failure, native-positive-and-negative pool with valid history. Validation: every positive-and-negative or all-failure pool with valid history. Selection uses previously known labels only to define a diagnostic population, never to choose a reference. Expect26 train and109 validation queries.",
+  "history_evidence_expected": {"train": 26, "validation": 109},
+  "recency_tau_seconds": 4.0,
+  "score_temperature": 0.07,
+  "probe_rules": ["current_msgv", "current_descriptor", "nearest_history_descriptor", "uniform_descriptor_scores", "recency_descriptor_scores", "nearest_history_msgv", "uniform_msgv_logits", "recency_msgv_logits"],
+  "gradient_audit": "Read-only step0 output-head gradients: actual first batch, expected50:50 hard/easy sampler, natural informative train pools, and informative validation pools. No optimizer update, parameter mutation, checkpoint selection or reweighting trial. Compare gradient cosine and gradient dot existing step0-to20 parameter change; these are first-order diagnostics, not causal proof of a better training schedule.",
+  "scope": "Audit frozen Samford352/208 only. Distribution and descriptor diagnostics cover all560 queries; extra originalCPU MSGV history evidence covers a predeclared outcome-informed135-query diagnostic subset, not a new test. Past evidence is computed against the unchanged CURRENT Top20 and only current pair outcomes are evaluated. At most3 extra20-candidate MSGV calls per query, so this is not a same-compute learned-method comparison. No history-to-map pose success is claimed. No new training, deployment, source changes to old experiments, new downloads, external odometry, QCAT, Samford250 test, legacy-forest selector inference or V04. GT poses are used only in a separate offline motion analysis, never a selector or MSGV input."
+}

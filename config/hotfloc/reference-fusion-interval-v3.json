@@ -1,0 +1,18 @@
+{
+  "output": "/output/hotfloc/reference-fusion-interval-v3",
+  "previous": "/output/hotfloc/reference-fusion-quality-v2",
+  "seeds": [42,43,44],
+  "updates": 200,
+  "evaluate_every": 20,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "interval_weight": 1.0,
+  "interior_fraction": 0.01,
+  "scope": "Authorized2026-10-22: supervise actual fused-reference quality/useful gate intervals. Same original warm starts, frozen score experts,42369 trainable gate parameters,587 windows,23480 existing direct-current labels and336 training windows. No encoder/MSGV/GeoTransformer/data/candidate change or GT inference input.",
+  "teacher": "Training split only. Analytic positive-width winning intervals for pc+g*(ph-pc). Target all intervals whose actual current-reference registration reaches the best available success tier: strict(<1m,<2deg), else main(<2m,<5deg). Merge adjacent allowed intervals; retain disconnected sets, never average their centers. No attainable main success => zero extra supervision; unknown attainable outcome => ignore query. Trim each finite transition boundary by1% of its allowed interval width, keeping endpoints0/1. No continuous-error target or hyperparameter search.",
+  "loss": "Original reference_selection_loss +1*SmoothL1(logit distance to nearest allowed interval), averaged over active train queries. Same ranking-only and branch-BCE baselines fromv2 are SHA-frozen and reused, not rerun. Validation gets no interval teachers or interval loss; only original loss, outcome metrics and gate diagnostics.",
+  "checkpoint": "Same every20 incl0, equal-weight Samford208/K0355 main then strict, earliest tie; exclude originalTop20 success->>10m. Preserve33new checkpoints and all failures. Fixed200 is diagnostic, not alternative selection.",
+  "controls": "3new interval runs versus6previous matched runs; exact same starting full weights, batches, AdamW,lr,wd,clip and trainable parameters. Verify full control-checkpoint hashes before and after. Same-weight repeat-current, current endpoint, history endpoint and fixed0.5 remain ablations, not independently trained no-memory models.",
+  "stopping": "Finish fixed pilot, independent replay and archive. No new dataset/native registrations, no V04/Samford250, no additional steps or loss tuning. Repeated development validation, not blind generalization. Ask on unresolved precision/main tradeoff or lack of independent gain before next experiment."
+}

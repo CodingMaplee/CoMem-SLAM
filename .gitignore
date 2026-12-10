@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/datasets/
+/outputs/
+/paper/build/
+/third_party/HOTFLoc/weights/
+/third_party/HOTFLoc/data/

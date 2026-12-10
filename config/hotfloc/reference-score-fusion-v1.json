@@ -1,0 +1,18 @@
+{
+  "output": "/output/hotfloc/reference-score-fusion-v1",
+  "previous": "/output/hotfloc/history-reference-selector-v1",
+  "model": {"spectral_dim":896,"hidden_dim":64,"residual_bound":4.0,"decay_seconds":4.0},
+  "modes": ["memory","distance-only","current-only"],
+  "seeds": [42,43,44],
+  "updates": 200,
+  "evaluate_every": 20,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "loss": {"top1_weight":0.5,"quality_weight":0.1,"residual_weight":0.001,"margin":0.2},
+  "scope": "Authorized2026-10-22: independent current/history scoring and minimal learned late-fusion control. Reuse exactly the prior587 windows,40-reference pools,23480 direct-current labels and all three frozen training batch orders. No point download or new native registration, no encoder/MSGV/GeoTransformer change, no GT in inference. Prior Samford/K03 validation results already viewed; this is exploratory development, not fresh validation or final test.",
+  "architecture": "Current branch is exactly original current MSGV logits with no learned correction. Independent history branch is fixed4s weighted past MSGV logits plus a bounded learned residual using only historical evidence. Normalize branches separately over references; a learned query-level scalar mixes the two probability distributions. Zero residual and gate logit0 initialize an equal probability mixture. Preserve and report raw current/raw history/calibrated history/fused outputs. Current-only duplicates current evidence into the trainable history branch so it retains real learnable ranking capacity.",
+  "checkpoint": "Every20steps including0: maximize the same equal-weight Samford208/K0355 primary rate, then strict rate, earliest exact tie. Exclude checkpoints changing originalTop20 success to >10m failure. Report initial mixture separately so static-history initialization gains are not credited to learning. All nine runs retained; no favorable seed selection.",
+  "controls": "Identical parameter counts, initialization and prior batch orders for memory/distance-only/current-only. Same-weight memory interventions: repeat-current evidence, fixed gate0.5, original current branch, calibrated history branch and raw history branch. Compare prior current MSGV, fixed4s history and original single-path memory. No claim of equal end-to-end compute with the no-history baseline.",
+  "stopping": "Finish this fixed nine-run pilot and independent replay. No additional updates or hyperparameter search. Extend only on clear consistent gain against matched current, same-weight interventions and the fixed-history baseline without severe original-success regressions. Archive mixed/negative results and ask before further training or spending the reserved V04 evaluation. Keep Samford250/V04 untouched."
+}

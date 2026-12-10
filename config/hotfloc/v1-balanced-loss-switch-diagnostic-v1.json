@@ -1,0 +1,10 @@
+{
+  "output": "/output/hotfloc/v1-balanced-loss-switch-diagnostic-v1",
+  "full": "/output/hotfloc/v1-balanced-loss-qcat-complete-v1",
+  "prior": "/output/hotfloc/v1-balanced-loss-v1",
+  "parent": "/output/hotfloc/geotransformer-memory-v1",
+  "selection": "All8 QCAT queries whose strict1m/2deg outcome changes between the two already evaluated frozen memory models:4 losses and4 recoveries. Selected after outcomes for diagnosis, not a new accuracy estimate.",
+  "variants": ["original", "balanced", "original-coarse-balanced-fine", "balanced-coarse-original-fine"],
+  "interventions": "Swap only coarse proposals/scores versus fine descriptors on identical frozen clouds; rescore a fixed union of saved candidate poses under each evidence pool; hold pair identities and native initial poses fixed while replacing common-pair confidences; extend native/joint refinement from5 to20 only as diagnostics. No GT selects any forward output.",
+  "scope": "Read-only failure attribution for the8 known outcome switches. No training, changed benchmark predictions, model promotion, new scenes, downloads, git commit or push. Retain all controlled negative results and distinguish diagnostic hypotheses from measured causes."
+}

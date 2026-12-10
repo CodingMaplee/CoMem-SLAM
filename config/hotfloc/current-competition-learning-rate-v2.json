@@ -1,0 +1,6 @@
+{
+  "output": "/output/hotfloc/current-competition-learning-rate-v2",
+  "parent_competition": "/output/hotfloc/current-correspondence-competition-v1",
+  "learning_rate": 0.003,
+  "scope": "One bounded matched optimization control after train-only strength diagnosis. Same zero initial weights,6788 parameters,400 draws,200 updates per arm, candidates, centered0.2 bound, final OT objectives, frozen V1 histories and solver. Only learning rate increases from0.0001 to0.003. No posthoc inference scale, validation-label-selected scale, new data, active replacement or Git actions. Samford remains development data; no independent generalization claim."
+}

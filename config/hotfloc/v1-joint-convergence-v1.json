@@ -1,0 +1,16 @@
+{
+  "output": "/output/hotfloc/v1-joint-convergence-v1",
+  "prior": "/output/hotfloc/v1-balanced-loss-v1",
+  "qcat_prior": "/output/hotfloc/v1-balanced-loss-qcat-complete-v1",
+  "arms": ["memory-original", "memory-balanced"],
+  "scenes_in_order": ["samford-validation", "samford-test", "qcat"],
+  "expected_queries": {"samford-validation": 208, "samford-test": 250, "qcat": 753},
+  "solvers": {
+    "fixed5": {"mode": "fixed", "refinements": 5},
+    "fixed20": {"mode": "fixed", "refinements": 20},
+    "adaptive": {"mode": "adaptive", "min_refinements": 5, "max_refinements": 20, "translation_tolerance": 0.0001, "rotation_tolerance_deg": 0.001, "patience": 2}
+  },
+  "scope": "Only joint correspondence fusion refinements change; native GeoTransformer LGR remains5. Both frozen step200 models use identical query caches, baseline branch, predicted history alignment, retained initial poses, evidence masses and candidate tie rule. No intermediate-step candidate or GT-based stopping. One initialization seed42. No training, checkpoint selection, active backend replacement, downloads, Git staging, commit or push.",
+  "preregistration": "Convergence tolerances are numerical stability thresholds, frozen before validation. Run all208 Samford validation queries first, then all250 spatial test queries, then all753 QCAT queries without changing thresholds. QCAT is previously inspected development data, not a new unseen holdout.",
+  "stopping": "If a newly evaluated arm turns an original HOTFLoc success into RTE>10m, finish recording all solver variants for that query, stop the batch, retain evidence and ask the user. A fixed5 replay difference above1e-6 also stops for implementation audit."
+}

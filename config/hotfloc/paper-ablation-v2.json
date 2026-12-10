@@ -1,0 +1,20 @@
+{
+  "output": "/output/hotfloc/paper-ablation-v2",
+  "training_parent": "/output/hotfloc/absolute-expanded-v7",
+  "frozen_evaluation_config": "config/hotfloc/final-registration-v10.json",
+  "core_scenes": ["qcat", "samford", "riverside", "dcc"],
+  "history_scenes": ["qcat", "riverside"],
+  "history_selection": "All original radius-eligible queries with exactly three causal archived histories; no outcome-based selection.",
+  "seed": 42,
+  "updates": 256,
+  "accumulate": 2,
+  "evaluate_every": 128,
+  "checkpoint_policy": "Same predeclared 0/128/256 development checkpoints and lexicographic new-severe/main/strict/fixed-baseline-success RTE/RRE ordering as the released model; no transfer-based selection.",
+  "training_scope": "Same 462 real training queries and exact 512 query draws as V7, target reset to the current observation because no historical observation is supplied. Train only the identical 6788-parameter fine calibrator from the original seed42 zero-residual initialization. Original encoder and GeoTransformer remain frozen.",
+  "intervention_scope": "Frozen released A2 weights with zero history or three equal-point current replicas; these input interventions are reported separately from the retrained current-only control.",
+  "stop_policy": "Save every failed control. Follow the user-approved history-control resume policy: stop if complete real-history A2 newly produces >10m on a baseline/A1-success query or fails exact archived-pose replay. Existing archived failures remain included.",
+  "control_failure_authorization": "/output/hotfloc/comem-fine-paper-history-v1/resume-policy.json",
+  "no_downloads": true,
+  "no_active_replacement": true,
+  "no_git_commit_or_push": true
+}

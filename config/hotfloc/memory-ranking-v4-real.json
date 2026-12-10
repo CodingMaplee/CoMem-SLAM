@@ -1,0 +1,23 @@
+{
+  "name": "Venman natural regional expansion, before new memory training",
+  "forest": "Venman",
+  "aerial_run": "2024_07_09_aerial_sample10m",
+  "ground_runs": {"train": "V-03", "validation": "V-01"},
+  "regions_xy": {
+    "train": [519650.0, 6943900.0, 520050.0, 6944250.0],
+    "validation": [519300.0, 6943400.0, 519750.0, 6943800.0]
+  },
+  "train_windows": 32,
+  "validation_windows": 24,
+  "seed": 91,
+  "history_offsets": [-12, -8, -4, 0],
+  "maximum_history_gap_seconds": 3.0,
+  "query_min_spacing_m": 10.0,
+  "query_map_margin_m": 30.0,
+  "official_test_buffer_m": 30.0,
+  "minimum_split_centre_separation_m": 100.0,
+  "prior_training_guard_m": 120.0,
+  "prior_validation_query_guard_m": 25.0,
+  "gallery_policy": "All official 10m-grid aerial submaps whose centers lie in the fixed split rectangle, excluding official test polygons plus 30m. No per-query GT selection, thinning, point crop, or inserted positive.",
+  "scope": "Natural Venman expansion with disjoint physical recordings and spatial holdout for the new module. Venman was a training forest of the published frozen backbone; this is not an unseen-forest test of that backbone. No new network is trained during mining. Timestamp causality concerns submaps, not individual point acquisition intervals."
+}

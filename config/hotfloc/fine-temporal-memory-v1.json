@@ -1,0 +1,20 @@
+{
+  "name": "Preserved coarse path with trainable fine temporal descriptor residual v1",
+  "output": "/output/hotfloc/fine-temporal-memory-v1",
+  "model": {"dim": 128, "hidden_dim": 64, "residual_bound": 0.1, "spatial_scale_m": 3.0},
+  "memory": {"tokens_per_history": 2048, "neighbors": 8, "radius_m": 5.0},
+  "seed": 42,
+  "updates": 200,
+  "accumulate": 2,
+  "evaluate_every": 50,
+  "loss_patches": 32,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "samford_source": "/output/hotfloc/spatial-memory-geometry-v3",
+  "qcat_source": "/output/hotfloc/cross-scene-hard-validation-v1",
+  "training": "All352 spatially separated real Samford training queries, including no-overlap dustbin supervision. Same seeded unweighted permutation, initialization, token counts, loss patches and updates for memory and current-only.",
+  "selection": "Lowest mean original fine OT correspondence/dustbin NLL on all208 Samford validation queries including step0, ties keep earlier. Same32 deterministic uniformly selected original coarse patches per query for loss. All256 original coarse patches for registration. No registration metrics or QCAT outcomes select checkpoints.",
+  "invariants": "Original global retrieval, MSGV reference, GeoTransformer, coarse Top256 indices, current/reference coordinates, reference fine descriptors, 100 Sinkhorn iterations and five-step LGR preserved. Current raw fine descriptors remain an explicit skip path. New bounded residual from causal historical fine descriptors affects only current fine matching logits.",
+  "limits": "Memory is gathered at current fine points using predicted history-to-current registration, with at most3 historical submaps. This does not append historical points, add new coarse patch pairs, use historical map poses, or learn final pose differentiation. No external odometry, GT inference input, GT history filtering, external fallback or synthetic observations. QCAT is development-inspected transfer validation, not a blind test."
+}

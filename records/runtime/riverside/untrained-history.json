@@ -1,0 +1,538 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "torch_version": "2.1.1+cu121",
+  "cuda_version": "12.1",
+  "threads": 4,
+  "history": 3,
+  "pose_replayed": true,
+  "rows": [
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943708728017449.bin",
+      "cached": {
+        "seconds": 0.866039275075309,
+        "peak_bytes": 1406120960
+      },
+      "online": {
+        "seconds": 1.2185924800578505,
+        "peak_bytes": 1406120960
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943717134397154.bin",
+      "cached": {
+        "seconds": 0.8567005770746619,
+        "peak_bytes": 1264524288
+      },
+      "online": {
+        "seconds": 1.2018061890266836,
+        "peak_bytes": 1264524288
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943727527800476.bin",
+      "cached": {
+        "seconds": 0.9458985209930688,
+        "peak_bytes": 2236988928
+      },
+      "online": {
+        "seconds": 1.2904257639311254,
+        "peak_bytes": 2236988928
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943804634593931.bin",
+      "cached": {
+        "seconds": 0.8421029190067202,
+        "peak_bytes": 1369704960
+      },
+      "online": {
+        "seconds": 1.1748688819352537,
+        "peak_bytes": 1369704960
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943811533947354.bin",
+      "cached": {
+        "seconds": 0.9469933160580695,
+        "peak_bytes": 2922255872
+      },
+      "online": {
+        "seconds": 1.362995876930654,
+        "peak_bytes": 2920919552
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943835227951547.bin",
+      "cached": {
+        "seconds": 0.7679604319855571,
+        "peak_bytes": 875998208
+      },
+      "online": {
+        "seconds": 1.075641968054697,
+        "peak_bytes": 875998208
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943843227495496.bin",
+      "cached": {
+        "seconds": 0.7671194680733606,
+        "peak_bytes": 817529344
+      },
+      "online": {
+        "seconds": 1.0755575150251389,
+        "peak_bytes": 817529344
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943850428084468.bin",
+      "cached": {
+        "seconds": 0.8293479440035298,
+        "peak_bytes": 1255158272
+      },
+      "online": {
+        "seconds": 1.1176819200627506,
+        "peak_bytes": 1255158272
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943857628711981.bin",
+      "cached": {
+        "seconds": 0.7684267989825457,
+        "peak_bytes": 1068404736
+      },
+      "online": {
+        "seconds": 1.0970316879684106,
+        "peak_bytes": 1068404736
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943865925809321.bin",
+      "cached": {
+        "seconds": 0.6999564920552075,
+        "peak_bytes": 553238528
+      },
+      "online": {
+        "seconds": 1.0155305680818856,
+        "peak_bytes": 553238528
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943885530219936.bin",
+      "cached": {
+        "seconds": 0.6420514230849221,
+        "peak_bytes": 252185600
+      },
+      "online": {
+        "seconds": 0.9162769510876387,
+        "peak_bytes": 252185600
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943893629667582.bin",
+      "cached": {
+        "seconds": 0.642146153957583,
+        "peak_bytes": 250521088
+      },
+      "online": {
+        "seconds": 0.8990565870190039,
+        "peak_bytes": 250521088
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943901324605059.bin",
+      "cached": {
+        "seconds": 0.6492199689382687,
+        "peak_bytes": 255577088
+      },
+      "online": {
+        "seconds": 0.9223676229594275,
+        "peak_bytes": 255577088
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943959629303507.bin",
+      "cached": {
+        "seconds": 1.0607945199590176,
+        "peak_bytes": 3075197440
+      },
+      "online": {
+        "seconds": 1.4027348989620805,
+        "peak_bytes": 3075197440
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943968025556892.bin",
+      "cached": {
+        "seconds": 0.9557968860026449,
+        "peak_bytes": 2181372416
+      },
+      "online": {
+        "seconds": 1.3418264939682558,
+        "peak_bytes": 2181372416
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943975224735107.bin",
+      "cached": {
+        "seconds": 0.914069150108844,
+        "peak_bytes": 1724117504
+      },
+      "online": {
+        "seconds": 1.2652576779946685,
+        "peak_bytes": 1724117504
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943982224885358.bin",
+      "cached": {
+        "seconds": 0.9751608750084415,
+        "peak_bytes": 1994223104
+      },
+      "online": {
+        "seconds": 1.3509894339367747,
+        "peak_bytes": 1994223104
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943997730805547.bin",
+      "cached": {
+        "seconds": 0.8977215240010992,
+        "peak_bytes": 1486489088
+      },
+      "online": {
+        "seconds": 1.2427876070141792,
+        "peak_bytes": 1486489088
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944004023940535.bin",
+      "cached": {
+        "seconds": 0.7882289639674127,
+        "peak_bytes": 1309980160
+      },
+      "online": {
+        "seconds": 1.1222382319392636,
+        "peak_bytes": 1309980160
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944012524703047.bin",
+      "cached": {
+        "seconds": 0.9401604289887473,
+        "peak_bytes": 1896284672
+      },
+      "online": {
+        "seconds": 1.2837125129299238,
+        "peak_bytes": 1896284672
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944019224804090.bin",
+      "cached": {
+        "seconds": 0.819556606002152,
+        "peak_bytes": 1252902400
+      },
+      "online": {
+        "seconds": 1.1482840940589085,
+        "peak_bytes": 1252902400
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944026124901356.bin",
+      "cached": {
+        "seconds": 0.8601929070428014,
+        "peak_bytes": 1439188992
+      },
+      "online": {
+        "seconds": 1.1909888370428234,
+        "peak_bytes": 1439188992
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944036124500253.bin",
+      "cached": {
+        "seconds": 0.7161265740869567,
+        "peak_bytes": 849052672
+      },
+      "online": {
+        "seconds": 1.0159450139617547,
+        "peak_bytes": 849052672
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944048025012761.bin",
+      "cached": {
+        "seconds": 0.6472404919331893,
+        "peak_bytes": 334163968
+      },
+      "online": {
+        "seconds": 0.9121886340435594,
+        "peak_bytes": 334163968
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944055124890365.bin",
+      "cached": {
+        "seconds": 0.6495408409973606,
+        "peak_bytes": 255390208
+      },
+      "online": {
+        "seconds": 0.9200220159254968,
+        "peak_bytes": 255390208
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944064026072282.bin",
+      "cached": {
+        "seconds": 0.8247372960904613,
+        "peak_bytes": 1387707904
+      },
+      "online": {
+        "seconds": 1.1442585160257295,
+        "peak_bytes": 1387707904
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944074424612114.bin",
+      "cached": {
+        "seconds": 0.888595205033198,
+        "peak_bytes": 1672537088
+      },
+      "online": {
+        "seconds": 1.2359072039835155,
+        "peak_bytes": 1672537088
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944081624165453.bin",
+      "cached": {
+        "seconds": 0.8978899249341339,
+        "peak_bytes": 1503715328
+      },
+      "online": {
+        "seconds": 1.2439655419439077,
+        "peak_bytes": 1503715328
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944089625971076.bin",
+      "cached": {
+        "seconds": 0.8815695520024747,
+        "peak_bytes": 1580749824
+      },
+      "online": {
+        "seconds": 1.2345427270047367,
+        "peak_bytes": 1580749824
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944120031692426.bin",
+      "cached": {
+        "seconds": 0.7939633339410648,
+        "peak_bytes": 1099483648
+      },
+      "online": {
+        "seconds": 1.133857095031999,
+        "peak_bytes": 1099483648
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944126523977161.bin",
+      "cached": {
+        "seconds": 0.8598806340014562,
+        "peak_bytes": 1738841600
+      },
+      "online": {
+        "seconds": 1.2074382960563526,
+        "peak_bytes": 1738841600
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944133523865156.bin",
+      "cached": {
+        "seconds": 0.9508056320482865,
+        "peak_bytes": 1896903680
+      },
+      "online": {
+        "seconds": 1.3172602689592168,
+        "peak_bytes": 1896903680
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944149629781138.bin",
+      "cached": {
+        "seconds": 0.8117401199415326,
+        "peak_bytes": 1133491200
+      },
+      "online": {
+        "seconds": 1.1448538899421692,
+        "peak_bytes": 1133491200
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944160923710020.bin",
+      "cached": {
+        "seconds": 0.7491367369657382,
+        "peak_bytes": 757930496
+      },
+      "online": {
+        "seconds": 1.0728438929654658,
+        "peak_bytes": 757930496
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944167923507449.bin",
+      "cached": {
+        "seconds": 0.7949553749058396,
+        "peak_bytes": 1177143808
+      },
+      "online": {
+        "seconds": 1.1365586139727384,
+        "peak_bytes": 1177143808
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944175323531906.bin",
+      "cached": {
+        "seconds": 0.7098046309547499,
+        "peak_bytes": 817618432
+      },
+      "online": {
+        "seconds": 1.0213034630287439,
+        "peak_bytes": 817618432
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944185024504239.bin",
+      "cached": {
+        "seconds": 0.6972250510007143,
+        "peak_bytes": 737594368
+      },
+      "online": {
+        "seconds": 0.9956206819042563,
+        "peak_bytes": 737594368
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944214128553942.bin",
+      "cached": {
+        "seconds": 0.6422609019791707,
+        "peak_bytes": 252562944
+      },
+      "online": {
+        "seconds": 0.903587426058948,
+        "peak_bytes": 252562944
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944227730275553.bin",
+      "cached": {
+        "seconds": 0.820351999020204,
+        "peak_bytes": 1224388096
+      },
+      "online": {
+        "seconds": 1.1345120999030769,
+        "peak_bytes": 1224388096
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944237724285404.bin",
+      "cached": {
+        "seconds": 1.0027694490272552,
+        "peak_bytes": 2375864320
+      },
+      "online": {
+        "seconds": 1.3618067359784618,
+        "peak_bytes": 2375864320
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944246424938187.bin",
+      "cached": {
+        "seconds": 0.962778428918682,
+        "peak_bytes": 1935294976
+      },
+      "online": {
+        "seconds": 1.327876599971205,
+        "peak_bytes": 1935294976
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944252824922919.bin",
+      "cached": {
+        "seconds": 0.9701496009947732,
+        "peak_bytes": 1882700288
+      },
+      "online": {
+        "seconds": 1.3362720189616084,
+        "peak_bytes": 1882700288
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944275032434437.bin",
+      "cached": {
+        "seconds": 0.8330582689959556,
+        "peak_bytes": 1478183424
+      },
+      "online": {
+        "seconds": 1.1727412639884278,
+        "peak_bytes": 1478183424
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944281325809528.bin",
+      "cached": {
+        "seconds": 0.9791382399853319,
+        "peak_bytes": 2152713728
+      },
+      "online": {
+        "seconds": 1.3275099659804255,
+        "peak_bytes": 2152713728
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944316326257877.bin",
+      "cached": {
+        "seconds": 0.8911057719960809,
+        "peak_bytes": 1465978368
+      },
+      "online": {
+        "seconds": 1.228645056951791,
+        "peak_bytes": 1465978368
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944324826472067.bin",
+      "cached": {
+        "seconds": 0.770870040054433,
+        "peak_bytes": 947367424
+      },
+      "online": {
+        "seconds": 1.1002174169989303,
+        "peak_bytes": 947367424
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944336323975389.bin",
+      "cached": {
+        "seconds": 0.6442844399716705,
+        "peak_bytes": 252493824
+      },
+      "online": {
+        "seconds": 0.9174330519745126,
+        "peak_bytes": 252493824
+      }
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944344823466699.bin",
+      "cached": {
+        "seconds": 0.6402433520415798,
+        "peak_bytes": 273914368
+      },
+      "online": {
+        "seconds": 0.9102969419909641,
+        "peak_bytes": 273914368
+      }
+    }
+  ]
+}

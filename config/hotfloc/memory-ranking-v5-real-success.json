@@ -1,0 +1,21 @@
+{
+  "name": "Natural registration-success supervision, matched memory/current controls",
+  "dataset_index": "/output/hotfloc/memory-ranking-v4-real-data/dataset-index.json",
+  "seeds": [42, 43, 44],
+  "updates": 400,
+  "accumulate": 2,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "evaluate_every": 20,
+  "initial_evaluate_until": 20,
+  "loss": "best_positive_vs_all_negatives",
+  "loss_formula": "softplus(logsumexp(scores[failed]) - max(scores[successful]))",
+  "checkpoint_selection": "Minimum mean validation loss on all 13 informative pools, including step zero; ties retain earlier step. Never select by registration success count.",
+  "primary_threshold": {"rte_m": 2.0, "rre_deg": 5.0},
+  "secondary_threshold": {"rte_m": 1.0, "rre_deg": 2.0},
+  "train_sampling": "Uniform permutation of 34 informative training queries; no recovery-query oversampling, no validation training.",
+  "control": "Same network parameters, seed, updates, optimizer and sampled query IDs; current-only writes the current feature three times and ignores past contents.",
+  "history_diagnostics": ["original", "repeat-current", "reversed", "cross-query"],
+  "model": {"dim": 128, "num_slots": 16, "num_heads": 4, "hidden_dim": 128}
+}

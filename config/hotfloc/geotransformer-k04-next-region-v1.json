@@ -1,0 +1,18 @@
+{
+  "output": "/output/hotfloc/geotransformer-k04-next-region-v1",
+  "existing": "/output/hotfloc/geotransformer-k04-holdout-v1",
+  "metadata": "/datasets/hotfloc/geotransformer-k04-holdout-v1/source",
+  "forest": "Karawatha",
+  "ground_run": "K-04",
+  "polygon_rule": "Every remaining official test polygon, ordered by minimum easting, excluding the already tested smallest-easting polygon. Keep every region with an eligible full causal window; report empty regions too. Never use registration outcomes for region selection.",
+  "query_boundary_margin_m": 35.0,
+  "gallery_boundary_buffer_m": 40.0,
+  "history_offsets": [-12, -8, -4, 0],
+  "maximum_selected_gap_seconds": 3.0,
+  "minimum_query_spacing_m": 10.0,
+  "maximum_queries_per_region": 48,
+  "sampling_seed": 20261020,
+  "maximum_pointcloud_payload_bytes": 3221225472,
+  "methods": "Freeze the existing three seeds and compare original baseline, untrained history, original trained memory, and memory/inference-off/independently-trained-off with identical retained original-history initial poses. No new training, threshold changes or checkpoint selection.",
+  "scope": "Metadata planning only; no pointcloud download or model inference. A future regional test in the original backbone training forest, not an unseen forest or full official benchmark. No claim that the untested queries contain baseline failures."
+}

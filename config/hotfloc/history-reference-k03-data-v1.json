@@ -1,0 +1,22 @@
+{
+  "output":"/output/hotfloc/history-reference-selector-v1/k03",
+  "dataset":"/datasets/hotfloc/reference-history-selector-v1",
+  "forest":"Karawatha",
+  "records":["K-03"],
+  "ground_metadata":"/datasets/hotfloc/reference-history-selector-v1/source",
+  "aerial_metadata":"/datasets/hotfloc/geotransformer-k04-holdout-v1/source/aerial-poses.csv",
+  "aerial_run":"2024_07_10_aerial_sample10m",
+  "query_boundary_margin_m":35.0,
+  "old_ground_centre_separation_m":0.0,
+  "history_offsets":[-12,-8,-4,0],
+  "maximum_selected_gap_seconds":3.0,
+  "query_spacing_m":10.0,
+  "maximum_queries_per_record_region":32,
+  "gallery_boundary_buffer_m":40.0,
+  "maximum_new_payload_bytes":2147483648,
+  "top_k":20,
+  "selection":"Prospective new K03 segments, official test polygons sorted by easting, chronological greedy10m spacing, up to32 per polygon, all intermediate poses inside35m inset and outside official drift exclusions. Earlier K03 segments were used in old research. Before any selected point download, independently require all intermediate selected poses >=65m from every prior K03 input. Existing K01/K02 cover these geographic areas, so this is new-segment validation, not unused recording or unseen geography. Samford neural training is a different forest.",
+  "gallery":"Reuse exactly the existing all-three-Karawatha-test-polygon buffered40m gallery, including distractor polygons. Original official map bytes and frozen encoder cache only.",
+  "labels":"This adapter acquires and encodes data only. Subsequent reference-only producer will freeze currentTop40 and history-supplement40 pools, run original current-only registration labels, and evaluate all natural queries. No historical pose action target.",
+  "scope":"New K03 segments for memory-method validation, separated from old K03 point inputs but sharing previously viewed Karawatha map regions and a previously used recording. Original backbone pretraining outside held-out polygons remains unchanged. Not unused recording, unseen geography or final blind test. No K01/K02 known query used for new training. V04 and Samford250 remain sealed. No external odometry, GT input, changed original preprocessing or revised labels. Raw point downloads capped2GiB."
+}

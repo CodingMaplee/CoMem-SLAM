@@ -1,0 +1,21 @@
+{
+  "name": "Samford equal native point budget and relative alignment diagnostic v2",
+  "previous_experiment": "/output/hotfloc/samford-v1",
+  "output": "/output/hotfloc/samford-budget-v2",
+  "scope": "Post-hoc development diagnostic on previously evaluated Samford. No new training or claim of an untouched test set. Original current-query MSGV reference and all 1309 queries retained.",
+  "point_budget": "Exactly the number of original current-query points, individually for every query. Baseline is the original unchanged current point cloud, not a resampled or weakened control.",
+  "sampling": "Seeded 1m voxel spatial round robin: one point per occupied cell before any second; coordinate hashes set priorities. No source/age/GT/success weighting. Non-binding budget is a no-op.",
+  "sampling_cell_m": 1.0,
+  "primary_seed": 42,
+  "confirmation_seeds": [43, 44],
+  "history_count": 3,
+  "history_voxel_m": 0.4,
+  "history_radius_m": 30.0,
+  "methods": ["current-native", "history-predicted-native-budget", "history-truth-native-budget-diagnostic-only"],
+  "primary_success": {"rte_m_less_than": 2.0, "rre_deg_less_than": 5.0},
+  "secondary_success": {"rte_m_less_than": 1.0, "rre_deg_less_than": 2.0},
+  "block_bootstrap": {"max_consecutive_queries_per_block": 30, "reset_on_history_gap": true, "replicates": 20000, "seed": 20261019, "confidence": 0.95},
+  "automatic_progression": "Implement/train geometric neural memory only if primary predicted-history success gain is positive with positive 95% temporal-block bootstrap lower bound, both confirmation seeds have positive net recovery, and both-success mean RTE/RRE each deteriorates by no more than 10%. This is a predeclared engineering progression rule, not a universal memory hypothesis test. Otherwise finish diagnostics and consult user before changing direction.",
+  "truth_policy": "GT relative transforms may enter only the explicitly marked offline diagnostic arm. Never pass a map GT pose or relative GT transform to the predicted arm; never filter historical observations by GT success. Truth alignment is not guaranteed to be a strict performance upper bound.",
+  "latency_policy": "New preprocessing, encoding and pair prediction measured separately with CUDA synchronization. Cached historical relative estimation and cached map encoding excluded, so these numbers are not end-to-end online latency. Point count does not fix octree node count or compute."
+}

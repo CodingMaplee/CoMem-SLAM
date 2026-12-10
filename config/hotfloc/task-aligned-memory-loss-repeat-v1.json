@@ -1,0 +1,8 @@
+{
+  "output": "/output/hotfloc/task-aligned-memory-loss-repeat-v1",
+  "parent_config": "config/hotfloc/task-aligned-memory-loss-v1.json",
+  "seeds": [43, 44],
+  "reason": "Seed42 improved correct-pair NLL and gained one strict success in each condition without new original-success >10m failures. Repeat before larger-data expansion or architectural changes.",
+  "protocol": "Same four arms, train/validation IDs, loss scaling,200updates and actual-registration selection as seed42. Change initialization and query draw seed consistently across all four arms. Keep encoded observations, geometry sampling and labels fixed. No QCAT/crop checkpoint selection or new downloads.",
+  "git_commits_or_pushes_authorized": false
+}

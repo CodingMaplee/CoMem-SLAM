@@ -1,0 +1,23 @@
+{
+  "output": "/output/hotfloc/current-correspondence-competition-v1",
+  "parent": "/output/hotfloc/temporal-correspondence-geometry-v1",
+  "seed": 42,
+  "source_groups": 128,
+  "candidates_per_source": 4,
+  "patches": 16,
+  "context_nodes": 256,
+  "cross_own_context_nodes": 128,
+  "high_quality_radius_m": 0.5,
+  "bad_quality_radius_m": 1.6,
+  "model": {"hidden": 32, "heads": 4, "bound": 0.2, "radius": 1.6, "minimum_baseline": 1.0},
+  "updates": 200,
+  "accumulate": 2,
+  "evaluate_every": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "unmatched_weight": 0.1,
+  "preservation_weight": 0.1,
+  "scope": "Original current256 coarse proposals and fixed16 observation-only patches; spatially select128 physical source points, each top4 distinct reference alternatives by original OT. Train centered residuals on final OT competition, not independent delta classification. Frozen V1 histories, encoder, Top20/MSGV reference, predicted alignment and solver. Both new within/cross arms modify identical current pairs and retain all existing V1 history. Equal256 context; only added cross-observation edges differ. One seed, no QCAT selection, downloads, active replacement or Git actions.",
+  "transfer": "No new severe, cross main>=V1 and within, cross strict>=V1+2 and within+1. Otherwise no QCAT expansion.",
+  "stop": "New final >10m on original-current or formal-V1 success: preserve and ask before additional training or expanded evaluation. Read-only diagnosis may continue."
+}

@@ -1,0 +1,25 @@
+{
+  "output": "/output/hotfloc/k04-pose-provenance-v1",
+  "parent": "/output/hotfloc/selector-failure-attribution-v1",
+  "manifest": "/datasets/hotfloc/selector-hard-dev-v2/manifest.json",
+  "independent_global": {
+    "voxel_m": 1.0,
+    "normal_radius_factor": 2.0,
+    "feature_radius_factor": 5.0,
+    "normal_max_nn": 30,
+    "feature_max_nn": 100,
+    "mutual_filter": true,
+    "ransac_n": 3,
+    "ransac_max_correspondence_m": 2.0,
+    "ransac_edge_length_ratio": 0.9,
+    "ransac_iterations": 100000,
+    "ransac_confidence": 0.999,
+    "seed": 20261021,
+    "directions": ["forward", "reverse"]
+  },
+  "local_icp": {"scales_m": [1.6, 0.8, 0.4], "maximum_correspondence_factor": 2.0, "iterations": [40, 40, 50], "estimator": "point-to-plane", "normal_radius_factor": 2.0},
+  "scoring": {"voxel_m": 0.8, "radii_m": [0.4, 0.8, 1.6, 4.0], "raw_radius_xy_m": 30.0},
+  "raw_gicp": {"representative_queries": "first, middle, last chronological K04 targets; both cross-record peers", "voxel_m": 0.8, "max_correspondence_m": 2.0, "iterations": 80, "initializations": ["recorded", "independent-global"]},
+  "population": "All19 K04 targets from the previous frozen25. Cross-record pairs are exactly their38 K01/K02 peers from previous diagnostic jobs. For each K04 query also inspect its oldest causal same-record history; inspect all18 adjacent chronological current-query pairs. No outcome filtering.",
+  "scope": "Post-hoc pose/protocol audit authorized2026-10-21. Previous HOTFLoc/ICP evidence already seen. New FPFH/RANSAC initializations use only local point clouds, never recorded/estimated poses or neural features. Recorded-pose initialized ICP is a separately named diagnostic. No method success claim, corrected labels, training, V04, new data downloads or author contact. Pair choice is metadata-assisted. Report every registration, reverse-cycle and raw/processed support, including independent solver failures. Spatial and temporal effects are confounded; no automatic claim of drift."
+}

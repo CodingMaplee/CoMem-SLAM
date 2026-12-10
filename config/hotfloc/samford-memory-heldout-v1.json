@@ -1,0 +1,13 @@
+{
+  "output": "/output/hotfloc/samford-memory-heldout-v1",
+  "manifest": "/output/hotfloc/samford-memory-heldout-v1/manifest.json",
+  "parent": "/output/hotfloc/geotransformer-memory-v1",
+  "repeat": "/output/hotfloc/geotransformer-memory-repeat-v2",
+  "parent_no_temporal": "/output/hotfloc/geotransformer-memory-v1-no-temporal-training",
+  "seeds": [42, 43, 44],
+  "methods": ["baseline", "untrained-history", "memory-retained", "capacity-current-retained", "inference-off-retained", "trained-off-retained", "untrained-local-one"],
+  "population": "Exactly the250 test queries in the previously frozen Samford scene-index adaptation_queries.test, with its adaptation_history and fixed1876-tile test gallery. No query filtering by any model, success or recoverability. This fold is disjoint from actual352 training and208 validation query/history source files of the current heads.",
+  "retrieval": "Rerun original full-pool CPU MSGV after global-descriptor Top20 over the unchanged regional test gallery. Never insert a GT reference. No need to download new data; immutable source feature cache is reused.",
+  "stopping": "Frozen V02 evaluation engine: complete all methods and all seeds per chronological query, then stop if any primary memory model changes original success into RTE above10m. Never auto-resume a stopped prefix.",
+  "scope": "First test of the latest frozen heads on the complete previously declared Samford spatial test fold. Samford is the adapter training forest; test query/history and map regions are separated. Earlier baseline and earlier memory methods on this fold were already inspected, so this is expanded held-out development evidence, not a newly blind forest or the full1309-query official task. V04 remains untouched final recording holdout. No new training, gates, encoder changes or external odometry."
+}

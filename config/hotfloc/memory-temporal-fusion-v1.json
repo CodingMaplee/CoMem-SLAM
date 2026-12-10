@@ -1,0 +1,14 @@
+{
+  "name": "Current-preserving, recency-prioritized predicted geometry memory baseline",
+  "temporal_experiment": "/output/hotfloc/memory-temporal-alignment-v1",
+  "voxel_m": 0.4,
+  "current_xy_radius_m": 30.0,
+  "conditions": ["current-reencoded", "latest-history", "all-history"],
+  "primary_condition": "all-history",
+  "policy": "Keep every original current point unchanged. In current coordinates, add centroids only in 0.4m cells not already represented, newest history first. Crop historical additions to the same 30m XY support as original current preprocessing. Never remove current points or select histories by GT success.",
+  "alignment_input": "Only estimated_history_to_current from the frozen cloud-only relative registration; no truth, external odometry or motion prior.",
+  "reference": "Same pre-frozen V5 current-only seed42 reference per query. Recompute fused query encoding and registration, never reuse old success labels.",
+  "repeat_current_control": "Three exact copies with identity transforms add zero cells and yield exactly the unchanged current input.",
+  "new_training": false,
+  "scope": "Simple geometry-fusion baseline before learning a new memory architecture. Not proof of neural-memory contribution. All 104 natural queries retained. No GT-aligned cloud enters the encoder."
+}

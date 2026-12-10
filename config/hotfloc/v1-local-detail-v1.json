@@ -1,0 +1,19 @@
+{
+  "output": "/output/hotfloc/v1-local-detail-v1",
+  "parent": "/output/hotfloc/geotransformer-memory-v1",
+  "retained": "/output/hotfloc/geotransformer-retained-hypotheses-v1/seed-42",
+  "seed": 42,
+  "arms": ["cross", "within"],
+  "detail": {"dim": 128, "hidden": 32, "heads": 4, "neighbors": 8, "radius_m": 4.0, "scale_m": 2.0, "bound": 0.03},
+  "updates": 200,
+  "accumulate": 2,
+  "evaluate_every": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "scope": "Add one local detail residual to trained retained V1. Preserve each history's original up-to128 coarse/2048 fine points, current conditioning, coarse proposals, all old V1 parameters, original current evidence, nonlearning retained starts and original solver. No structural compression, retrieval/encoder changes or new fusion rule.",
+  "training": "Warm-start both arms from the exact original memory best.pt, freeze every existing V1 parameter. Train only the added attention, equal initialization and original400 Samford query/slot draws, original fine NLL+0.1 coarse objective and old labels. No GT inference or extra downloads. Current-fine vs own-history-fine is the only arm difference.",
+  "selection": "Same208 Samford validation at0/50/100/150/200; rank new severe vs original/V1, main success, strict success, fixed original-success mean translation/rotation; earlier ties. QCAT never selects weights.",
+  "transfer": "Only if cross best validation gains at least1 strict success over retained V1, main success does not fall, and cross is no worse than within on main/strict; then fixed checkpoints QCAT753 with old retained V1 and same-capacity control. Otherwise stop at bounded experiment and report negative/ambiguous result.",
+  "stop": "New final RTE>10m on an original-current OR retained-V1 success: preserve partial and ask before further training or expansion. No active model replacement, Git commit or push. Previous authorization to count errors applied to the prior frozen QCAT completion only."
+}

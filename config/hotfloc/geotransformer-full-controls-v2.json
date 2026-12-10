@@ -1,0 +1,15 @@
+{
+  "output": "/output/hotfloc/geotransformer-full-controls-v2",
+  "parent": "/output/hotfloc/geotransformer-memory-v1",
+  "repeat": "/output/hotfloc/geotransformer-memory-repeat-v2",
+  "parent_no_temporal": "/output/hotfloc/geotransformer-memory-v1-no-temporal-training",
+  "k04": "/output/hotfloc/geotransformer-k04-holdout-v1",
+  "retained_parent": "/output/hotfloc/geotransformer-retained-hypotheses-v1",
+  "seeds": [42, 43, 44],
+  "scenes": ["samford", "qcat", "k04"],
+  "arms": ["capacity-current-retained", "trained-coarse-original-fine-retained", "original-coarse-trained-fine-retained", "untrained-local-one", "untrained-local-two"],
+  "selection": "All fixed984 natural development queries in original order, all three training seeds. No outcome selection or retraining. The six previously inspected cases are included without oversampling.",
+  "budget": "All histories retain original128 coarse nodes/2048 fine points/64 coarse pairs. Current capacity and both hybrid arms receive the same original-history native seeds as the existing memory-retained arm. Untrained-local-one adds up to one original LGR local pose per history, matching the three extra starts of memory-retained; untrained-local-two adds up to two, a higher compute control. Original inlier votes descending with stable ties determine local-pose order; do not filter by GT, estimated success or transform distance. Log available, requested and distinct poses; a maximum is not a guarantee of equal useful hypotheses.",
+  "stopping": "Primary memory-retained must reproduce its frozen complete result and retain the previous stop rule: original-baseline success followed by primary memory RTE above10m pauses the complete batch. Counterfactual ablations and nonlearned controls are recorded in full, including severe failures, and never silently promoted to the primary method.",
+  "scope": "Development evidence only. Model inference receives observations only, not cached training labels or truth. Timing records shared diagnostic work, not end-to-end deployment latency. Existing current evidence, weights, solver and earlier results are immutable."
+}

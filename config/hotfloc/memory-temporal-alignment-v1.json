@@ -1,0 +1,18 @@
+{
+  "name": "Point-cloud-only causal temporal alignment and current-pose propagation",
+  "dataset_index": "/output/hotfloc/memory-ranking-v4-real-data/dataset-index.json",
+  "prior_diagnostic": "/output/hotfloc/memory-history-diagnostic-v1",
+  "reference_selection": "/output/hotfloc/memory-ranking-v5-real-success/seed-42/current-only/evaluations.json",
+  "selection_policy": "Frozen V5 seed-42 current-only validation-loss-best reference, identical reference for direct current and every temporal control; no new ranking or oracle reference selection.",
+  "history_order": "oldest to newest, approximately 6/4/2 seconds; retain all 104 queries and all three histories",
+  "relative_direction": "history_to_current: source history, target current; anchor/history to positive/current in original predict_pair",
+  "relative_inputs": "Only history/current point clouds and frozen features, no odometry, IMU, GPS, map, GT poses, motion initialization, or retrieval scores.",
+  "relative_thresholds": [[0.2, 1.0], [0.5, 2.0], [2.0, 5.0]],
+  "fine_inlier_radii_m": [0.4, 0.8, 1.6],
+  "current_pose_threshold": [2.0, 5.0],
+  "primary_history_index": 2,
+  "temporal_control": "T_map_from_current = T_map_from_history @ inverse(T_current_from_history). Both factors are original network predictions. Report current-timestamp errors, not historical-timestamp success.",
+  "selection_limit": "Newest history is fixed before evaluation; all lags reported, never choose the best historical pose using truth.",
+  "new_training": false,
+  "scope": "Feasibility baseline using frozen neural registration, not a newly trained memory network or complete SLAM system. GT is used only after inference for labels and diagnostics. Previously inspected forests are development data."
+}

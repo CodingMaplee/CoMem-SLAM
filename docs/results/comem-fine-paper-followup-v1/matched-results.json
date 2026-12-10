@@ -1,0 +1,2186 @@
+{
+  "qcat": {
+    "total": 753,
+    "pending": [],
+    "populations": {
+      "all": {
+        "scores": {
+          "baseline": {
+            "n": 753,
+            "main": 670,
+            "strict": 633,
+            "rejected": 0,
+            "median_rte": 0.4961460293602644,
+            "median_rre": 0.6161681959856667
+          },
+          "untrained-history": {
+            "n": 753,
+            "main": 694,
+            "strict": 677,
+            "rejected": 0,
+            "median_rte": 0.4749916323876253,
+            "median_rre": 0.5757889304260023
+          },
+          "memory-42": {
+            "n": 753,
+            "main": 698,
+            "strict": 679,
+            "rejected": 0,
+            "median_rte": 0.4768454586585138,
+            "median_rre": 0.5498163210514118
+          },
+          "absolute-42": {
+            "n": 753,
+            "main": 701,
+            "strict": 682,
+            "rejected": 0,
+            "median_rte": 0.4775131443274512,
+            "median_rre": 0.547365950981147
+          },
+          "kiss": {
+            "n": 753,
+            "main": 0,
+            "strict": 0,
+            "rejected": 739,
+            "median_rte": 25.588176755638806,
+            "median_rre": 139.32656504915542
+          },
+          "cast": {
+            "n": 753,
+            "main": 30,
+            "strict": 26,
+            "rejected": 0,
+            "median_rte": 59.889823423852064,
+            "median_rre": 85.90250413494282
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 31,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 54,
+              "lost": 5
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 7,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 12,
+              "lost": 7
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 3,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 4,
+              "lost": 1
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 701,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 682,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 671,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 656,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "eligible": {
+        "scores": {
+          "baseline": {
+            "n": 753,
+            "main": 670,
+            "strict": 633,
+            "rejected": 0,
+            "median_rte": 0.4961460293602644,
+            "median_rre": 0.6161681959856667
+          },
+          "untrained-history": {
+            "n": 753,
+            "main": 694,
+            "strict": 677,
+            "rejected": 0,
+            "median_rte": 0.4749916323876253,
+            "median_rre": 0.5757889304260023
+          },
+          "memory-42": {
+            "n": 753,
+            "main": 698,
+            "strict": 679,
+            "rejected": 0,
+            "median_rte": 0.4768454586585138,
+            "median_rre": 0.5498163210514118
+          },
+          "absolute-42": {
+            "n": 753,
+            "main": 701,
+            "strict": 682,
+            "rejected": 0,
+            "median_rte": 0.4775131443274512,
+            "median_rre": 0.547365950981147
+          },
+          "kiss": {
+            "n": 753,
+            "main": 0,
+            "strict": 0,
+            "rejected": 739,
+            "median_rte": 25.588176755638806,
+            "median_rre": 139.32656504915542
+          },
+          "cast": {
+            "n": 753,
+            "main": 30,
+            "strict": 26,
+            "rejected": 0,
+            "median_rte": 59.889823423852064,
+            "median_rre": 85.90250413494282
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 31,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 54,
+              "lost": 5
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 7,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 12,
+              "lost": 7
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 3,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 4,
+              "lost": 1
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 701,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 682,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 671,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 656,
+              "lost": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "samford": {
+    "total": 1309,
+    "pending": [],
+    "populations": {
+      "all": {
+        "scores": {
+          "baseline": {
+            "n": 1309,
+            "main": 1231,
+            "strict": 312,
+            "rejected": 0,
+            "median_rte": 1.1287553780039956,
+            "median_rre": 0.59794197508733
+          },
+          "untrained-history": {
+            "n": 1309,
+            "main": 1239,
+            "strict": 299,
+            "rejected": 0,
+            "median_rte": 1.1297051203793593,
+            "median_rre": 0.5999150304587845
+          },
+          "memory-42": {
+            "n": 1309,
+            "main": 1241,
+            "strict": 323,
+            "rejected": 0,
+            "median_rte": 1.1225734510229282,
+            "median_rre": 0.576655009720447
+          },
+          "absolute-42": {
+            "n": 1309,
+            "main": 1242,
+            "strict": 323,
+            "rejected": 0,
+            "median_rte": 1.123130927432476,
+            "median_rre": 0.5750642479072181
+          },
+          "kiss": {
+            "n": 1309,
+            "main": 0,
+            "strict": 0,
+            "rejected": 1271,
+            "median_rte": 17.567373677482202,
+            "median_rre": 130.13351681555807
+          },
+          "cast": {
+            "n": 1309,
+            "main": 111,
+            "strict": 9,
+            "rejected": 0,
+            "median_rte": 131.66122171460606,
+            "median_rre": 94.27064443863428
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 14,
+              "lost": 3
+            },
+            "strict": {
+              "recovered": 62,
+              "lost": 51
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 3,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 56,
+              "lost": 32
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 5
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 1242,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 323,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 1135,
+              "lost": 4
+            },
+            "strict": {
+              "recovered": 321,
+              "lost": 7
+            }
+          }
+        }
+      },
+      "eligible": {
+        "scores": {
+          "baseline": {
+            "n": 1309,
+            "main": 1231,
+            "strict": 312,
+            "rejected": 0,
+            "median_rte": 1.1287553780039956,
+            "median_rre": 0.59794197508733
+          },
+          "untrained-history": {
+            "n": 1309,
+            "main": 1239,
+            "strict": 299,
+            "rejected": 0,
+            "median_rte": 1.1297051203793593,
+            "median_rre": 0.5999150304587845
+          },
+          "memory-42": {
+            "n": 1309,
+            "main": 1241,
+            "strict": 323,
+            "rejected": 0,
+            "median_rte": 1.1225734510229282,
+            "median_rre": 0.576655009720447
+          },
+          "absolute-42": {
+            "n": 1309,
+            "main": 1242,
+            "strict": 323,
+            "rejected": 0,
+            "median_rte": 1.123130927432476,
+            "median_rre": 0.5750642479072181
+          },
+          "kiss": {
+            "n": 1309,
+            "main": 0,
+            "strict": 0,
+            "rejected": 1271,
+            "median_rte": 17.567373677482202,
+            "median_rre": 130.13351681555807
+          },
+          "cast": {
+            "n": 1309,
+            "main": 111,
+            "strict": 9,
+            "rejected": 0,
+            "median_rte": 131.66122171460606,
+            "median_rre": 94.27064443863428
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 14,
+              "lost": 3
+            },
+            "strict": {
+              "recovered": 62,
+              "lost": 51
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 3,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 56,
+              "lost": 32
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 5
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 1242,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 323,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 1135,
+              "lost": 4
+            },
+            "strict": {
+              "recovered": 321,
+              "lost": 7
+            }
+          }
+        }
+      },
+      "eligible_training_disjoint": {
+        "scores": {
+          "baseline": {
+            "n": 954,
+            "main": 917,
+            "strict": 241,
+            "rejected": 0,
+            "median_rte": 1.1118548337868321,
+            "median_rre": 0.5420757484371174
+          },
+          "untrained-history": {
+            "n": 954,
+            "main": 922,
+            "strict": 233,
+            "rejected": 0,
+            "median_rte": 1.1121547772286418,
+            "median_rre": 0.5357789487753617
+          },
+          "memory-42": {
+            "n": 954,
+            "main": 923,
+            "strict": 247,
+            "rejected": 0,
+            "median_rte": 1.111056418326879,
+            "median_rre": 0.5270109915167044
+          },
+          "absolute-42": {
+            "n": 954,
+            "main": 923,
+            "strict": 248,
+            "rejected": 0,
+            "median_rte": 1.1111565615136811,
+            "median_rre": 0.525943817399128
+          },
+          "kiss": {
+            "n": 954,
+            "main": 0,
+            "strict": 0,
+            "rejected": 941,
+            "median_rte": 17.361932534034224,
+            "median_rre": 146.58285351853758
+          },
+          "cast": {
+            "n": 954,
+            "main": 4,
+            "strict": 0,
+            "rejected": 0,
+            "median_rte": 131.59598367865436,
+            "median_rre": 107.69635383611686
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 6,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 40,
+              "lost": 33
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 40,
+              "lost": 25
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 0,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 4,
+              "lost": 3
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 923,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 248,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 919,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 248,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "eligible_outside_development_queries": {
+        "scores": {
+          "baseline": {
+            "n": 1101,
+            "main": 1025,
+            "strict": 296,
+            "rejected": 0,
+            "median_rte": 1.1104016391869371,
+            "median_rre": 0.620711858907979
+          },
+          "untrained-history": {
+            "n": 1101,
+            "main": 1033,
+            "strict": 281,
+            "rejected": 0,
+            "median_rte": 1.114914400223488,
+            "median_rre": 0.6191380569307977
+          },
+          "memory-42": {
+            "n": 1101,
+            "main": 1035,
+            "strict": 302,
+            "rejected": 0,
+            "median_rte": 1.1103012006646846,
+            "median_rre": 0.602008444258701
+          },
+          "absolute-42": {
+            "n": 1101,
+            "main": 1036,
+            "strict": 303,
+            "rejected": 0,
+            "median_rte": 1.1103012006646846,
+            "median_rre": 0.600980915153704
+          },
+          "kiss": {
+            "n": 1101,
+            "main": 0,
+            "strict": 0,
+            "rejected": 1066,
+            "median_rte": 17.772814820930183,
+            "median_rre": 131.87257570463134
+          },
+          "cast": {
+            "n": 1101,
+            "main": 111,
+            "strict": 9,
+            "rejected": 0,
+            "median_rte": 132.8062577989454,
+            "median_rre": 92.16698610092672
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 14,
+              "lost": 3
+            },
+            "strict": {
+              "recovered": 55,
+              "lost": 48
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 3,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 51,
+              "lost": 29
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 4
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 1036,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 303,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 929,
+              "lost": 4
+            },
+            "strict": {
+              "recovered": 301,
+              "lost": 7
+            }
+          }
+        }
+      }
+    }
+  },
+  "cs-karawatha-local": {
+    "total": 588,
+    "pending": [],
+    "populations": {
+      "all": {
+        "scores": {
+          "baseline": {
+            "n": 588,
+            "main": 372,
+            "strict": 207,
+            "rejected": 0,
+            "median_rte": 1.4186419069270406,
+            "median_rre": 0.9855213827866477
+          },
+          "untrained-history": {
+            "n": 588,
+            "main": 379,
+            "strict": 211,
+            "rejected": 0,
+            "median_rte": 1.3819871221884332,
+            "median_rre": 0.9008957126606001
+          },
+          "memory-42": {
+            "n": 588,
+            "main": 383,
+            "strict": 213,
+            "rejected": 0,
+            "median_rte": 1.3807065980886528,
+            "median_rre": 0.8976398586422929
+          },
+          "absolute-42": {
+            "n": 588,
+            "main": 384,
+            "strict": 213,
+            "rejected": 0,
+            "median_rte": 1.3822502893962554,
+            "median_rre": 0.8858267173229847
+          },
+          "kiss": {
+            "n": 588,
+            "main": 0,
+            "strict": 0,
+            "rejected": 574,
+            "median_rte": 20.225653609165654,
+            "median_rre": 135.78575462867994
+          },
+          "cast": {
+            "n": 588,
+            "main": 0,
+            "strict": 0,
+            "rejected": 0,
+            "median_rte": 61.12924856453044,
+            "median_rre": 61.14167431696076
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 14,
+              "lost": 2
+            },
+            "strict": {
+              "recovered": 11,
+              "lost": 5
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 6,
+              "lost": 1
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 3
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 0,
+              "lost": 0
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 384,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 213,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 384,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 213,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "eligible": {
+        "scores": {
+          "baseline": {
+            "n": 588,
+            "main": 372,
+            "strict": 207,
+            "rejected": 0,
+            "median_rte": 1.4186419069270406,
+            "median_rre": 0.9855213827866477
+          },
+          "untrained-history": {
+            "n": 588,
+            "main": 379,
+            "strict": 211,
+            "rejected": 0,
+            "median_rte": 1.3819871221884332,
+            "median_rre": 0.9008957126606001
+          },
+          "memory-42": {
+            "n": 588,
+            "main": 383,
+            "strict": 213,
+            "rejected": 0,
+            "median_rte": 1.3807065980886528,
+            "median_rre": 0.8976398586422929
+          },
+          "absolute-42": {
+            "n": 588,
+            "main": 384,
+            "strict": 213,
+            "rejected": 0,
+            "median_rte": 1.3822502893962554,
+            "median_rre": 0.8858267173229847
+          },
+          "kiss": {
+            "n": 588,
+            "main": 0,
+            "strict": 0,
+            "rejected": 574,
+            "median_rte": 20.225653609165654,
+            "median_rre": 135.78575462867994
+          },
+          "cast": {
+            "n": 588,
+            "main": 0,
+            "strict": 0,
+            "rejected": 0,
+            "median_rte": 61.12924856453044,
+            "median_rre": 61.14167431696076
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 14,
+              "lost": 2
+            },
+            "strict": {
+              "recovered": 11,
+              "lost": 5
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 6,
+              "lost": 1
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 3
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 0,
+              "lost": 0
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 384,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 213,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 384,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 213,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "eligible_training_disjoint": {
+        "scores": {
+          "baseline": {
+            "n": 388,
+            "main": 228,
+            "strict": 183,
+            "rejected": 0,
+            "median_rte": 1.0823059141683826,
+            "median_rre": 0.8430662141815173
+          },
+          "untrained-history": {
+            "n": 388,
+            "main": 228,
+            "strict": 183,
+            "rejected": 0,
+            "median_rte": 1.0778124626822811,
+            "median_rre": 0.7961658778646568
+          },
+          "memory-42": {
+            "n": 388,
+            "main": 228,
+            "strict": 184,
+            "rejected": 0,
+            "median_rte": 1.0725216928909167,
+            "median_rre": 0.8012424868849097
+          },
+          "absolute-42": {
+            "n": 388,
+            "main": 228,
+            "strict": 184,
+            "rejected": 0,
+            "median_rte": 1.0731920021091068,
+            "median_rre": 0.7987109712922067
+          },
+          "kiss": {
+            "n": 388,
+            "main": 0,
+            "strict": 0,
+            "rejected": 381,
+            "median_rte": 21.243857463615846,
+            "median_rre": 141.2438365790013
+          },
+          "cast": {
+            "n": 388,
+            "main": 0,
+            "strict": 0,
+            "rejected": 0,
+            "median_rte": 45.7673387862022,
+            "median_rre": 48.34814852462398
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 2,
+              "lost": 2
+            },
+            "strict": {
+              "recovered": 3,
+              "lost": 2
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 1,
+              "lost": 1
+            },
+            "strict": {
+              "recovered": 1,
+              "lost": 0
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 0,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 0,
+              "lost": 0
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 228,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 184,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 228,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 184,
+              "lost": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "cs-venman-local": {
+    "total": 75,
+    "pending": [],
+    "populations": {
+      "all": {
+        "scores": {
+          "baseline": {
+            "n": 75,
+            "main": 70,
+            "strict": 61,
+            "rejected": 0,
+            "median_rte": 0.3426862723130565,
+            "median_rre": 0.8793583304916471
+          },
+          "untrained-history": {
+            "n": 75,
+            "main": 70,
+            "strict": 66,
+            "rejected": 0,
+            "median_rte": 0.3778376729372979,
+            "median_rre": 0.7270514049482772
+          },
+          "memory-42": {
+            "n": 75,
+            "main": 71,
+            "strict": 68,
+            "rejected": 0,
+            "median_rte": 0.399694428132267,
+            "median_rre": 0.7293410459625812
+          },
+          "absolute-42": {
+            "n": 75,
+            "main": 71,
+            "strict": 70,
+            "rejected": 0,
+            "median_rte": 0.3759122005788284,
+            "median_rre": 0.72289627360315
+          },
+          "kiss": {
+            "n": 75,
+            "main": 0,
+            "strict": 0,
+            "rejected": 75,
+            "median_rte": null,
+            "median_rre": null
+          },
+          "cast": {
+            "n": 75,
+            "main": 0,
+            "strict": 0,
+            "rejected": 0,
+            "median_rte": 84.32516792562117,
+            "median_rre": 70.9941531753381
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 9,
+              "lost": 0
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 4,
+              "lost": 0
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 0,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 2,
+              "lost": 0
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 71,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 70,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 71,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 70,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "eligible": {
+        "scores": {
+          "baseline": {
+            "n": 75,
+            "main": 70,
+            "strict": 61,
+            "rejected": 0,
+            "median_rte": 0.3426862723130565,
+            "median_rre": 0.8793583304916471
+          },
+          "untrained-history": {
+            "n": 75,
+            "main": 70,
+            "strict": 66,
+            "rejected": 0,
+            "median_rte": 0.3778376729372979,
+            "median_rre": 0.7270514049482772
+          },
+          "memory-42": {
+            "n": 75,
+            "main": 71,
+            "strict": 68,
+            "rejected": 0,
+            "median_rte": 0.399694428132267,
+            "median_rre": 0.7293410459625812
+          },
+          "absolute-42": {
+            "n": 75,
+            "main": 71,
+            "strict": 70,
+            "rejected": 0,
+            "median_rte": 0.3759122005788284,
+            "median_rre": 0.72289627360315
+          },
+          "kiss": {
+            "n": 75,
+            "main": 0,
+            "strict": 0,
+            "rejected": 75,
+            "median_rte": null,
+            "median_rre": null
+          },
+          "cast": {
+            "n": 75,
+            "main": 0,
+            "strict": 0,
+            "rejected": 0,
+            "median_rte": 84.32516792562117,
+            "median_rre": 70.9941531753381
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 9,
+              "lost": 0
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 4,
+              "lost": 0
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 0,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 2,
+              "lost": 0
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 71,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 70,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 71,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 70,
+              "lost": 0
+            }
+          }
+        }
+      },
+      "eligible_training_disjoint": {
+        "scores": {
+          "baseline": {
+            "n": 75,
+            "main": 70,
+            "strict": 61,
+            "rejected": 0,
+            "median_rte": 0.3426862723130565,
+            "median_rre": 0.8793583304916471
+          },
+          "untrained-history": {
+            "n": 75,
+            "main": 70,
+            "strict": 66,
+            "rejected": 0,
+            "median_rte": 0.3778376729372979,
+            "median_rre": 0.7270514049482772
+          },
+          "memory-42": {
+            "n": 75,
+            "main": 71,
+            "strict": 68,
+            "rejected": 0,
+            "median_rte": 0.399694428132267,
+            "median_rre": 0.7293410459625812
+          },
+          "absolute-42": {
+            "n": 75,
+            "main": 71,
+            "strict": 70,
+            "rejected": 0,
+            "median_rte": 0.3759122005788284,
+            "median_rre": 0.72289627360315
+          },
+          "kiss": {
+            "n": 75,
+            "main": 0,
+            "strict": 0,
+            "rejected": 75,
+            "median_rte": null,
+            "median_rre": null
+          },
+          "cast": {
+            "n": 75,
+            "main": 0,
+            "strict": 0,
+            "rejected": 0,
+            "median_rte": 84.32516792562117,
+            "median_rre": 70.9941531753381
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 9,
+              "lost": 0
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 1,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 4,
+              "lost": 0
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 0,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 2,
+              "lost": 0
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 71,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 70,
+              "lost": 0
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 71,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 70,
+              "lost": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "riverside": {
+    "total": 470,
+    "pending": [],
+    "populations": {
+      "all": {
+        "scores": {
+          "baseline": {
+            "n": 470,
+            "main": 399,
+            "strict": 355,
+            "rejected": 0,
+            "median_rte": 0.2160818288143733,
+            "median_rre": 0.49123012346243994
+          },
+          "untrained-history": {
+            "n": 470,
+            "main": 409,
+            "strict": 387,
+            "rejected": 0,
+            "median_rte": 0.1764518284508214,
+            "median_rre": 0.35754641280307664
+          },
+          "memory-42": {
+            "n": 470,
+            "main": 409,
+            "strict": 387,
+            "rejected": 0,
+            "median_rte": 0.17415870591275465,
+            "median_rre": 0.3576332873728477
+          },
+          "absolute-42": {
+            "n": 470,
+            "main": 419,
+            "strict": 401,
+            "rejected": 0,
+            "median_rte": 0.1649051106794763,
+            "median_rre": 0.34259437503999113
+          },
+          "four-level": {
+            "n": 470,
+            "main": 435,
+            "strict": 430,
+            "rejected": 0,
+            "median_rte": 0.1536094747772711,
+            "median_rre": 0.2946738205327812
+          },
+          "kiss": {
+            "n": 470,
+            "main": 416,
+            "strict": 386,
+            "rejected": 13,
+            "median_rte": 0.22511968514218575,
+            "median_rre": 0.7898154466009994
+          },
+          "cast": {
+            "n": 470,
+            "main": 448,
+            "strict": 447,
+            "rejected": 0,
+            "median_rte": 0.1609786598349505,
+            "median_rre": 0.3331898604796577
+          },
+          "kiss-history": {
+            "n": 470,
+            "main": 217,
+            "strict": 156,
+            "rejected": 130,
+            "median_rte": 0.5565728786530058,
+            "median_rre": 2.016419948695858
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 23,
+              "lost": 3
+            },
+            "strict": {
+              "recovered": 47,
+              "lost": 1
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 10,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 14,
+              "lost": 0
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 10,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 14,
+              "lost": 0
+            }
+          },
+          "four-level": {
+            "main": {
+              "recovered": 5,
+              "lost": 21
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 34
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 25,
+              "lost": 22
+            },
+            "strict": {
+              "recovered": 42,
+              "lost": 27
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 2,
+              "lost": 31
+            },
+            "strict": {
+              "recovered": 1,
+              "lost": 47
+            }
+          },
+          "kiss-history": {
+            "main": {
+              "recovered": 205,
+              "lost": 3
+            },
+            "strict": {
+              "recovered": 250,
+              "lost": 5
+            }
+          }
+        }
+      },
+      "eligible": {
+        "scores": {
+          "baseline": {
+            "n": 465,
+            "main": 395,
+            "strict": 351,
+            "rejected": 0,
+            "median_rte": 0.21724790893797513,
+            "median_rre": 0.4871177832536397
+          },
+          "untrained-history": {
+            "n": 465,
+            "main": 405,
+            "strict": 383,
+            "rejected": 0,
+            "median_rte": 0.17763675290395464,
+            "median_rre": 0.3580634464865567
+          },
+          "memory-42": {
+            "n": 465,
+            "main": 405,
+            "strict": 383,
+            "rejected": 0,
+            "median_rte": 0.1773774878239942,
+            "median_rre": 0.3580634464865567
+          },
+          "absolute-42": {
+            "n": 465,
+            "main": 414,
+            "strict": 396,
+            "rejected": 0,
+            "median_rte": 0.16559773324221588,
+            "median_rre": 0.34226680288255457
+          },
+          "four-level": {
+            "n": 465,
+            "main": 431,
+            "strict": 426,
+            "rejected": 0,
+            "median_rte": 0.15358789999533257,
+            "median_rre": 0.29312096642058266
+          },
+          "kiss": {
+            "n": 465,
+            "main": 412,
+            "strict": 382,
+            "rejected": 12,
+            "median_rte": 0.2252689091069094,
+            "median_rre": 0.791531195737763
+          },
+          "cast": {
+            "n": 465,
+            "main": 443,
+            "strict": 442,
+            "rejected": 0,
+            "median_rte": 0.1611264483680265,
+            "median_rre": 0.3334213415148487
+          },
+          "kiss-history": {
+            "n": 465,
+            "main": 215,
+            "strict": 155,
+            "rejected": 128,
+            "median_rte": 0.56018204496088,
+            "median_rre": 2.0151699271183614
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 22,
+              "lost": 3
+            },
+            "strict": {
+              "recovered": 46,
+              "lost": 1
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 9,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 13,
+              "lost": 0
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 9,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 13,
+              "lost": 0
+            }
+          },
+          "four-level": {
+            "main": {
+              "recovered": 4,
+              "lost": 21
+            },
+            "strict": {
+              "recovered": 4,
+              "lost": 34
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 24,
+              "lost": 22
+            },
+            "strict": {
+              "recovered": 41,
+              "lost": 27
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 2,
+              "lost": 31
+            },
+            "strict": {
+              "recovered": 1,
+              "lost": 47
+            }
+          },
+          "kiss-history": {
+            "main": {
+              "recovered": 202,
+              "lost": 3
+            },
+            "strict": {
+              "recovered": 246,
+              "lost": 5
+            }
+          }
+        },
+        "paired_block_intervals_vs": {
+          "baseline": {
+            "block_queries": 20,
+            "draws": 10000,
+            "percentile_interval_pp": {
+              "main": [
+                2.150537634408602,
+                6.236559139784946
+              ],
+              "strict": [
+                7.5,
+                11.875
+              ]
+            }
+          },
+          "memory-42": {
+            "block_queries": 20,
+            "draws": 10000,
+            "percentile_interval_pp": {
+              "main": [
+                0.6896551724137931,
+                3.3333333333333335
+              ],
+              "strict": [
+                1.5053763440860215,
+                4.166666666666667
+              ]
+            }
+          }
+        }
+      },
+      "eligible_training_disjoint": {
+        "scores": {
+          "baseline": {
+            "n": 465,
+            "main": 395,
+            "strict": 351,
+            "rejected": 0,
+            "median_rte": 0.21724790893797513,
+            "median_rre": 0.4871177832536397
+          },
+          "untrained-history": {
+            "n": 465,
+            "main": 405,
+            "strict": 383,
+            "rejected": 0,
+            "median_rte": 0.17763675290395464,
+            "median_rre": 0.3580634464865567
+          },
+          "memory-42": {
+            "n": 465,
+            "main": 405,
+            "strict": 383,
+            "rejected": 0,
+            "median_rte": 0.1773774878239942,
+            "median_rre": 0.3580634464865567
+          },
+          "absolute-42": {
+            "n": 465,
+            "main": 414,
+            "strict": 396,
+            "rejected": 0,
+            "median_rte": 0.16559773324221588,
+            "median_rre": 0.34226680288255457
+          },
+          "four-level": {
+            "n": 465,
+            "main": 431,
+            "strict": 426,
+            "rejected": 0,
+            "median_rte": 0.15358789999533257,
+            "median_rre": 0.29312096642058266
+          },
+          "kiss": {
+            "n": 465,
+            "main": 412,
+            "strict": 382,
+            "rejected": 12,
+            "median_rte": 0.2252689091069094,
+            "median_rre": 0.791531195737763
+          },
+          "cast": {
+            "n": 465,
+            "main": 443,
+            "strict": 442,
+            "rejected": 0,
+            "median_rte": 0.1611264483680265,
+            "median_rre": 0.3334213415148487
+          },
+          "kiss-history": {
+            "n": 465,
+            "main": 215,
+            "strict": 155,
+            "rejected": 128,
+            "median_rte": 0.56018204496088,
+            "median_rre": 2.0151699271183614
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 22,
+              "lost": 3
+            },
+            "strict": {
+              "recovered": 46,
+              "lost": 1
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 9,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 13,
+              "lost": 0
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 9,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 13,
+              "lost": 0
+            }
+          },
+          "four-level": {
+            "main": {
+              "recovered": 4,
+              "lost": 21
+            },
+            "strict": {
+              "recovered": 4,
+              "lost": 34
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 24,
+              "lost": 22
+            },
+            "strict": {
+              "recovered": 41,
+              "lost": 27
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 2,
+              "lost": 31
+            },
+            "strict": {
+              "recovered": 1,
+              "lost": 47
+            }
+          },
+          "kiss-history": {
+            "main": {
+              "recovered": 202,
+              "lost": 3
+            },
+            "strict": {
+              "recovered": 246,
+              "lost": 5
+            }
+          }
+        }
+      }
+    }
+  },
+  "dcc": {
+    "total": 307,
+    "pending": [],
+    "populations": {
+      "all": {
+        "scores": {
+          "baseline": {
+            "n": 307,
+            "main": 268,
+            "strict": 251,
+            "rejected": 0,
+            "median_rte": 0.13833040868489568,
+            "median_rre": 0.3694451973558919
+          },
+          "untrained-history": {
+            "n": 307,
+            "main": 271,
+            "strict": 263,
+            "rejected": 0,
+            "median_rte": 0.12813095662795984,
+            "median_rre": 0.2814878560055018
+          },
+          "memory-42": {
+            "n": 307,
+            "main": 271,
+            "strict": 263,
+            "rejected": 0,
+            "median_rte": 0.12810376016452726,
+            "median_rre": 0.281397875605245
+          },
+          "absolute-42": {
+            "n": 307,
+            "main": 275,
+            "strict": 268,
+            "rejected": 0,
+            "median_rte": 0.12588010939844294,
+            "median_rre": 0.27648052344798224
+          },
+          "four-level": {
+            "n": 307,
+            "main": 284,
+            "strict": 279,
+            "rejected": 0,
+            "median_rte": 0.10599116272321613,
+            "median_rre": 0.20963027445120683
+          },
+          "kiss": {
+            "n": 307,
+            "main": 291,
+            "strict": 286,
+            "rejected": 10,
+            "median_rte": 0.09750313113705723,
+            "median_rre": 0.5246602225263037
+          },
+          "cast": {
+            "n": 307,
+            "main": 289,
+            "strict": 289,
+            "rejected": 0,
+            "median_rte": 0.06946035131352965,
+            "median_rre": 0.2592823694198981
+          },
+          "kiss-history": {
+            "n": 307,
+            "main": 224,
+            "strict": 186,
+            "rejected": 57,
+            "median_rte": 0.238287646432986,
+            "median_rre": 1.0213098399898737
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 7,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 17,
+              "lost": 0
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 4,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 0
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 4,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 0
+            }
+          },
+          "four-level": {
+            "main": {
+              "recovered": 4,
+              "lost": 13
+            },
+            "strict": {
+              "recovered": 7,
+              "lost": 18
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 0,
+              "lost": 16
+            },
+            "strict": {
+              "recovered": 3,
+              "lost": 21
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 1,
+              "lost": 15
+            },
+            "strict": {
+              "recovered": 1,
+              "lost": 22
+            }
+          },
+          "kiss-history": {
+            "main": {
+              "recovered": 60,
+              "lost": 9
+            },
+            "strict": {
+              "recovered": 91,
+              "lost": 9
+            }
+          }
+        }
+      },
+      "eligible": {
+        "scores": {
+          "baseline": {
+            "n": 307,
+            "main": 268,
+            "strict": 251,
+            "rejected": 0,
+            "median_rte": 0.13833040868489568,
+            "median_rre": 0.3694451973558919
+          },
+          "untrained-history": {
+            "n": 307,
+            "main": 271,
+            "strict": 263,
+            "rejected": 0,
+            "median_rte": 0.12813095662795984,
+            "median_rre": 0.2814878560055018
+          },
+          "memory-42": {
+            "n": 307,
+            "main": 271,
+            "strict": 263,
+            "rejected": 0,
+            "median_rte": 0.12810376016452726,
+            "median_rre": 0.281397875605245
+          },
+          "absolute-42": {
+            "n": 307,
+            "main": 275,
+            "strict": 268,
+            "rejected": 0,
+            "median_rte": 0.12588010939844294,
+            "median_rre": 0.27648052344798224
+          },
+          "four-level": {
+            "n": 307,
+            "main": 284,
+            "strict": 279,
+            "rejected": 0,
+            "median_rte": 0.10599116272321613,
+            "median_rre": 0.20963027445120683
+          },
+          "kiss": {
+            "n": 307,
+            "main": 291,
+            "strict": 286,
+            "rejected": 10,
+            "median_rte": 0.09750313113705723,
+            "median_rre": 0.5246602225263037
+          },
+          "cast": {
+            "n": 307,
+            "main": 289,
+            "strict": 289,
+            "rejected": 0,
+            "median_rte": 0.06946035131352965,
+            "median_rre": 0.2592823694198981
+          },
+          "kiss-history": {
+            "n": 307,
+            "main": 224,
+            "strict": 186,
+            "rejected": 57,
+            "median_rte": 0.238287646432986,
+            "median_rre": 1.0213098399898737
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 7,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 17,
+              "lost": 0
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 4,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 0
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 4,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 0
+            }
+          },
+          "four-level": {
+            "main": {
+              "recovered": 4,
+              "lost": 13
+            },
+            "strict": {
+              "recovered": 7,
+              "lost": 18
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 0,
+              "lost": 16
+            },
+            "strict": {
+              "recovered": 3,
+              "lost": 21
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 1,
+              "lost": 15
+            },
+            "strict": {
+              "recovered": 1,
+              "lost": 22
+            }
+          },
+          "kiss-history": {
+            "main": {
+              "recovered": 60,
+              "lost": 9
+            },
+            "strict": {
+              "recovered": 91,
+              "lost": 9
+            }
+          }
+        },
+        "paired_block_intervals_vs": {
+          "baseline": {
+            "block_queries": 20,
+            "draws": 10000,
+            "percentile_interval_pp": {
+              "main": [
+                0.9375,
+                3.9087947882736156
+              ],
+              "strict": [
+                2.9315960912052117,
+                8.469055374592834
+              ]
+            }
+          },
+          "memory-42": {
+            "block_queries": 20,
+            "draws": 10000,
+            "percentile_interval_pp": {
+              "main": [
+                0.3125,
+                2.5
+              ],
+              "strict": [
+                0.625,
+                2.8469750889679717
+              ]
+            }
+          }
+        }
+      },
+      "eligible_training_disjoint": {
+        "scores": {
+          "baseline": {
+            "n": 307,
+            "main": 268,
+            "strict": 251,
+            "rejected": 0,
+            "median_rte": 0.13833040868489568,
+            "median_rre": 0.3694451973558919
+          },
+          "untrained-history": {
+            "n": 307,
+            "main": 271,
+            "strict": 263,
+            "rejected": 0,
+            "median_rte": 0.12813095662795984,
+            "median_rre": 0.2814878560055018
+          },
+          "memory-42": {
+            "n": 307,
+            "main": 271,
+            "strict": 263,
+            "rejected": 0,
+            "median_rte": 0.12810376016452726,
+            "median_rre": 0.281397875605245
+          },
+          "absolute-42": {
+            "n": 307,
+            "main": 275,
+            "strict": 268,
+            "rejected": 0,
+            "median_rte": 0.12588010939844294,
+            "median_rre": 0.27648052344798224
+          },
+          "four-level": {
+            "n": 307,
+            "main": 284,
+            "strict": 279,
+            "rejected": 0,
+            "median_rte": 0.10599116272321613,
+            "median_rre": 0.20963027445120683
+          },
+          "kiss": {
+            "n": 307,
+            "main": 291,
+            "strict": 286,
+            "rejected": 10,
+            "median_rte": 0.09750313113705723,
+            "median_rre": 0.5246602225263037
+          },
+          "cast": {
+            "n": 307,
+            "main": 289,
+            "strict": 289,
+            "rejected": 0,
+            "median_rte": 0.06946035131352965,
+            "median_rre": 0.2592823694198981
+          },
+          "kiss-history": {
+            "n": 307,
+            "main": 224,
+            "strict": 186,
+            "rejected": 57,
+            "median_rte": 0.238287646432986,
+            "median_rre": 1.0213098399898737
+          }
+        },
+        "paired_vs": {
+          "baseline": {
+            "main": {
+              "recovered": 7,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 17,
+              "lost": 0
+            }
+          },
+          "untrained-history": {
+            "main": {
+              "recovered": 4,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 0
+            }
+          },
+          "memory-42": {
+            "main": {
+              "recovered": 4,
+              "lost": 0
+            },
+            "strict": {
+              "recovered": 5,
+              "lost": 0
+            }
+          },
+          "four-level": {
+            "main": {
+              "recovered": 4,
+              "lost": 13
+            },
+            "strict": {
+              "recovered": 7,
+              "lost": 18
+            }
+          },
+          "kiss": {
+            "main": {
+              "recovered": 0,
+              "lost": 16
+            },
+            "strict": {
+              "recovered": 3,
+              "lost": 21
+            }
+          },
+          "cast": {
+            "main": {
+              "recovered": 1,
+              "lost": 15
+            },
+            "strict": {
+              "recovered": 1,
+              "lost": 22
+            }
+          },
+          "kiss-history": {
+            "main": {
+              "recovered": 60,
+              "lost": 9
+            },
+            "strict": {
+              "recovered": 91,
+              "lost": 9
+            }
+          }
+        }
+      }
+    }
+  }
+}

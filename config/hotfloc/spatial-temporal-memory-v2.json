@@ -1,0 +1,32 @@
+{
+  "name": "Spatial temporal feature memory pilot v2: calibrated null read",
+  "output": "/output/hotfloc/spatial-temporal-memory-v2",
+  "scope": "Versioned correction prompted by V1 mean null probability near98% and unscaled LayerNorm residual; same development pilot data and controls, not a new untouched test. Original V1 results remain immutable.",
+  "model": {
+    "dim": 128,
+    "num_heads": 4,
+    "hidden_dim": 256,
+    "initial_spatial_scale_m": 5.0,
+    "residual_bound": 0.1
+  },
+  "max_history_nodes_per_observation": 128,
+  "token_selection": "Unchanged 1m spatial sampler, seed42. Both arms use min(128,current_node_count,history_node_count) tokens per past observation. Current-only repeats current tokens at the same ages; memory uses historical tokens aligned by frozen predicted relative transforms. No GT history filtering.",
+  "seed": 42,
+  "updates": 200,
+  "accumulate": 2,
+  "evaluate_every": 20,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "modes": [
+    "memory",
+    "current-only"
+  ],
+  "training_data": "Existing spatially separated original-current coarse supervision: 123 train,64 validation; the five originally excluded train queries remain reported. Training loss reference positives were selected offline for supervision only. Validation registration uses original MSGV reference.",
+  "checkpoint_selection": "Minimum validation coarse matching loss including exact original initialization at step0; never registration test scores",
+  "test_policy": "No held-out test labels or test inference in this pilot; inspect validation registration only after model selection. Samford has already been inspected in earlier development.",
+  "normalization": "Keep original frozen forest convention and five LGR refinements in this pilot. The normalization/solver controls remain separate.",
+  "geometry_budget_caveat": "Current raw point cloud is unchanged. This feature-memory pilot is a different protocol from the V3 32768-point fusion experiment; compare only against its own same-current-input baseline and same-capacity current-only head. Historical feature tokens are bounded and reused, but end-to-end online compute/communication is not measured.",
+  "architecture_version": 2,
+  "null_read": "Use effective local Gaussian support for null competition. Bound final feature residual by non-null probability so LayerNorm cannot undo the option to ignore history."
+}

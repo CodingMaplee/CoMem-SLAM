@@ -1,0 +1,12 @@
+{
+  "output": "/output/hotfloc/structural-memory-diagnosis-v1",
+  "parent": "/output/hotfloc/structural-memory-v1",
+  "controls": "/output/hotfloc/structural-memory-controls-v2",
+  "conditions": ["validation", "qcat", "raw-crop"],
+  "inference_ablations": ["structure-fixed", "structure-learned", "uniform-writer", "no-current-read", "no-fine-residual", "fine-residual-only", "last-200"],
+  "same_inputs": "Use exact frozen ordinary observations and raw-common-replay tensors; no re-encoding or re-estimation of relative poses.",
+  "loss_audit": "48 train +24 validation prepared examples, fixed supervision patches versus actual predicted64 patches; no updates or new checkpoint selection.",
+  "geometry_audit": "Offline GT NN coverage, patch support and correspondence inlier diagnostics only. GT never passed to matching, attention, fusion or retained-pose generation.",
+  "retained_seed_probe": "Add three untrained native history poses to the same learned structural correspondence evidence, without adding evidence mass. Diagnostic of lost hypotheses, not an equal-compute model result.",
+  "scope": "Known-development, seed42, inference-only interventions; no training, new data, active-model changes or claim of independent generalization."
+}

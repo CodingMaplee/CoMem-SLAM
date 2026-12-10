@@ -1,0 +1,10 @@
+# Original stack, plus build tools pinned for legacy setup.py extensions.
+numpy==1.26.4
+torch==2.1.1
+torchvision==0.16.1
+scipy==1.11.4
+ocnn==2.2.7
+numba==0.59.1
+pytorch-metric-learning==1.1.2
+setuptools==75.8.0
+wheel==0.45.1

@@ -1,0 +1,14 @@
+{
+  "output": "/output/hotfloc/history-length-control-v1",
+  "parent": "/output/hotfloc/independent-v02-exact-msgv-v2",
+  "manifest": "/datasets/hotfloc/independent-v02-v1/manifest.json",
+  "history_counts": [0, 1, 3, 5],
+  "seeds": [42, 43, 44],
+  "policies": ["fixed-per-history", "fixed-total"],
+  "per_history": {"coarse_nodes": 128, "fine_points": 2048, "coarse_pairs": 64},
+  "total": {"coarse_nodes": 384, "fine_points": 6144, "coarse_pairs": 192, "initial_poses": 7},
+  "allocation": "Integer budgets split as evenly as possible in chronological order. Reference remains128nodes/2048fine points and current context128nodes. Cap each source by the actual available current/history points; never pad or duplicate points. Log deficits. Fixed-per-history retains every original native history pose and gives nonlearned control one vote-ranked local pose per history. Fixed-total preserves current plus every learned native history pose, then adds at most6-H starts: latest original native poses first, remaining slots filled by original local poses in recency/rank round robin; local-only control uses that same start count. Preserve chronological order among selected native starts. No truth or estimated correctness selects a pose.",
+  "methods": ["memory-retained", "capacity-current-retained", "untrained-multistart"],
+  "scope": "Mechanism development on all14 V02 queries already evaluated, not blind testing. H3 must exactly reproduce the previous primary memory in both policies. Per-history scaling changes total data and computation; fixed-total controls those maxima but changes per-frame sampling density and may underfill when a cloud is small. H5 extends ages beyond the approximately2/4/6sec training windows; it is a transfer stress condition, not long-term memory.",
+  "stopping": "Complete every configured condition and seed of one natural query, then stop the entire length batch if any memory-retained result changes original baseline success into RTE above10m. Preserve all results and do not auto-resume."
+}

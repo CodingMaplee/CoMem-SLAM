@@ -1,0 +1,203 @@
+{
+  "retrieval": "Shared three-level HOTFLoc++ with MSGV. Horizontal submap-center distances.",
+  "success_subset": "The selected MSGV reference is within 30 m of the query.",
+  "error_population": "All archived evaluation pairs, including failed registrations.",
+  "scenes": {
+    "qcat": {
+      "queries": 753,
+      "gallery": 369,
+      "retrieval_success": 699,
+      "recall": {
+        "10m_r1": 551,
+        "10m_r5": 629,
+        "30m_r1": 699,
+        "30m_r5": 720
+      },
+      "methods": {
+        "baseline": {
+          "main": 670,
+          "main_retrieval_success": 665,
+          "strict": 633,
+          "mean_rte": 7.356048587445131,
+          "mean_rre": 7.120161475044823,
+          "median_rte": 0.4961460293602644,
+          "median_rre": 0.6161681959856667
+        },
+        "memory-42": {
+          "main": 698,
+          "main_retrieval_success": 691,
+          "strict": 679,
+          "mean_rte": 6.984317662790483,
+          "mean_rre": 6.4950107728208675,
+          "median_rte": 0.4768454586585138,
+          "median_rre": 0.5498163210514118
+        },
+        "absolute-42": {
+          "main": 701,
+          "main_retrieval_success": 694,
+          "strict": 682,
+          "mean_rte": 7.03235072334547,
+          "mean_rre": 6.271548145423386,
+          "median_rte": 0.4775131443274512,
+          "median_rre": 0.547365950981147
+        },
+        "egonn": {
+          "main": 432,
+          "main_retrieval_success": 432,
+          "strict": 297,
+          "mean_rte": 12.821241953929414,
+          "mean_rre": 45.58872247629197,
+          "median_rte": 0.7913993611190009,
+          "median_rre": 2.8978241387103587
+        }
+      }
+    },
+    "samford": {
+      "queries": 1309,
+      "gallery": 4528,
+      "retrieval_success": 1254,
+      "recall": {
+        "10m_r1": 944,
+        "10m_r5": 1232,
+        "30m_r1": 1254,
+        "30m_r5": 1265
+      },
+      "methods": {
+        "baseline": {
+          "main": 1231,
+          "main_retrieval_success": 1231,
+          "strict": 312,
+          "mean_rte": 10.755825919388089,
+          "mean_rre": 4.981630124897153,
+          "median_rte": 1.1287553780039956,
+          "median_rre": 0.59794197508733
+        },
+        "memory-42": {
+          "main": 1241,
+          "main_retrieval_success": 1241,
+          "strict": 323,
+          "mean_rte": 10.698592016281001,
+          "mean_rre": 4.816196541635771,
+          "median_rte": 1.1225734510229282,
+          "median_rre": 0.576655009720447
+        },
+        "absolute-42": {
+          "main": 1242,
+          "main_retrieval_success": 1242,
+          "strict": 323,
+          "mean_rte": 10.68375796249581,
+          "mean_rre": 4.919477943831201,
+          "median_rte": 1.123130927432476,
+          "median_rre": 0.5750642479072181
+        },
+        "egonn": {
+          "main": 1145,
+          "main_retrieval_success": 1145,
+          "strict": 150,
+          "mean_rte": 11.53300403450266,
+          "mean_rre": 12.873646388975066,
+          "median_rte": 1.2012159167057768,
+          "median_rre": 1.50592097285763
+        }
+      }
+    },
+    "cs-karawatha": {
+      "queries": 9549,
+      "gallery": 17792,
+      "retrieval_success": 7658,
+      "recall": {
+        "10m_r1": 6123,
+        "10m_r5": 7561,
+        "30m_r1": 7658,
+        "30m_r5": 8317
+      },
+      "methods": {
+        "baseline": {
+          "main": 6554,
+          "main_retrieval_success": 6529,
+          "strict": 4809,
+          "mean_rte": 70.50651096028176,
+          "mean_rre": 20.351161561266412,
+          "median_rte": 0.8474870110145065,
+          "median_rre": 1.030008763111001
+        },
+        "memory-42": {
+          "main": 6774,
+          "main_retrieval_success": 6722,
+          "strict": 5123,
+          "mean_rte": 70.07666506538783,
+          "mean_rre": 20.257183581264616,
+          "median_rte": 0.7742909393560556,
+          "median_rre": 0.9493602461704419
+        },
+        "absolute-42": {
+          "main": 6789,
+          "main_retrieval_success": 6734,
+          "strict": 5133,
+          "mean_rte": 70.01844012119835,
+          "mean_rre": 19.977075698955673,
+          "median_rte": 0.7697231502390999,
+          "median_rre": 0.9447840486886121
+        },
+        "egonn": {
+          "main": 3393,
+          "main_retrieval_success": 3392,
+          "strict": 1118,
+          "mean_rte": 73.22420143047529,
+          "mean_rre": 55.424403807436555,
+          "median_rte": 2.8395887314630754,
+          "median_rre": 11.813859188964331
+        }
+      }
+    },
+    "cs-venman": {
+      "queries": 6398,
+      "gallery": 12383,
+      "retrieval_success": 5993,
+      "recall": {
+        "10m_r1": 4956,
+        "10m_r5": 5508,
+        "30m_r1": 5993,
+        "30m_r5": 6021
+      },
+      "methods": {
+        "baseline": {
+          "main": 5866,
+          "main_retrieval_success": 5862,
+          "strict": 5581,
+          "mean_rte": 20.10814771448208,
+          "mean_rre": 6.785485405752138,
+          "median_rte": 0.3556275556516759,
+          "median_rre": 0.6966258364804684
+        },
+        "memory-42": {
+          "main": 5967,
+          "main_retrieval_success": 5962,
+          "strict": 5876,
+          "mean_rte": 19.974226852651185,
+          "mean_rre": 6.293741010701926,
+          "median_rte": 0.3350182928647127,
+          "median_rre": 0.6374571402283833
+        },
+        "absolute-42": {
+          "main": 5975,
+          "main_retrieval_success": 5971,
+          "strict": 5892,
+          "mean_rte": 19.92261154401097,
+          "mean_rre": 6.315532925643567,
+          "median_rte": 0.3344237553024039,
+          "median_rre": 0.6359924697108875
+        },
+        "egonn": {
+          "main": 1984,
+          "main_retrieval_success": 1984,
+          "strict": 707,
+          "mean_rte": 27.240918619011573,
+          "mean_rre": 66.32813414568713,
+          "median_rte": 4.9022498046027785,
+          "median_rre": 29.063262138550357
+        }
+      }
+    }
+  }
+}

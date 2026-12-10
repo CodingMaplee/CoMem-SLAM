@@ -1,0 +1,5 @@
+# CoMem-SLAM vendors resolved upstream documentation as ordinary Git files.
+# Original upstream rules are preserved in .gitattributes.upstream.
+*.png -filter -diff -merge -text
+*.pdf -filter -diff -merge -text
+*.svg -filter -diff -merge -text

@@ -1,0 +1,43 @@
+{
+  "output": "/output/hotfloc/final-selector-metric-v3",
+  "parent": "/output/hotfloc/final-memory-selector-v1",
+  "new_development": "/output/hotfloc/selector-hard-dev-v2",
+  "model": {
+    "dim": 256,
+    "hidden_dim": 64,
+    "spectral_dim": 896,
+    "spatial_dim": 3,
+    "residual_bound": 4.0
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "modes": [
+    "memory",
+    "current-only"
+  ],
+  "objectives": {
+    "binary": 0.0
+  },
+  "updates": 200,
+  "evaluate_every": 20,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "loss": {
+    "distillation_weight": 0.05,
+    "residual_weight": 0.001
+  },
+  "data_gate": {
+    "minimum_recoverable_new_failures": 3,
+    "minimum_records_with_recoverable_failures": 2
+  },
+  "checkpoint_selection": "Earliest minimum validation composite loss, including0, macro-averaged over the four predeclared groups Samford208,K01,K02,K04. Evaluate the same natural69+208 queries for both objectives and both modes; no outcome-selected validation denominator. These are development scores, never final-test scores.",
+  "batches": "Reuse exact frozenV1 seed-specific200 batches (8hard+8easy) from Samford352, paired across objectives/modes. New forest ground inputs never enter training. Keep original validation regression cases out of training.",
+  "quality": "Only within native successful candidates: prefer at least one actual strict1m/2deg success above all main-only2m/5deg successes. Separate from native success/failure ranking. RTE/RRE are labels only. No threshold/weight search on this cohort.",
+  "stopping": "If any newly best nonzero real-history checkpoint introduces an original-success error over10m on either development set, finish paired same-step control and stop all further training; do not promote it or inspect V04.",
+  "scope": "V1 reader plus ten explicit squared-Euclidean features in the ORIGINAL256D metric: current and each3past-to-candidate distances, maskedmean/min/latest/recency distances, history-current consistency and candidate-relative recency gap. Same186717parammemory/current paired architecture; binarysuccess supervision only, same352training and69+208development, fixed200batches, fullfixedTop20 and originalMSGV/GeoTransformer. No GTinput, odometry, qualityobjective, finaltest or encoder changes."
+}

@@ -1,0 +1,22 @@
+{
+  "output": "/output/hotfloc/local-fine-interaction-v1",
+  "parent": "/output/hotfloc/fine-temporal-memory-v1",
+  "spatial_test_population": "/output/hotfloc/samford-memory-heldout-v1",
+  "seed": 42,
+  "model": {"dim": 128, "hidden_dim": 64, "heads": 4, "residual_bound": 0.1},
+  "arms": ["local-cross", "local-within"],
+  "updates": 200,
+  "accumulate": 2,
+  "evaluate_every": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "inference_chunk_size": 32,
+  "objective": "Existing balanced fine OT true-pair/dustbin NLL; equal weights for nonempty groups. Fixed scale 1. No new coarse or pose loss.",
+  "selection": "All208 Samford validation queries at0/50/100/150/200; rank new severe count, main successes, strict successes, then fixed-original-success mean RTE and RRE; ties earlier. QCAT/spatial test do not select weights.",
+  "training": "All352 spatially isolated Samford training queries, 32 existing fixed uniformly sampled coarse patches/query. Same initialization and 400 seeded query draws in both arms.",
+  "controls": "local-cross: self then simultaneous bidirectional cross; local-within: same parameters, self then self. Both use original current/map fine features, no histories.",
+  "invariants": "Frozen original Top20, MSGV reference, all original256 coarse pairs/patch coordinates/point masks/coarse scores, backbone, original OT100 and native LGR5. Original full current pose/evidence is kept independently, not overwritten or automatically combined with the new side path. No final fusion changes.",
+  "scope": "Step1 capability control only; not a new memory mechanism. Compare with frozen oldV1 descriptively; primary component control is same-parameter local-within. No downloads, active model replacement, Git commit or push.",
+  "stopping": "Stop all further training/evaluation on any actual newly computed side-path prediction with RTE>10m when original HOTFLoc succeeded. Preserve partial results; read-only replay/attribution may continue. Do not hide errors behind original-path fallback."
+}

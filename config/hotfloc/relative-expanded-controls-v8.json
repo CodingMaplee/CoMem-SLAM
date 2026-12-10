@@ -1,0 +1,8 @@
+{
+  "output": "/output/hotfloc/relative-expanded-controls-v8",
+  "expanded_parent": "/output/hotfloc/absolute-expanded-v7",
+  "arms": ["relative-cross", "relative-within", "calibration-within"],
+  "relative_gradient_priority": 4.0,
+  "joint_gradient_scale_bounds": [0.1, 100.0],
+  "scope": "Matched expanded462 training / Samford208+QCAT753 development-validation controls for V7. Exact same cached observations, fixed Top20/MSGV references, zero seed42 parameters,512 draws/targets,256 updates,lr,teacher,6788 parameters,1024x4 proposals,256 context,solver and checkpoints0/128/256. Relative GT-anchor objective reused verbatim from V6; coefficient calibrated by the SAME training-only8-probe gradient-priority4 rule as V7 (not same numeric coefficient across different loss units). Third arm retains calibration+teacher only. No new data, no downloads, no GT inference, no active replacement, no Git commit/push. Stop all further training/evaluation on new final>10m on original/V1 success."
+}

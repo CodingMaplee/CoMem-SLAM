@@ -1,0 +1,22 @@
+{
+  "output": "/output/hotfloc/selector-hard-dev-v2",
+  "dataset": "/datasets/hotfloc/selector-hard-dev-v2",
+  "forest": "Karawatha",
+  "records": ["K-01", "K-02", "K-04"],
+  "ground_metadata": "/datasets/hotfloc/memory-ranking-v3-crossrun/source",
+  "aerial_metadata": "/datasets/hotfloc/geotransformer-k04-holdout-v1/source/aerial-poses.csv",
+  "aerial_run": "2024_07_10_aerial_sample10m",
+  "query_boundary_margin_m": 35.0,
+  "old_ground_centre_separation_m": 65.0,
+  "history_offsets": [-12, -8, -4, 0],
+  "maximum_selected_gap_seconds": 3.0,
+  "query_spacing_m": 10.0,
+  "maximum_queries_per_record_region": 32,
+  "gallery_boundary_buffer_m": 40.0,
+  "maximum_new_payload_bytes": 6442450944,
+  "top_k": 20,
+  "selection": "All eligible official test polygons, sorted by minimum easting; chronological greedy10m spacing, at most32 per record/region. Every intermediate pose from oldest history to current must satisfy the unchanged35m inset, drift exclusion and65m separation from every prior observed Karawatha ground input. Freeze before reading new clouds or registration outcomes.",
+  "gallery": "All aerial centres in the union of ALL three official Karawatha test polygons buffered40m, including distractor polygons. Reduced regional gallery, not full official forest benchmark.",
+  "labels": "Run original unmodified GeoTransformer/LGR for EVERY original descriptorTop20 candidate. GT only for offline RTE/RRE and geometry coverage labels. Keep natural baseline successes, failures with/without recoverable candidates, and unknown/invalid inputs in the report; no outcome-selected denominator.",
+  "scope": "New spatial/time windows from previously sampled recordings; independent source files from all existing memory-method inputs and a different forest from Samford training. Not a new forest or wholly unused recording, not a blind final test. Queries from adjacent windows/repeated routes are correlated. All new cases are development-only; never move known Samford208 failures into training. V04 remains sealed. No external odometry, neural updates or new method inference in this data preparation."
+}

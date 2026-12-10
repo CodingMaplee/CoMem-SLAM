@@ -1,0 +1,23 @@
+{
+  "name": "Samford matched spatial sampler and 32768-point cap v3",
+  "output": "/output/hotfloc/samford-uniform-budget-v3",
+  "previous": "/output/hotfloc/samford-v1",
+  "scope": "Development diagnostic after inspection of V1/V2; no new training and no untouched-test claim. All 1309 queries, same original current-query MSGV reference, same frozen forest weights.",
+  "point_cap": 32768,
+  "per_query_budget": "min(32768, original_current_point_count), exactly equal for both methods; never duplicate points to pad",
+  "methods": ["current-spatial-32768", "history-spatial-32768"],
+  "sampler": "Unchanged coordinate-hash 1m voxel spatial round robin from V2, applied to BOTH current and fused pools",
+  "sampling_cell_m": 1.0,
+  "seeds": [42, 43, 44],
+  "primary_seed": 42,
+  "history_count": 3,
+  "history_voxel_m": 0.4,
+  "history_radius_m": 30.0,
+  "primary_success": {"rte_m_less_than": 2.0, "rre_deg_less_than": 5.0},
+  "secondary_success": {"rte_m_less_than": 1.0, "rre_deg_less_than": 2.0},
+  "block_bootstrap": {"max_consecutive_queries_per_block": 30, "replicates": 20000, "seed": 20261019},
+  "reporting": "Report every seed, paired recoveries/losses, primary and predeclared secondary endpoints, both-success and all-query errors, binding-cap and nonbinding-cap strata, and sampled-current vs original-current effects. Seeds are repeated samplings of the same 1309 queries, not independent additional queries. Seed-averaged per-query deltas are block-bootstrapped without tripling n.",
+  "truth_policy": "No GT-aligned history, no GT filtering, no odometry. Relative estimates reused exactly from the prior observation-only registrar. Poses read for final evaluation only. No hard gates introduced.",
+  "latency_policy": "Record preprocessing, encoding and pair prediction; relative estimates and reference encodings are cached, so timing is not end-to-end online latency. Point counts do not equate octree node counts or compute.",
+  "next_stage": "Finish matched-sampler controls and severe-mismatch tracing before deciding model changes. Do not silently tune on these previously inspected development results or train on held-out test labels."
+}

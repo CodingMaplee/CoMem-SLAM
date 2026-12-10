@@ -1,0 +1,17 @@
+{
+  "output": "/output/hotfloc/selector-failure-attribution-v1",
+  "parent": "/output/hotfloc/selector-hard-dev-v2",
+  "manifest": "/datasets/hotfloc/selector-hard-dev-v2/manifest.json",
+  "fine_depth": 5,
+  "support_radius_m": 1.6,
+  "support_xy_cell_m": 2.0,
+  "geometry_policy": {"positive_query_coverage": 0.2, "positive_reference_coverage": 0.05, "minimum_supported_query_nodes": 32, "minimum_supported_xy_cells": 8, "minimum_supported_xy_span_m": 6.0, "negative_query_coverage": 0.02, "negative_reference_coverage": 0.02},
+  "support_workers": 6,
+  "population": "Exactly25 queries with no native success in originalTop20, from frozen69 cohort. Full69 query/full3039map fine-node support is context. Include all4 recoverable original failures and deterministic first/middle/last baseline-success controls in each record that has successes (K01,K02), not K04 which has none.",
+  "diagnostic_references": "For each target/control, originalMSGV selection, maximum harmonic bidirectional-support reference within originalTop20, maximum harmonic support across entire3039gallery (prefer geometry-positive if available), and XY-nearest recorded reference. Deduplicate exact pairs. GT-reference branches are offline diagnostics only, never inserted into actual retrieval or reported as benchmark gains.",
+  "solver": "Capture original local hypotheses, five global iterations, original fine correspondences and weights without altering outputs. Always extend original correspondence refinement by15steps to20, never choose a step by GT. Separate GT-seeded same-correspondence20steps and GT-inlier-filtered weightedProcrustes are clearly marked diagnostic bounds, never a proposed method.",
+  "icp": {"voxel_m": 0.8, "max_correspondence_m": 2.0, "max_iterations": 50, "starts": ["recorded-pose", "original-estimate"]},
+  "dense_metrics_radii_m": [0.4, 0.8, 1.6, 4.0],
+  "cross_record": "For every25 target, choose XY-nearest current query from each other record within15m using metadata only. Run original native target->peer, peer->target's full-gallery geometry-best aerial reference, and target->same aerial. Compare observation-only transform cycle, dense fits and recorded-pose errors. These are GT-assisted pair choices for diagnosis, not deployable peer discovery.",
+  "scope": "Post-hoc diagnosis authorized2026-10-21. First chronological K04/original reference pilot was already inspected before this expanded frozen recipe. No training, downloads, new candidate policy, source pose correction, threshold tuning, V04, or benchmark replacement. Geometry fit alone cannot prove recorded ground truth is wrong; use multi-reference and cross-record consistency as evidence, preserving uncertainty."
+}

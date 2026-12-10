@@ -1,0 +1,16 @@
+{
+  "name": "Natural causal-history complementarity diagnosis; no training",
+  "dataset_index": "/output/hotfloc/memory-ranking-v4-real-data/dataset-index.json",
+  "trained_experiment": "/output/hotfloc/memory-ranking-v5-real-success",
+  "voxel_m": 0.8,
+  "radii_m": [0.8, 1.6, 3.2],
+  "primary_radius_m": 1.6,
+  "feature_correspondence_radius_m": 3.2,
+  "repeat_support_observations": 2,
+  "scope": "All 104 natural queries and their frozen Top-20; three pre-existing ranking-recoverable cases receive additional original-solver historical-pair probes.",
+  "geometry": "Undo original per-cloud normalization, transform using offline ground truth into the current query frame, then voxelize. Compute coverage on each fixed reference, so adding history cannot change the denominator.",
+  "history_probes": "Run each of three original historical submaps against each of the same 20 references for all three previously identified recovery cases. No ground-truth pose enters the neural network or solver.",
+  "limitations": "GT-aligned support is a diagnostic of available geometric evidence, not a learned-memory output or deployment result. Two-observation support is a proximity proxy, not semantic or dynamic-object verification. Historical-pair success is evaluated at the historical pose; it is not current-pose localization without a motion estimate.",
+  "new_training": false,
+  "new_downloads": false
+}

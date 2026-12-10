@@ -1,0 +1,19 @@
+{
+  "output": "/output/hotfloc/task-aligned-memory-loss-v1",
+  "parent": "/output/hotfloc/structural-memory-v1",
+  "controls": "/output/hotfloc/structural-memory-controls-v2",
+  "seed": 42,
+  "updates": 200,
+  "evaluate_every": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "arms": ["memory-original", "memory-balanced", "current-original", "current-balanced"],
+  "loss": "Balanced fine loss averages positive-pair and unmatched NLL as two groups when present; negative-only examples remain. A fixed scalar determined from TRAIN step0 mean loss matches initial fine-loss magnitude to the original objective; coarse coefficient remains0.1. No train/val label or point changes.",
+  "initialization": "Train all four arms from the exact same seed42 StructuralGeoTransformer initialization; same200query draws and optimizer. Original-loss arms are re-run so all arms use identical checkpoint selection.",
+  "checkpoint_selection": "Samford24validation only at0/50/100/150/200: minimize original-success >10m failures, then maximize final main successes, then strict successes, then minimize mean translation over fixed original-success queries, then mean rotation over the same set. Exact ties keep earlier step. Neither QCAT nor crops choose weights.",
+  "evaluation": "48ordinary evaluation queries plus16fixed raw-common-replay windows, same original full current hypothesis and reference, original128/1024auxiliary caps, no native history seeds added. Report each arm and oldV1, fixed current and memory references; all failures retained.",
+  "sparse_training_caveat": "14/48training windows have unequal actual counts between memory/current representations; same caps and parameters, exact within-representation loss comparison. Evaluation caps match exactly.",
+  "scope": "Known-development, one seed. No new data/downloads, encoder changes, active-backend changes, Git commits or pushes. True-pair supervision is training/offline only.",
+  "stop": "Complete the frozen four-arm experiment. Do not expand to larger datasets or automatically replace activeV1 if selected models add any original-success >10m failure or fail to show a clear paired advantage; archive all outcomes and resolve the issue before expansion."
+}

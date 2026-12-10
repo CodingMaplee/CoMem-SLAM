@@ -1,0 +1,18 @@
+{
+  "output": "/output/hotfloc/geometric-registration-control-v1",
+  "population": "/output/hotfloc/geotransformer-full-controls-v2/plan.json",
+  "scenes": ["samford", "qcat", "k04"],
+  "seeds": [42, 43, 44],
+  "normal_radius_m": 2.0,
+  "normal_max_nn": 30,
+  "fpfh_radius_m": 5.0,
+  "fpfh_max_nn": 100,
+  "correspondence_distance_m": 1.6,
+  "ransac_max_iterations": 100000,
+  "ransac_confidence": 0.999,
+  "ransac_n": 3,
+  "edge_length_checker": 0.9,
+  "fgr_iterations": 64,
+  "icp_iterations": 30,
+  "scope": "Independent classical current-query registration, same fixed HOTFLoc-retrieved reference and same sampled2048 current/reference fine-node coordinates. No learned features, no history, no initial GT or baseline pose. Four outputs: FPFH-FGR, FPFH-RANSAC, and each followed by explicitly separate point-to-plane ICP. This is a classical complement, not a replacement for a modern learned external comparator or a complete retrieval comparison. Fixed parameters follow the structure of Open3D official global-registration tutorial; metric-scale values are declared before outcomes."
+}

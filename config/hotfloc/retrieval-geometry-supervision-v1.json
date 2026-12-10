@@ -1,0 +1,26 @@
+{
+  "output": "/output/hotfloc/retrieval-geometry-supervision-v1",
+  "parent": "/output/hotfloc/global-descriptor-memory-v1",
+  "source_index": "/output/hotfloc/samford-v1/scene-index.json",
+  "splits": ["train", "validation"],
+  "fine_depth": 5,
+  "radius_m": 1.6,
+  "xy_cell_m": 2.0,
+  "geometry_policy": {
+    "positive_query_coverage": 0.2,
+    "positive_reference_coverage": 0.05,
+    "minimum_supported_query_nodes": 32,
+    "minimum_supported_xy_cells": 8,
+    "minimum_supported_xy_span_m": 6.0,
+    "negative_query_coverage": 0.02,
+    "negative_reference_coverage": 0.02
+  },
+  "registration_label_candidates": {
+    "original_global_top_k": 20,
+    "extra_geometry_positives": 4,
+    "extra_positive_per_history_top20": 1
+  },
+  "candidate_policy": "Offline supervision only: all original current Top20, up to4 highest harmonic bidirectional-support geometry positives in the whole split gallery, and up to1 geometry-positive current reference from each past descriptor's own Top20. Deterministic gallery-index tie order. Never select by actual registration outcome. These extra labeled pairs must not be inserted into real evaluation Top20.",
+  "label_policy": "Geometry proxies and frozen original pair-registration success are separate fields. Geometry-positive original failures remain positive hard examples; intermediate support is unknown, not negative. GT aligns point nodes for offline labels only. All original descriptor observation files, earlier sources and outputs remain immutable.",
+  "scope": "Train352 and validation208 only; no test feature/label files, test predictions, QCAT or V04 read. Full split-gallery geometry labels and capped actual pair labels are supervision/development diagnostics, not deployable retrieval or benchmark success counts. No new network training before this audit establishes supervision quality and validation recoverability."
+}

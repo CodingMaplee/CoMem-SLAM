@@ -1,0 +1,19 @@
+{
+  "output": "/output/hotfloc/absolute-expanded-v7",
+  "parent_trial": "/output/hotfloc/frame-evidence-v5",
+  "natural_train_index": "/output/hotfloc/memory-ranking-v4-real-data/dataset-index.json",
+  "regional_dev_root": "/output/hotfloc/selector-hard-dev-v2",
+  "regional_train_records": ["K-01", "K-02"],
+  "qcat_data": "/output/hotfloc/geotransformer-memory-v1/qcat/data.json",
+  "qcat_archive": "/output/hotfloc/geotransformer-retained-hypotheses-v1/seed-42/qcat",
+  "qcat_index": "/output/hotfloc/memory-retrieval-v2/qcat-index.json",
+  "qcat_cache": "/output/hotfloc/memory-retrieval-v2/clouds",
+  "updates": 256,
+  "accumulate": 2,
+  "evaluate_every": 128,
+  "arms": ["joint-cross", "joint-within"],
+  "absolute_gradient_priority": 4.0,
+  "joint_gradient_scale_bounds": [0.1, 100.0],
+  "minimum_train_probe_gt_gain": 0.000001,
+  "scope": "Expanded real training352+60natural previously-training queries+50K01/K02 former development-validation queries. QCAT753 and originalSamford208 remain validation-only; QCAT was inspected historically, not a blind test. No K04/V02/V04 enters training. No downloads or synthetic inputs. Fixed original stored Top20/MSGV references, frozen base and V1, same predictions-only historical alignment, unchanged solver. Both arms use same512 draws covering every training row once then baseline-failure weighted repeats, same1024x4 coverage/256 context. Absolute post-acceptance GT-support loss plus absolute correspondence calibration and teacher preservation; training-only gradient scale frozen before validation. No Git commit/push or active replacement."
+}

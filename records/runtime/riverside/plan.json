@@ -1,0 +1,436 @@
+{
+  "samples": [
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943708728017449.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718372501481826.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943704027745490.bin",
+        "Riverside/Riverside_02/Ouster/1565943705927747737.bin",
+        "Riverside/Riverside_02/Ouster/1565943707428000914.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943717134397154.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718102403941075.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943714128137510.bin",
+        "Riverside/Riverside_02/Ouster/1565943715132556650.bin",
+        "Riverside/Riverside_02/Ouster/1565943716133927806.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943727527800476.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718108702304205.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943723634061235.bin",
+        "Riverside/Riverside_02/Ouster/1565943724834178480.bin",
+        "Riverside/Riverside_02/Ouster/1565943726134139300.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943804634593931.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718395006839747.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943802134319579.bin",
+        "Riverside/Riverside_02/Ouster/1565943803033825032.bin",
+        "Riverside/Riverside_02/Ouster/1565943803834253279.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943811533947354.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718126207167426.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943809334468654.bin",
+        "Riverside/Riverside_02/Ouster/1565943810134032295.bin",
+        "Riverside/Riverside_02/Ouster/1565943810834359795.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943835227951547.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718424100497546.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943832028151200.bin",
+        "Riverside/Riverside_02/Ouster/1565943833627654199.bin",
+        "Riverside/Riverside_02/Ouster/1565943834427982176.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943843227495496.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718157701944034.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943840827782576.bin",
+        "Riverside/Riverside_02/Ouster/1565943841627745694.bin",
+        "Riverside/Riverside_02/Ouster/1565943842427961436.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943850428084468.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718438905028508.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943848026326198.bin",
+        "Riverside/Riverside_02/Ouster/1565943848825997322.bin",
+        "Riverside/Riverside_02/Ouster/1565943849628184816.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943857628711981.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718446007837362.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943855228898904.bin",
+        "Riverside/Riverside_02/Ouster/1565943856028857736.bin",
+        "Riverside/Riverside_02/Ouster/1565943856829129468.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943865925809321.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718205100955193.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943862830200388.bin",
+        "Riverside/Riverside_02/Ouster/1565943863830234771.bin",
+        "Riverside/Riverside_02/Ouster/1565943864831813819.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943885530219936.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718481399895012.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943882430105085.bin",
+        "Riverside/Riverside_02/Ouster/1565943883530147619.bin",
+        "Riverside/Riverside_02/Ouster/1565943884530333020.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943893629667582.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718235606678900.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943890930330883.bin",
+        "Riverside/Riverside_02/Ouster/1565943891829981509.bin",
+        "Riverside/Riverside_02/Ouster/1565943892729634317.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943901324605059.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718242800637792.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943898624741635.bin",
+        "Riverside/Riverside_02/Ouster/1565943899525018993.bin",
+        "Riverside/Riverside_02/Ouster/1565943900424703329.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943959629303507.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718258103939236.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943956128988209.bin",
+        "Riverside/Riverside_02/Ouster/1565943957329326355.bin",
+        "Riverside/Riverside_02/Ouster/1565943958529414460.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943968025556892.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718505804032802.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943965524973822.bin",
+        "Riverside/Riverside_02/Ouster/1565943966424817919.bin",
+        "Riverside/Riverside_02/Ouster/1565943967225610041.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943975224735107.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718272803887596.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943972825195255.bin",
+        "Riverside/Riverside_02/Ouster/1565943973625006751.bin",
+        "Riverside/Riverside_02/Ouster/1565943974425022291.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943982224885358.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718517499308892.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943980032838635.bin",
+        "Riverside/Riverside_02/Ouster/1565943980832606973.bin",
+        "Riverside/Riverside_02/Ouster/1565943981532608252.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565943997730805547.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718095704402531.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565943995626518916.bin",
+        "Riverside/Riverside_02/Ouster/1565943996326501708.bin",
+        "Riverside/Riverside_02/Ouster/1565943997031235143.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944004023940535.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718299404055574.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944001924881560.bin",
+        "Riverside/Riverside_02/Ouster/1565944002624658379.bin",
+        "Riverside/Riverside_02/Ouster/1565944003324852919.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944012524703047.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718307106775956.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944010324805444.bin",
+        "Riverside/Riverside_02/Ouster/1565944011125053373.bin",
+        "Riverside/Riverside_02/Ouster/1565944011824908289.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944019224804090.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718313403902965.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944016924371312.bin",
+        "Riverside/Riverside_02/Ouster/1565944017724791073.bin",
+        "Riverside/Riverside_02/Ouster/1565944018524438253.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944026124901356.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718558404593686.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944023724476896.bin",
+        "Riverside/Riverside_02/Ouster/1565944024524252331.bin",
+        "Riverside/Riverside_02/Ouster/1565944025324509877.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944036124500253.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718566703376642.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944031824771269.bin",
+        "Riverside/Riverside_02/Ouster/1565944033024631825.bin",
+        "Riverside/Riverside_02/Ouster/1565944034424391854.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944048025012761.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718576798307937.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944045024497621.bin",
+        "Riverside/Riverside_02/Ouster/1565944046124450847.bin",
+        "Riverside/Riverside_02/Ouster/1565944047124610880.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944055124890365.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718583203351314.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944052530709774.bin",
+        "Riverside/Riverside_02/Ouster/1565944053430019801.bin",
+        "Riverside/Riverside_02/Ouster/1565944054324689128.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944064026072282.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718592498113510.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944060525860596.bin",
+        "Riverside/Riverside_02/Ouster/1565944061425703726.bin",
+        "Riverside/Riverside_02/Ouster/1565944062525799852.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944074424612114.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718094902433512.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944071726880625.bin",
+        "Riverside/Riverside_02/Ouster/1565944072627087694.bin",
+        "Riverside/Riverside_02/Ouster/1565944073527308872.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944081624165453.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718101702366414.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944079223702196.bin",
+        "Riverside/Riverside_02/Ouster/1565944080023883225.bin",
+        "Riverside/Riverside_02/Ouster/1565944080824155798.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944089625971076.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718108010349423.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944086624310843.bin",
+        "Riverside/Riverside_02/Ouster/1565944087524097683.bin",
+        "Riverside/Riverside_02/Ouster/1565944088526017529.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944120031692426.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718116407171678.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944117531952184.bin",
+        "Riverside/Riverside_02/Ouster/1565944118431748176.bin",
+        "Riverside/Riverside_02/Ouster/1565944119231785502.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944126523977161.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718398508501328.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944124432010569.bin",
+        "Riverside/Riverside_02/Ouster/1565944125131123905.bin",
+        "Riverside/Riverside_02/Ouster/1565944125823683616.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944133523865156.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718405504201294.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944131423777508.bin",
+        "Riverside/Riverside_02/Ouster/1565944132123809810.bin",
+        "Riverside/Riverside_02/Ouster/1565944132823840161.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944149629781138.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718147209567554.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944147530153055.bin",
+        "Riverside/Riverside_02/Ouster/1565944148230034163.bin",
+        "Riverside/Riverside_02/Ouster/1565944148929631956.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944160923710020.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718161106219162.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944158723796022.bin",
+        "Riverside/Riverside_02/Ouster/1565944159424057262.bin",
+        "Riverside/Riverside_02/Ouster/1565944160124003479.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944167923507449.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718440406794897.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944165523315457.bin",
+        "Riverside/Riverside_02/Ouster/1565944166323351986.bin",
+        "Riverside/Riverside_02/Ouster/1565944167123538230.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944175323531906.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718197801476526.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944172723459028.bin",
+        "Riverside/Riverside_02/Ouster/1565944173523575996.bin",
+        "Riverside/Riverside_02/Ouster/1565944174423515075.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944185024504239.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718456700617117.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944181026857500.bin",
+        "Riverside/Riverside_02/Ouster/1565944182127159653.bin",
+        "Riverside/Riverside_02/Ouster/1565944183427308507.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944214128553942.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718242800637792.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944211427835886.bin",
+        "Riverside/Riverside_02/Ouster/1565944212328087335.bin",
+        "Riverside/Riverside_02/Ouster/1565944213228570119.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944227730275553.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718494507890793.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944220925112805.bin",
+        "Riverside/Riverside_02/Ouster/1565944223125004480.bin",
+        "Riverside/Riverside_02/Ouster/1565944225629916755.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944237724285404.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718502899320811.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944235024847714.bin",
+        "Riverside/Riverside_02/Ouster/1565944235925554972.bin",
+        "Riverside/Riverside_02/Ouster/1565944236825319509.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944246424938187.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718510007356481.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944242525070504.bin",
+        "Riverside/Riverside_02/Ouster/1565944243325100603.bin",
+        "Riverside/Riverside_02/Ouster/1565944244125175139.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944252824922919.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718515604174652.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944250624626022.bin",
+        "Riverside/Riverside_02/Ouster/1565944251325036687.bin",
+        "Riverside/Riverside_02/Ouster/1565944252124942716.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944275032434437.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718299404055574.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944272932655975.bin",
+        "Riverside/Riverside_02/Ouster/1565944273632159698.bin",
+        "Riverside/Riverside_02/Ouster/1565944274332165893.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944281325809528.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718542305096766.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944279224712301.bin",
+        "Riverside/Riverside_02/Ouster/1565944279924439479.bin",
+        "Riverside/Riverside_02/Ouster/1565944280624137869.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944316326257877.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718556998555445.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944313026308843.bin",
+        "Riverside/Riverside_02/Ouster/1565944314226251410.bin",
+        "Riverside/Riverside_02/Ouster/1565944315326164618.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944324826472067.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718326205296938.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944321926211489.bin",
+        "Riverside/Riverside_02/Ouster/1565944322826262826.bin",
+        "Riverside/Riverside_02/Ouster/1565944323826607658.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944336323975389.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718574198707428.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944332925598370.bin",
+        "Riverside/Riverside_02/Ouster/1565944334123908747.bin",
+        "Riverside/Riverside_02/Ouster/1565944335224462614.bin"
+      ]
+    },
+    {
+      "id": "Riverside/Riverside_02/Ouster/1565944344823466699.bin",
+      "reference": "Riverside/Riverside_01/Ouster/1564718580804896409.bin",
+      "history": [
+        "Riverside/Riverside_02/Ouster/1565944342024002312.bin",
+        "Riverside/Riverside_02/Ouster/1565944342924060383.bin",
+        "Riverside/Riverside_02/Ouster/1565944343823369370.bin"
+      ]
+    }
+  ]
+}

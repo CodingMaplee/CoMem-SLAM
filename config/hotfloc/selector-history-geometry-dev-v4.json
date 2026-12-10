@@ -1,0 +1,9 @@
+{
+  "output": "/output/hotfloc/selector-history-geometry-dev-v4",
+  "parent": "/output/hotfloc/selector-hard-dev-v2",
+  "population": "All69 previously frozen natural development queries; all3past slots, current originalTop20 unchanged, no outcome-selected subset.",
+  "rules": ["original-msgv", "latest-history", "history-mean-logit", "history-recency-logit", "equal-current-history-logit"],
+  "recency_scale_seconds": 4.0,
+  "scope": "Frozen original completeCPU MSGV reads historical local point-cloud features against each current20reference. Extra up to3MSGV calls per query; not equal-compute method comparison. Evaluate selected references using current-query native backend labels, not historical pose success. No training, pose/GTofcurrent/history input, externalodometry, finaltest or V04. Historical slot oracle is an offline availability diagnostic, never the deployable method score.",
+  "next_training_gate": "Only automatically expand to full training-evidence extraction if a predeclared fixed-history rule strictly increases natural main successes without losing any original success or creating a severe regression. Otherwise document evidence and pause new final-selector training for a research-direction decision; do not tune coefficients on these69 queries."
+}

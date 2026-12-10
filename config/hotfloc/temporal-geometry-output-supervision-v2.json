@@ -1,0 +1,6 @@
+{
+  "output": "/output/hotfloc/temporal-geometry-output-supervision-v2",
+  "parent_relation_trial": "/output/hotfloc/temporal-correspondence-geometry-v1",
+  "direct_node_fraction": 0.9,
+  "scope": "One loss-routing change on the identical6821-parameter relation network. Original combined node-quality weight remains0.1: 10percent supervises the auxiliary quality head,90percent the actual pre-tanh fine-logit residual. Pair-quality weight0.05, fine NLL, all400 original draws, initial weights,200updates per within/cross arm, cache/proposals/solver remain identical. No QCAT tuning, new dataset, encoder or active model changes."
+}

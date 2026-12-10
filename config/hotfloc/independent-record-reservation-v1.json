@@ -1,0 +1,14 @@
+{
+  "output": "/output/hotfloc/independent-record-reservation-v1",
+  "forest": "Venman",
+  "records": {"V-02": "independent-development", "V-04": "reserved-final-test"},
+  "metadata": "/datasets/hotfloc/memory-ranking-v4-real/source",
+  "query_boundary_margin_m": 35.0,
+  "minimum_old_ground_centre_separation_m": 65.0,
+  "history_offsets": [-20, -16, -12, -8, -4, 0],
+  "maximum_selected_gap_seconds": 3.0,
+  "minimum_query_spacing_m": 10.0,
+  "maximum_queries_per_region": 64,
+  "sampling_seed": 20261020,
+  "scope": "Metadata-only reservation, no registration outcomes, clouds or descriptors inspected. Reserve five past slots so H0/H1/H3/H5 can use identical current queries later. V-02/V-04 have no observations in existing dataset manifests at reservation time. The original backbone was trained on Venman outside its official held-out polygons; this is new-record/new-region testing of the new memory method, not an unseen-forest claim. A shared aerial map may already have been viewed. Do not evaluate reserved-final-test until model, budgets, comparators and checkpoint rule are frozen."
+}

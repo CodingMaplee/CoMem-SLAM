@@ -1,0 +1,11 @@
+{
+  "output": "/output/hotfloc/registration-runtime-v1",
+  "population": "/output/hotfloc/geotransformer-memory-v1/qcat/data.json",
+  "index": "/output/hotfloc/memory-retrieval-v2/qcat-index.json",
+  "map_cache": "/output/hotfloc/memory-retrieval-v2/clouds",
+  "model": "/output/hotfloc/geotransformer-memory-v1/memory/best.pt",
+  "cold_uniform_windows": 12,
+  "continuous_prefix_queries": 24,
+  "scope": "QCAT submap-level causal replay. Fresh application feature caches for ground data, pre-encoded static aerial map; OS page cache and GPU kernels are not flushed. Cold windows selected uniformly in time, continuous replay uses the fixed first24 queries. Raw LiDAR scanning/submap construction, model loading and static-map preparation are excluded from per-query latency and reported separately where measured. Both all past-to-current original matches and all original historical map matches supplying retained native poses are charged to memory. No external odometry, labels, GT reference selection or network retuning. Only seed42 checkpoint used for cost; this is not another independent accuracy population.",
+  "msgv_implementation": "Original full-pool CPU execution, no candidate chunking, same implementation in every compared pipeline. CPU time is charged to every method."
+}

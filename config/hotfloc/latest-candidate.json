@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "version": "memory-geometric-correspondence-v1-2026-11-05",
+  "selected_at": "2026-11-05",
+  "primary_head_seed": 42,
+  "architecture": {
+    "memory": "Frozen MemoryGeoTransformerV1, real causal history<=3",
+    "head": "PreCenteredTemporalGeometryAttention within each observation",
+    "v1_added_parameters": 132357,
+    "head_total_parameters": 6821,
+    "head_trainable_parameters": 6788,
+    "source_groups": 1024,
+    "candidates_per_source": 4,
+    "context_nodes": 256,
+    "top20_and_msgv": "original-frozen",
+    "fine_objective": "OT calibration + absolute accepted-correspondence GT support +0.1 teacher preservation",
+    "absolute_weight": 7.812731213358732
+  },
+  "heads": {
+    "42": {
+      "path": "outputs/hotfloc/absolute-expanded-v7/joint-within/best.pt",
+      "sha256": "d8b6cf406cfcf29e38cced92e195581f48f22e54b35e9596a76eb29521ca523e",
+      "selected_step": 256
+    },
+    "43": {
+      "path": "outputs/hotfloc/geometry-objective-multiseed-v9/seed-43/absolute-within/best.pt",
+      "sha256": "f66f5e0e2f8acf1496bc32e723f8aa2c38fe2b28fe7f815f3a5e5d014abec647",
+      "selected_step": 128
+    },
+    "44": {
+      "path": "outputs/hotfloc/geometry-objective-multiseed-v9/seed-44/absolute-within/best.pt",
+      "sha256": "b2154aa8cd4efc85856d8e30344d0a576e6c5c6ce9bb446cc290f14161e4256d",
+      "selected_step": 128
+    }
+  },
+  "frozen_v1_checkpoint": {
+    "path": "outputs/hotfloc/geotransformer-memory-v1/memory/best.pt",
+    "sha256": "9a12779c02cef829448ca96304d8f1ce0d0d3544289f6418d3a6d2efdbf80f25"
+  },
+  "numerical_sources_sha256": {
+    "scripts/run-hotfloc-latest-candidate.py": "7117b8da7cb6fa55aef6f08d3597c28ace4b5afa7aafaa89147504fdd1fa4108",
+    "scripts/run-hotfloc-final-registration-v10.py": "41433f9fc88a596765054d3522068ac8df7403e01099bba205411df31738f596",
+    "comem/experiments/final_registration_v10.py": "9e8797e248407b8c33f4917490e974eb3ff2e32f20742680452dac478e10101e",
+    "comem/models/memory_geotransformer_v1.py": "0a1691064261488c1773026bdccff2674b14d52e51e0ae6654ef0e19a78568fa",
+    "comem/experiments/geotransformer_memory.py": "802408379459687e9e8d01cb6227fc21c2ac7f08064933d302507ba902757573",
+    "comem/models/current_competition_precenter_v3.py": "1e7a26c4e6990a756d5d81f93e2055b06b7b208ff061f5f791fddb055ba45726",
+    "comem/models/temporal_geometry_v1.py": "ad1d14aef237568b7be6269c15e8af9f96b383a7649e6ee57b5ee4983a6f4111",
+    "comem/experiments/frame_evidence_v5.py": "f74bf8bae0088acaef57f14015cccf7b63e1866962a7d7e2744fbb63cac8ce0b",
+    "comem/experiments/temporal_geometry_v1.py": "f661dbc8b03a7c611f9251e410c951e28ff080515684fdedc59ef222fb4b6f0d",
+    "comem/experiments/current_competition_v1.py": "7317efc7685130ee5cc15bac05332b0daddd3851aa47a9321ba8663815bca21f",
+    "comem/experiments/absolute_support_v7.py": "75c5aecf78f0054b0033214dd5132b0c0342e20303a766b759e27774146e1421",
+    "comem/runtime/joint_correspondence_evidence.py": "29b837a9f49c1dfd72157a8481fa184603992f6cd2d53ee469e0810ec84e34a4",
+    "comem/runtime/hypothesis_preserving_fusion.py": "2992dcc636b34bde172e294fb71f33976784af903e9425f2034f2fd04e1bbea0",
+    "comem/runtime/final_pose_retention.py": "6aadbbf027671f883c702fb65983d2dd68625a6db04f73de31f84e339ea3aa46",
+    "comem/runtime/geometry_budget.py": "fe6589611ef0441c5337bebef21c548fb6814f30f7ba516e9abf21d02b58aeb7",
+    "comem/evaluation/temporal_correspondence_geometry.py": "ab0238058d7bde0d62df3e0f7af8e12dfca5e2ff60cbdfc3bc26edfbca82cd2d",
+    "comem/evaluation/temporal_alignment.py": "20a17c27cb0d6d0b2fb4af750d7e90f0a776c56916409bfd0ca2f5d0bbd55dc2",
+    "config/hotfloc/frame-evidence-v5.json": "1abd63163a34ad1480ecf8f0ed3200992fbf5402b39698f8ecbbbeb2dbe3e5bb",
+    "config/hotfloc/absolute-expanded-v7.json": "02f173ab1446f902e997d538121381dfe52fc27179704a2b9f910bd61758cdfe",
+    "config/hotfloc/geometry-objective-multiseed-v9.json": "1edc5832781bf8d39488e35ada49216b57255213458a3680c93aaeccb38d5f97",
+    "config/hotfloc/final-registration-v10.json": "6298f4685bd29034854b1fc476344a7dc129afc08a9f6e1f479796dfc91202e8",
+    "config/hotfloc/active-backend.json": "c2bfafb7a0e06f235d42983252b2d0981b190c914a250cf5489911f7fafb2ffc"
+  },
+  "evidence_sha256": {
+    "docs/paper-method-comparison-v1-current-2026-11-05.md": "0c41dea50fbdcfab5f74b4644112cb4f33f3f7c6b2d7fc95c89174b771d391f0",
+    "docs/results/geometry-objective-multiseed-v9/summary.json": "bc06779b05e6c17924d255762ba19ea7a366c881942161fc6f02c9a32e20611d",
+    "docs/results/final-registration-v10/summary.json": "944221436d121282be5a368cd968a811b866c15eb3ac9a6c26ded9882442099b",
+    "docs/results/final-registration-v10/samford-stop.json": "3aa1182de9d06dfc1ba00555d08ae0d9b3a83d729e062444ecd0985f430c1d6d",
+    "docs/results/final-registration-v10/samford-severe-case.json": "47b06cbd9481bee72179f7467eb9911bd8d09406ea2337f90d8ba6c7bb34aa0b",
+    "docs/results/final-registration-v10/release-tests-2026-11-05.xml": "ed01db98d55328334b64866aa0a28e32c78dd27276fd9918562aca7df3f466d6",
+    "docs/results/final-registration-v10/actual-transfer-recoveries.png": "f14d332956db95db3b2585a4b3f142e420b16e86f8e4544f0507fc0197a4cfb1",
+    "docs/results/final-registration-v10/transfer-figure-provenance.json": "1ea295f6dbb4c83eaa0f59384dad92c040a31e593901122ae6cb50752638e366"
+  },
+  "evaluation_status": {
+    "status": "paused-severe-condition",
+    "complete_transfer_units": 4,
+    "transfer_queries_completed": 2715,
+    "transfer_queries_planned": 50860,
+    "samford_prefix_queries": 1275,
+    "samford_planned_queries": 1309,
+    "wild_record_pairs_evaluated": 0,
+    "wild_record_pairs_planned": 24,
+    "development": "QCAT753/Samford208 used for checkpoint selection; not blind tests",
+    "known_samford_failure": "Original success, V1 already failed26.74m; candidate A remains failed26.78m; no result removed",
+    "independence": "Physical observation identity audit applied across CS/Wild directory aliases"
+  },
+  "scope": "Research candidate release; original active V1 backend unchanged. Verification is read-only, not a fresh full benchmark. Only candidate head initialization differs across42/43/44; frozen V1, data order and observation sampling remain the same. Official backbone weights, datasets and feature caches are external."
+}

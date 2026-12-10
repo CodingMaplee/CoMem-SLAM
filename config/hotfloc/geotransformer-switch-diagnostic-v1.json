@@ -1,0 +1,12 @@
+{
+  "output": "/output/hotfloc/geotransformer-switch-diagnostic-v1",
+  "parent": "/output/hotfloc/geotransformer-memory-v1",
+  "repeat": "/output/hotfloc/geotransformer-memory-repeat-v2",
+  "parent_no_temporal": "/output/hotfloc/geotransformer-memory-v1-no-temporal-training",
+  "seeds": [42, 43, 44],
+  "selection": "All six QCAT queries whose main success changes between untrained-history and trained-memory, using the already reported seed42 comparison. Include every case and every seed; this is post-hoc diagnosis, not a natural success-rate evaluation.",
+  "variants": ["untrained", "memory", "inference-temporal-off", "trained-temporal-off", "trained-coarse-original-fine", "original-coarse-trained-fine"],
+  "intervention": "Swap only the coarse proposal donor or fine feature donor on identical frozen observations, reference, coordinates, relative transform and weights. No optimization or GT-dependent proposal, correspondence, hypothesis, iteration or checkpoint selection.",
+  "solver_diagnostic": "Trace original five-step LGR and extend it by fifteen steps on its unchanged correspondences. Also replay the unchanged joint evidence solver with20 refinements for every arm. These fixed post-hoc extensions never replace the original benchmark.",
+  "scope": "No training, downloads, external odometry, core source changes or modifications of previous predictions. Diagnostic truth is read only after observation-only inference; labels are never passed to the model."
+}

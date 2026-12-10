@@ -1,0 +1,23 @@
+{
+  "output": "/output/hotfloc/fusion-fit-diagnostic-v1",
+  "previous": "/output/hotfloc/reference-fusion-interval-v3",
+  "trace_seeds": [42,43,44],
+  "cohort_expert_seed": 44,
+  "cohort_size": 32,
+  "category_initial_quota": 8,
+  "category_order": ["current-better","history-better","middle-better","bad-middle"],
+  "selection_cycle": ["bad-middle","middle-better","current-better","history-better"],
+  "updates": 1000,
+  "evaluate_every": 100,
+  "network_learning_rate": 0.001,
+  "independent_gate_learning_rate": 0.05,
+  "weight_decay": 0.0,
+  "gradient_clip_norm": 1.0,
+  "arms": ["independent-gates","network-interval","network-joint"],
+  "scope": "User authorized steps1and2: trace all gains/losses from frozen v3 step0to200, then train-only32example fit diagnostic. No feature/model redesign, no raw/native registrations or download. Formal v3 adopted checkpoints/results unchanged. Trace all587 neural queries/seed and natural fallbacks; do not select successful cases only.",
+  "cohort": "Seed44 chosen because TRAINING active queries cover all4specified categories; not by validation outcome. Fixed32active train queries, same cohort for all3diagnostic arms. Start quotas min(8,available) per category, distribute shortages round-robin in category_order. Select round-robin selection_cycle, greedily maximize minimum Euclidean query-center separation from already selected train points, ties lexicographic query; first earliest query. GT poses are sampling/analysis only, never features. Report actual distances, no spatial-independence claim.",
+  "trace": "Frozen step0and200, all3seeds/all3splits. Trace actual current/history/third reference, per-history evidence, continuous RTE/RRE and primary/strict gains/losses. Compare train-derived mean constant gate and a repeat-current gate-input intervention keeping original expert distributions fixed. Both controls are posthoc diagnostics, not newly selected methods or causal proof. No validation interval teachers.",
+  "fit": "Seed44 warm head, frozen265D gate input and experts, fullbatch32,1000fixedupdates. Independent32logits initialized from warm gates: AdamWlr0.05,interval-only. Existing42369parameter head: AdamWlr0.001,interval-only or original+interval, same initialization and allother settings. Different parameterizations have predeclared differentlr: optimization diagnostics, not performance-matched architecture controls. No lrsearch or validation-based model choice. Analytic allowed-interval midpoint gives nonlearned training oracle only.",
+  "report": "All33diagnostic checkpoints plus perquery predictions. Training-only best by number reaching best available success tier then lowest interval loss; report initial/final/max and first RECORDED fullfit. Every arm always completes1000updates. Exact feature collisions with disjoint acceptable regions imply unidentifiability only when exact; near collisions are descriptive. No heldout inference or generalization claim. Preserve all losses/failures.",
+  "stopping": "Complete these two authorized steps and archive. Do not automatically implement step3feature augmentation or step4data expansion. No V04/Samford250. No new formal validation runs or replacement of v3weights. Ask on material scientific uncertainty before next direction."
+}

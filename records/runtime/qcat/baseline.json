@@ -1,0 +1,538 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "torch_version": "2.1.1+cu121",
+  "cuda_version": "12.1",
+  "threads": 4,
+  "history": 0,
+  "pose_replayed": true,
+  "rows": [
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066255.0380518.pcd",
+      "cached": {
+        "seconds": 0.13221072393935174,
+        "peak_bytes": 242088960
+      },
+      "online": {
+        "seconds": 0.19936677906662226,
+        "peak_bytes": 242088960
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066285.0975392.pcd",
+      "cached": {
+        "seconds": 0.15954420703928918,
+        "peak_bytes": 290996736
+      },
+      "online": {
+        "seconds": 0.23388933192472905,
+        "peak_bytes": 290996736
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066317.1675165.pcd",
+      "cached": {
+        "seconds": 0.15057937405072153,
+        "peak_bytes": 359057920
+      },
+      "online": {
+        "seconds": 0.2367040900280699,
+        "peak_bytes": 359057920
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066349.2461867.pcd",
+      "cached": {
+        "seconds": 0.16130714491009712,
+        "peak_bytes": 376044544
+      },
+      "online": {
+        "seconds": 0.24995535903144628,
+        "peak_bytes": 376044544
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066381.2961867.pcd",
+      "cached": {
+        "seconds": 0.15737769904080778,
+        "peak_bytes": 388152832
+      },
+      "online": {
+        "seconds": 0.2399899479933083,
+        "peak_bytes": 387980800
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066413.3561869.pcd",
+      "cached": {
+        "seconds": 0.15777670696843415,
+        "peak_bytes": 380134912
+      },
+      "online": {
+        "seconds": 0.2354005000088364,
+        "peak_bytes": 380134912
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066445.3891494.pcd",
+      "cached": {
+        "seconds": 0.15334516495931894,
+        "peak_bytes": 418304000
+      },
+      "online": {
+        "seconds": 0.24875141796655953,
+        "peak_bytes": 417779712
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066477.4461870.pcd",
+      "cached": {
+        "seconds": 0.1464178659953177,
+        "peak_bytes": 380063232
+      },
+      "online": {
+        "seconds": 0.23280165588948876,
+        "peak_bytes": 380063232
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066509.5061867.pcd",
+      "cached": {
+        "seconds": 0.1530166359152645,
+        "peak_bytes": 408096256
+      },
+      "online": {
+        "seconds": 0.23818345903418958,
+        "peak_bytes": 408096256
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066541.5661870.pcd",
+      "cached": {
+        "seconds": 0.1631127840373665,
+        "peak_bytes": 395469824
+      },
+      "online": {
+        "seconds": 0.2427329949568957,
+        "peak_bytes": 395469824
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066573.6191468.pcd",
+      "cached": {
+        "seconds": 0.15234917891211808,
+        "peak_bytes": 439744512
+      },
+      "online": {
+        "seconds": 0.23700753098819405,
+        "peak_bytes": 439744512
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066605.6861870.pcd",
+      "cached": {
+        "seconds": 0.16293732495978475,
+        "peak_bytes": 457016320
+      },
+      "online": {
+        "seconds": 0.25156341993715614,
+        "peak_bytes": 457016320
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066637.7561867.pcd",
+      "cached": {
+        "seconds": 0.164787144982256,
+        "peak_bytes": 459524096
+      },
+      "online": {
+        "seconds": 0.25749274098780006,
+        "peak_bytes": 459524096
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066669.7996300.pcd",
+      "cached": {
+        "seconds": 0.16791285097133368,
+        "peak_bytes": 470834176
+      },
+      "online": {
+        "seconds": 0.2490608299849555,
+        "peak_bytes": 470834176
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066701.8561869.pcd",
+      "cached": {
+        "seconds": 0.16225906496401876,
+        "peak_bytes": 502484992
+      },
+      "online": {
+        "seconds": 0.25299211393576115,
+        "peak_bytes": 502484992
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066733.9261870.pcd",
+      "cached": {
+        "seconds": 0.15892141195945442,
+        "peak_bytes": 509656064
+      },
+      "online": {
+        "seconds": 0.2473584710387513,
+        "peak_bytes": 509656064
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066763.9703531.pcd",
+      "cached": {
+        "seconds": 0.16260957601480186,
+        "peak_bytes": 518592512
+      },
+      "online": {
+        "seconds": 0.2566176149994135,
+        "peak_bytes": 518592512
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066796.0399100.pcd",
+      "cached": {
+        "seconds": 0.159392336034216,
+        "peak_bytes": 530621440
+      },
+      "online": {
+        "seconds": 0.2541333140106872,
+        "peak_bytes": 530621440
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066828.0904480.pcd",
+      "cached": {
+        "seconds": 0.16140435705892742,
+        "peak_bytes": 496750592
+      },
+      "online": {
+        "seconds": 0.260367215028964,
+        "peak_bytes": 496750592
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066860.1607360.pcd",
+      "cached": {
+        "seconds": 0.15721187402959913,
+        "peak_bytes": 449734656
+      },
+      "online": {
+        "seconds": 0.24331453198101372,
+        "peak_bytes": 449734656
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066892.2261868.pcd",
+      "cached": {
+        "seconds": 0.15580092300660908,
+        "peak_bytes": 439652352
+      },
+      "online": {
+        "seconds": 0.24166031798813492,
+        "peak_bytes": 439652352
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066924.2911773.pcd",
+      "cached": {
+        "seconds": 0.1700592739507556,
+        "peak_bytes": 429318656
+      },
+      "online": {
+        "seconds": 0.2513875439763069,
+        "peak_bytes": 429318656
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066956.3602426.pcd",
+      "cached": {
+        "seconds": 0.1628788070520386,
+        "peak_bytes": 453225984
+      },
+      "online": {
+        "seconds": 0.25962434301618487,
+        "peak_bytes": 453225984
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694066988.4106815.pcd",
+      "cached": {
+        "seconds": 0.1630154469748959,
+        "peak_bytes": 463324160
+      },
+      "online": {
+        "seconds": 0.264167957007885,
+        "peak_bytes": 463324160
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067020.4661870.pcd",
+      "cached": {
+        "seconds": 0.16014075896237046,
+        "peak_bytes": 463124480
+      },
+      "online": {
+        "seconds": 0.25405977899208665,
+        "peak_bytes": 463124480
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067052.5361867.pcd",
+      "cached": {
+        "seconds": 0.16485675005242229,
+        "peak_bytes": 468447232
+      },
+      "online": {
+        "seconds": 0.26662993303034455,
+        "peak_bytes": 468447232
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067084.5861870.pcd",
+      "cached": {
+        "seconds": 0.1508380549494177,
+        "peak_bytes": 438992896
+      },
+      "online": {
+        "seconds": 0.2538612630451098,
+        "peak_bytes": 438992896
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067116.6424067.pcd",
+      "cached": {
+        "seconds": 0.15662028698716313,
+        "peak_bytes": 428589568
+      },
+      "online": {
+        "seconds": 0.24893628899008036,
+        "peak_bytes": 428589568
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067148.6923200.pcd",
+      "cached": {
+        "seconds": 0.15629567799624056,
+        "peak_bytes": 423187968
+      },
+      "online": {
+        "seconds": 0.2415197390364483,
+        "peak_bytes": 423187968
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067180.7361867.pcd",
+      "cached": {
+        "seconds": 0.1571175620192662,
+        "peak_bytes": 439208448
+      },
+      "online": {
+        "seconds": 0.23873589897993952,
+        "peak_bytes": 439208448
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067212.8024383.pcd",
+      "cached": {
+        "seconds": 0.1530088019790128,
+        "peak_bytes": 403240960
+      },
+      "online": {
+        "seconds": 0.23413714591879398,
+        "peak_bytes": 403240960
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067244.8661869.pcd",
+      "cached": {
+        "seconds": 0.15434978704433888,
+        "peak_bytes": 392526336
+      },
+      "online": {
+        "seconds": 0.23537289397791028,
+        "peak_bytes": 392526336
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067274.8961868.pcd",
+      "cached": {
+        "seconds": 0.14955505600664765,
+        "peak_bytes": 393097728
+      },
+      "online": {
+        "seconds": 0.24726106401067227,
+        "peak_bytes": 393097728
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067306.9532027.pcd",
+      "cached": {
+        "seconds": 0.1651002470171079,
+        "peak_bytes": 386693632
+      },
+      "online": {
+        "seconds": 0.23900862399023026,
+        "peak_bytes": 386693632
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067339.0061867.pcd",
+      "cached": {
+        "seconds": 0.1494818120263517,
+        "peak_bytes": 355337216
+      },
+      "online": {
+        "seconds": 0.23204262601211667,
+        "peak_bytes": 355337216
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067371.0728620.pcd",
+      "cached": {
+        "seconds": 0.15513027901761234,
+        "peak_bytes": 370113536
+      },
+      "online": {
+        "seconds": 0.2309675969881937,
+        "peak_bytes": 370113536
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067403.1332230.pcd",
+      "cached": {
+        "seconds": 0.1491204269696027,
+        "peak_bytes": 285338112
+      },
+      "online": {
+        "seconds": 0.22905573609750718,
+        "peak_bytes": 285338112
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067435.1834295.pcd",
+      "cached": {
+        "seconds": 0.15017687703948468,
+        "peak_bytes": 306511872
+      },
+      "online": {
+        "seconds": 0.23054984502959996,
+        "peak_bytes": 306511872
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067467.2323086.pcd",
+      "cached": {
+        "seconds": 0.1497469920432195,
+        "peak_bytes": 442555392
+      },
+      "online": {
+        "seconds": 0.23088871000800282,
+        "peak_bytes": 442555392
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067499.2861867.pcd",
+      "cached": {
+        "seconds": 0.15511565993074328,
+        "peak_bytes": 449500672
+      },
+      "online": {
+        "seconds": 0.24945579597260803,
+        "peak_bytes": 449500672
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067531.3361870.pcd",
+      "cached": {
+        "seconds": 0.15761061699595302,
+        "peak_bytes": 457439744
+      },
+      "online": {
+        "seconds": 0.2548601049929857,
+        "peak_bytes": 457439744
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067563.3861868.pcd",
+      "cached": {
+        "seconds": 0.15913229901343584,
+        "peak_bytes": 436024832
+      },
+      "online": {
+        "seconds": 0.2510677430545911,
+        "peak_bytes": 436024832
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067595.4461870.pcd",
+      "cached": {
+        "seconds": 0.16017981804907322,
+        "peak_bytes": 457314304
+      },
+      "online": {
+        "seconds": 0.2685804939828813,
+        "peak_bytes": 457314304
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067627.5161867.pcd",
+      "cached": {
+        "seconds": 0.1544931490207091,
+        "peak_bytes": 370706944
+      },
+      "online": {
+        "seconds": 0.2394657019758597,
+        "peak_bytes": 370706944
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067659.5640483.pcd",
+      "cached": {
+        "seconds": 0.14907731499988586,
+        "peak_bytes": 290510848
+      },
+      "online": {
+        "seconds": 0.23616762994788587,
+        "peak_bytes": 290510848
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067691.6233232.pcd",
+      "cached": {
+        "seconds": 0.14597828092519194,
+        "peak_bytes": 290511872
+      },
+      "online": {
+        "seconds": 0.22646589402575046,
+        "peak_bytes": 290511872
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067723.6841717.pcd",
+      "cached": {
+        "seconds": 0.13848468998912722,
+        "peak_bytes": 275931648
+      },
+      "online": {
+        "seconds": 0.22365847195032984,
+        "peak_bytes": 275931648
+      }
+    },
+    {
+      "id": "QCAT/2023_09_07_ground_sample2s/clouds/1694067755.7461867.pcd",
+      "cached": {
+        "seconds": 0.13061217009089887,
+        "peak_bytes": 234553344
+      },
+      "online": {
+        "seconds": 0.18638652795925736,
+        "peak_bytes": 234553344
+      }
+    }
+  ]
+}

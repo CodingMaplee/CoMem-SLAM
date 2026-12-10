@@ -1,0 +1,10 @@
+case $- in
+    *i*) ;;
+    *) return ;;
+esac
+export PATH=/opt/conda/envs/hotfloc/bin:/opt/conda/bin:$PATH
+export CONDA_DEFAULT_ENV=hotfloc
+export CONDA_PREFIX=/opt/conda/envs/hotfloc
+export PYTHONPATH=/workspace/Multi-Agent-SLAM:/workspace/Multi-Agent-SLAM/third_party/HOTFLoc${PYTHONPATH:+:$PYTHONPATH}
+export PS1='(hotfloc) \u@\h:\w\$ '
+alias ll='ls -alF'

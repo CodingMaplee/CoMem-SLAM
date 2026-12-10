@@ -1,0 +1,12 @@
+{
+  "output": "/output/hotfloc/geotransformer-memory-repeat-v2",
+  "parent": "/output/hotfloc/geotransformer-memory-v1",
+  "parent_no_temporal": "/output/hotfloc/geotransformer-memory-v1-no-temporal-training",
+  "existing_seed": 42,
+  "new_seeds": [43, 44],
+  "repeat_independently_trained_no_temporal": true,
+  "selection": "Preserve the parent's 200 updates, validation-loss checkpoint selection, all data, point budgets and solver. Change only initialization/training-order seed and output directory. Paired memory/current-only arms share initialization and query-slot order within seed. Independently trained no-temporal arm shares real-history data, initial state and order, with fewer active parameters.",
+  "reporting": "Keep seed42 as previously inspected development evidence; report all three seeds and every planned control. Bootstrap paired query outcomes in20s blocks after averaging seeds. No QCAT checkpoint selection, early-stopped prefixes never reported as complete scenes.",
+  "stopping": "Stop the entire new-seed batch at the first completed query where trained-memory changes an original-success query to translation error above10m. Preserve the prefix and diagnostics; no automatic continuation.",
+  "new_region": "Inventory only in parallel with training. Freeze a separate region protocol before new inference. No local region previously evaluated by any method may be called a blind test. New downloads require a recorded selection and byte budget."
+}

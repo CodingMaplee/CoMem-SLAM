@@ -1,0 +1,21 @@
+{
+  "output": "/output/hotfloc/final-registration-v10",
+  "archive": "/output/hotfloc/geotransformer-full-benchmark-v1",
+  "head_config": "config/hotfloc/frame-evidence-v5.json",
+  "primary_head_seed": 42,
+  "head_checkpoints": {
+    "42": "/output/hotfloc/absolute-expanded-v7/joint-within/best.pt",
+    "43": "/output/hotfloc/geometry-objective-multiseed-v9/seed-43/absolute-within/best.pt",
+    "44": "/output/hotfloc/geometry-objective-multiseed-v9/seed-44/absolute-within/best.pt"
+  },
+  "scene_order": ["cs-venman-local", "cs-karawatha-local", "riverside", "dcc", "samford"],
+  "append_all_archived_wild_record_pairs": true,
+  "oracle_queries": ["1694067124.6561870", "1694067126.6619558", "1694067128.6661870", "1694067383.0935996", "1694067473.2437391"],
+  "checkpoint_policy": "Preselected V9 development checkpoints 256/128/128; freeze all three, primary first initialization42. No scene-based or new-test checkpoint selection, retraining or hyperparameter search.",
+  "inference_policy": "Original archived Top20/MSGV reference, original benchmark-specific backbone, same frozen V1 additions42, real predicted history-to-current transforms, unchanged 64 history coarse pairs and solver. Only the selected6788-parameter within-observation fine head is added. Benchmark GT is read after all predictions, solely for metrics.",
+  "stop": "Any new final RTE>10m on original-current OR formal-V1 successful query under either raw or archived upstream GT: save complete three-head query, stop ALL subsequent scenes; attribution/reporting only until user answers.",
+  "oracle_scope": "Five already-inspected QCAT development queries, fixed64-pair budget; replace lowest observed-score pairs with GT-supported node pairs. Keep actual fine matcher/solver, no new training. GT-assisted diagnostic only, excluded from method performance. No automatic coarse-network development.",
+  "no_downloads": true,
+  "no_active_replacement": true,
+  "no_git_commit_or_push": true
+}

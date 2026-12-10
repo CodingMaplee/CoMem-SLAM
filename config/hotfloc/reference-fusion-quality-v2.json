@@ -1,0 +1,17 @@
+{
+  "output": "/output/hotfloc/reference-fusion-quality-v2",
+  "experts": "/output/hotfloc/reference-score-fusion-v1",
+  "seeds": [42,43,44],
+  "objectives": {"ranking-only":0.0,"branch-quality":1.0},
+  "updates": 200,
+  "evaluate_every": 20,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "tie_tolerance": 0.000001,
+  "scope": "Authorized2026-10-22: train fusion weights with branch registration quality supervision. Freeze the already trained reference-score-fusion-v1 memory experts and shared feature encoder. Each seed starts from its previous best full checkpoint. Only gate_trunk/gate_output train. Six runs: matched ranking-only continuation and added-quality continuation,200updates each, identical prior batches. No architecture, encoder, MSGV, GeoTransformer, candidate pool, point estimate or raw dataset change.",
+  "quality": "For the Top1 reference of each frozen expert, use actual direct-current RTE/RRE labels. Utility=2*main_success+strict_success+1/(1+max(RTE,RRE/2)). History preferred iff its utility is higher. Ties within1e-6 or unknown labels give zero weight. Weight=clamp(abs(utility_difference),max1). Cost-weighted BCE is averaged separately over current/history preference directions, then averaged across available directions. Added weight1.0; no hyperparameter search. It supervises expert preference, not a calibrated success probability. The original final-reference ranking loss still supervises mixture outcomes.",
+  "checkpoint": "Keep prior selection: every20 including0, equal-weight Samford208/K0355 main rate, then strict, earliest tie; exclude originalTop20 success->>10m failures. Report initial checkpoint and ranking-only continuation so more training is not credited to quality supervision. Preserve all66checkpoints and failures.",
+  "controls": "Same frozen experts, trainable fusion parameters, warm start, batches and optimizer across objectives per seed. Same-weight repeat-current, fixed0.5, original current-only endpoint and calibrated history-only endpoint are input/branch ablations, not independently trained no-memory networks. Seed43 experts can become identical under repeated-current input; report that degeneracy honestly.",
+  "stopping": "Complete this fixed six-run calibration experiment and independent replay. No additional updates, threshold changes, favorable seed selection or new datasets. Validation has already been used repeatedly: exploratory development only, not independent generalization. Keep V04 and Samford250 unused. If precision recovery erases primary recovery, archive and ask before further training."
+}

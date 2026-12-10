@@ -1,0 +1,16 @@
+{
+  "output": "/output/hotfloc/geotransformer-full-benchmark-v1",
+  "seeds": [42, 43, 44],
+  "top_k": 20,
+  "model": {"fine_dim": 128, "temporal_bound": 0.1, "fine_bound": 0.1, "spatial_scale_m": 8.0},
+  "budget": {"coarse_nodes": 128, "fine_points": 2048, "coarse_pairs": 64},
+  "solver_refinements": 5,
+  "history_mass": 1.0,
+  "memory_window": 3,
+  "maximum_adjacent_history_gap_seconds": 3.0,
+  "protocol": "Original frozen encoder, KDTreeTop20 and original complete-pool MSGV select one identical reference for every backend. No candidate learning or reference changes. Full local official query populations; original metadata and ICP-refined GT evaluated separately after all predictions. Never ICP-refine predictions. Frozen Samford-selected adapters, no new training or scene-based checkpoint selection.",
+  "transfer": "Each benchmark uses its own original backbone and GeoTransformer. Load only non-frozen memory additions from the Samford checkpoints. MulRan is zero-shot cross-backbone transfer and must be labeled separately; no CS-Wild-Places frozen transformer weights may replace the MulRan transformer.",
+  "stopping": "After completing all methods for a query, pause inference if any memory seed turns an original-success case into a translation error above10m. Preserve the complete chronological prefix and all failures; do not silently skip or retune.",
+  "download": {"direct": true, "planned_missing_bytes": 55691403679, "persistent_payload_cap_bytes": 56000000000, "raw_ground_or_additional_weights_included": false},
+  "scope": "QCAT has been inspected during development. Samford full1309 contains prior adapter train/validation/test inputs; report overlap strata and never call it unseen-scene generalization. K/V require further ground inputs for complete official CS and Wild-Places suites. This budget does not cover every original benchmark."
+}

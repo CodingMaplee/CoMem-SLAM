@@ -1,0 +1,17 @@
+{
+  "output": "/output/hotfloc/v1-aligned-detail-v1",
+  "correction": "/output/hotfloc/v1-local-detail-correction-v1",
+  "seed": 42,
+  "arms": ["cross", "within"],
+  "updates": 200,
+  "accumulate": 2,
+  "evaluate_every": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "loss_pairs": 16,
+  "scope": "One training-factor correction: draw the same16 fine-loss patches from frozen trained-V1 actual64 inference proposals, rather than untrained cached proposals. Identical zero initialized detail layer, original400 Samford training draws, old original NLL + constant0.1coarse loss, same200 updates. Do not also change balanced loss, positive radius, descriptors, encoder or refinement rules. Complete V1 final solution is computed and preserved under the corrected evaluation protocol in all arms.",
+  "selection": "Samford208 only at0/50/100/150/200: new severe vs original/V1, main, strict, original-success mean RTE then RRE; ties earlier. QCAT never selects weights.",
+  "transfer": "Only if cross selected validation main>=V1 and strict>=V1+1 and cross main/strict>=within, evaluate both frozen selected checkpoints on QCAT753. Otherwise report bounded negative result without QCAT expansion.",
+  "stop": "New final >10m RTE on original-current or formal V1 success: preserve partial, stop further training/expansion and ask user. No active-backend change, old result overwrite or Git commit/push."
+}

@@ -1,0 +1,13 @@
+{
+  "output": "/output/hotfloc/v1-balanced-loss-qcat-complete-v1",
+  "prior": "/output/hotfloc/v1-balanced-loss-v1",
+  "scene": "qcat",
+  "arms": ["memory-original", "memory-balanced"],
+  "prefix_queries": 247,
+  "total_queries": 753,
+  "seed": 42,
+  "authorization": "User explicitly chose: preserve the counterexample and unchanged models; complete only the remaining QCAT evaluation for the two memory arms. No training, model selection, current-feature-control continuation, active model replacement, git commit or push.",
+  "numerical": "Reuse run-hotfloc-v1-balanced-loss-v1.py:infer and the old V1 input caches, fixed Top20/MSGV reference, original history initial poses and solver. Copy the two memory outputs for the first247 queries without new forward inference; run the remaining506 only.",
+  "stopping": "Stop this separate follow-up if either memory arm changes an original-success query to RTE>10m; preserve the full completed chronological prefix and ask the user. The existing stopped current-feature control is retained but is not recomputed.",
+  "scope": "One frozen initialization seed, previously inspected QCAT development scene. All753 planned queries included; no new training, data downloads, query filtering or GT in model inputs. Samford250 outcomes remain the previously completed unchanged results."
+}

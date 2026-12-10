@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "selected_at": "2026-10-24",
+  "selected_profile": "geotransformer-memory-v1-retained",
+  "primary_method": "memory-42",
+  "report_methods": [
+    "memory-42",
+    "memory-43",
+    "memory-44"
+  ],
+  "primary_seed_policy": "Restore the historical first seed42; not selected by comparing test outcomes.",
+  "model_class": "comem.models.memory_geotransformer_v1.MemoryGeoTransformerV1",
+  "model_config": {
+    "fine_dim": 128,
+    "temporal_bound": 0.1,
+    "fine_bound": 0.1,
+    "spatial_scale_m": 8.0
+  },
+  "memory_window_max": 3,
+  "top20_and_msgv": "original-frozen",
+  "current_branch": "original-frozen",
+  "adapter_load_policy": "Use only non-frozen additions; retain each benchmark original GeoTransformer weights.",
+  "fusion": "fuse_with_retained_hypotheses; retain original current and all available untrained-history initial poses; fixed weights and geometric consensus",
+  "benchmark_config": "config/hotfloc/geotransformer-full-benchmark-v1.json",
+  "benchmark_output": "outputs/hotfloc/geotransformer-full-benchmark-v1",
+  "correspondence_confidence_v2_enabled": false,
+  "pose_aware_v2_training_enabled": false,
+  "checkpoints": {
+    "memory-42": {
+      "path": "outputs/hotfloc/geotransformer-memory-v1/memory/best.pt",
+      "sha256": "9a12779c02cef829448ca96304d8f1ce0d0d3544289f6418d3a6d2efdbf80f25"
+    },
+    "memory-43": {
+      "path": "outputs/hotfloc/geotransformer-memory-repeat-v2/seed-43/memory/best.pt",
+      "sha256": "bb16036bcbb1335a164933c903c559fa0ec37f97bb9f890299f20afb95706493"
+    },
+    "memory-44": {
+      "path": "outputs/hotfloc/geotransformer-memory-repeat-v2/seed-44/memory/best.pt",
+      "sha256": "3a5b551e16bfe3cc5f8067e702a03acc949974687343c9cc9b4afe969406bf18"
+    }
+  },
+  "numerical_sources_sha256": {
+    "comem/models/memory_geotransformer_v1.py": "0a1691064261488c1773026bdccff2674b14d52e51e0ae6654ef0e19a78568fa",
+    "comem/experiments/geotransformer_memory.py": "802408379459687e9e8d01cb6227fc21c2ac7f08064933d302507ba902757573",
+    "comem/experiments/geotransformer_controls.py": "2d845568ad10292f48b685b2750c411d1d1b0d3f761c6e9be8820fd6371baddb",
+    "comem/runtime/joint_correspondence_evidence.py": "29b837a9f49c1dfd72157a8481fa184603992f6cd2d53ee469e0810ec84e34a4",
+    "comem/runtime/hypothesis_preserving_fusion.py": "2992dcc636b34bde172e294fb71f33976784af903e9425f2034f2fd04e1bbea0",
+    "scripts/run-hotfloc-backend-full-v1.py": "a5e78d598aeb2b0dac5dd0fc3e04b03e29620809feb0be030c106138f1fc3463",
+    "scripts/run-hotfloc-forest-full-gallery-v1.py": "83fea4e99f3c90485f51e129832202225c9368699fe6bd38b64c2c2534d0bb2e",
+    "scripts/run-hotfloc-wild-backend-v1.py": "fb4f5abf25cbf248b7b21c826139953591a9569dbc33256dc88072a7ceed8c46",
+    "config/hotfloc/geotransformer-full-benchmark-v1.json": "b6d4971026ab332ab99a02dcc95cf6ab947465c1d06a28c3c28964b202c83a3a"
+  },
+  "archived_experiments": [
+    {
+      "name": "correspondence-confidence-v2",
+      "status": "completed-negative-followup-archived",
+      "config": "config/hotfloc/correspondence-confidence-v2.json",
+      "output": "outputs/hotfloc/correspondence-confidence-v2",
+      "verification_sha256": "819d8377173a92200f990379b044d5cddba985d3eebfd416a2197b14bb2a0d0e",
+      "reason": "On the same208development queries all methods207success; previousmemory22strict, confidence17-18strict, confidence+pose18strict. No replacement advantage."
+    }
+  ]
+}

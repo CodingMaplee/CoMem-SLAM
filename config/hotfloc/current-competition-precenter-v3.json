@@ -1,0 +1,7 @@
+{
+  "output": "/output/hotfloc/current-competition-precenter-v3",
+  "parent_order_trial": "/output/hotfloc/current-competition-learning-rate-v2",
+  "precenter_readout": true,
+  "learning_rate": 0.003,
+  "scope": "Only change the order of residual parameterization: remove each physical source's common readout before tanh; retain original mass gating and post-mass centered half projection. Same6788 parameters and exactly same initial weights,400 draws,200 updates per within/cross arm, fixed candidates/OT objectives,0.2 bound,256 context, frozen formal V1 and solver. Matched directly to previous0.003-learning-rate trial. No inference scale tuning, new data, extra refinements, active replacement or Git actions."
+}

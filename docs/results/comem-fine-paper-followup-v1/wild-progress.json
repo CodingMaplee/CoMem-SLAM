@@ -1,0 +1,1618 @@
+{
+  "complete_pairs": 24,
+  "done": 48111,
+  "planned": 48111,
+  "macros": {
+    "karawatha": {
+      "official_radius": {
+        "baseline": {
+          "pairs": 12,
+          "main_pct": 96.28838684788192,
+          "strict_pct": 88.51691675577445
+        },
+        "memory-42": {
+          "pairs": 12,
+          "main_pct": 96.88162203513879,
+          "strict_pct": 89.60240940090165
+        },
+        "absolute-42": {
+          "pairs": 12,
+          "main_pct": 96.95938740447262,
+          "strict_pct": 89.83483308789982
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "pairs": 12,
+          "main_pct": 96.91189487464129,
+          "strict_pct": 89.72007092409713
+        },
+        "memory-42": {
+          "pairs": 12,
+          "main_pct": 97.51811347483027,
+          "strict_pct": 90.79416778519733
+        },
+        "absolute-42": {
+          "pairs": 12,
+          "main_pct": 97.60306761928004,
+          "strict_pct": 91.00869419565784
+        }
+      }
+    },
+    "venman": {
+      "official_radius": {
+        "baseline": {
+          "pairs": 12,
+          "main_pct": 99.66095821630695,
+          "strict_pct": 92.00477960393019
+        },
+        "memory-42": {
+          "pairs": 12,
+          "main_pct": 99.8039069932155,
+          "strict_pct": 92.90797095062247
+        },
+        "absolute-42": {
+          "pairs": 12,
+          "main_pct": 99.82939832171283,
+          "strict_pct": 93.03489296996786
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "pairs": 12,
+          "main_pct": 99.66095821630695,
+          "strict_pct": 92.00477960393019
+        },
+        "memory-42": {
+          "pairs": 12,
+          "main_pct": 99.8039069932155,
+          "strict_pct": 92.90797095062247
+        },
+        "absolute-42": {
+          "pairs": 12,
+          "main_pct": 99.82939832171283,
+          "strict_pct": 93.03489296996786
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "scene": "wild-karawatha-k01-to-k02",
+      "complete": true,
+      "done": 2175,
+      "planned": 2175,
+      "official_radius": {
+        "baseline": {
+          "n": 2175,
+          "main": 2143,
+          "strict": 2063,
+          "main_pct": 98.52873563218391,
+          "strict_pct": 94.85057471264368,
+          "median_rte": 0.20620674894022303,
+          "median_rre": 0.9066287363457611
+        },
+        "memory-42": {
+          "n": 2175,
+          "main": 2155,
+          "strict": 2085,
+          "main_pct": 99.08045977011494,
+          "strict_pct": 95.86206896551724,
+          "median_rte": 0.2017420186770932,
+          "median_rre": 0.8687467752860163
+        },
+        "absolute-42": {
+          "n": 2175,
+          "main": 2157,
+          "strict": 2088,
+          "main_pct": 99.17241379310344,
+          "strict_pct": 96.0,
+          "median_rte": 0.2004414451725575,
+          "median_rre": 0.8622245815850718
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1797,
+          "main": 1765,
+          "strict": 1699,
+          "main_pct": 98.21925431274346,
+          "strict_pct": 94.54646633277684,
+          "median_rte": 0.20927069039696464,
+          "median_rre": 0.8904361473645306
+        },
+        "memory-42": {
+          "n": 1797,
+          "main": 1777,
+          "strict": 1718,
+          "main_pct": 98.88703394546467,
+          "strict_pct": 95.60378408458541,
+          "median_rte": 0.2014907834487844,
+          "median_rre": 0.833434956175623
+        },
+        "absolute-42": {
+          "n": 1797,
+          "main": 1779,
+          "strict": 1720,
+          "main_pct": 98.9983305509182,
+          "strict_pct": 95.71508069003896,
+          "median_rte": 0.20027968699183057,
+          "median_rre": 0.825171833121514
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k01-to-k03",
+      "complete": true,
+      "done": 2175,
+      "planned": 2175,
+      "official_radius": {
+        "baseline": {
+          "n": 1921,
+          "main": 1909,
+          "strict": 1680,
+          "main_pct": 99.37532535137949,
+          "strict_pct": 87.45445080687142,
+          "median_rte": 0.28612471142195456,
+          "median_rre": 1.16076348210287
+        },
+        "memory-42": {
+          "n": 1921,
+          "main": 1915,
+          "strict": 1717,
+          "main_pct": 99.68766267568975,
+          "strict_pct": 89.38053097345133,
+          "median_rte": 0.2706113516774538,
+          "median_rre": 1.1247065378996823
+        },
+        "absolute-42": {
+          "n": 1921,
+          "main": 1915,
+          "strict": 1723,
+          "main_pct": 99.68766267568975,
+          "strict_pct": 89.69286829776158,
+          "median_rte": 0.268559831032913,
+          "median_rre": 1.1163286445710177
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1562,
+          "main": 1552,
+          "strict": 1413,
+          "main_pct": 99.35979513444302,
+          "strict_pct": 90.46094750320103,
+          "median_rte": 0.2797369948875599,
+          "median_rre": 1.0837694788537051
+        },
+        "memory-42": {
+          "n": 1562,
+          "main": 1557,
+          "strict": 1443,
+          "main_pct": 99.67989756722152,
+          "strict_pct": 92.38156209987196,
+          "median_rte": 0.2598141956341473,
+          "median_rre": 1.038325764560819
+        },
+        "absolute-42": {
+          "n": 1562,
+          "main": 1557,
+          "strict": 1444,
+          "main_pct": 99.67989756722152,
+          "strict_pct": 92.44558258642766,
+          "median_rte": 0.25897125574945906,
+          "median_rre": 1.036786109534144
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k01-to-k04",
+      "complete": true,
+      "done": 2175,
+      "planned": 2175,
+      "official_radius": {
+        "baseline": {
+          "n": 1623,
+          "main": 1558,
+          "strict": 1509,
+          "main_pct": 95.99507085643869,
+          "strict_pct": 92.97597042513863,
+          "median_rte": 0.24013653697843168,
+          "median_rre": 0.9387171525087805
+        },
+        "memory-42": {
+          "n": 1623,
+          "main": 1561,
+          "strict": 1527,
+          "main_pct": 96.17991373998768,
+          "strict_pct": 94.08502772643253,
+          "median_rte": 0.23519438080987945,
+          "median_rre": 0.8769456041350774
+        },
+        "absolute-42": {
+          "n": 1623,
+          "main": 1561,
+          "strict": 1526,
+          "main_pct": 96.17991373998768,
+          "strict_pct": 94.02341343191621,
+          "median_rte": 0.23449541247232975,
+          "median_rre": 0.8742749195626781
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1398,
+          "main": 1398,
+          "strict": 1377,
+          "main_pct": 100.0,
+          "strict_pct": 98.49785407725322,
+          "median_rte": 0.22848464267437812,
+          "median_rre": 0.8952543167082244
+        },
+        "memory-42": {
+          "n": 1398,
+          "main": 1398,
+          "strict": 1386,
+          "main_pct": 100.0,
+          "strict_pct": 99.14163090128756,
+          "median_rte": 0.2257053736317513,
+          "median_rre": 0.8315024455983382
+        },
+        "absolute-42": {
+          "n": 1398,
+          "main": 1398,
+          "strict": 1385,
+          "main_pct": 100.0,
+          "strict_pct": 99.07010014306151,
+          "median_rte": 0.22609493267190708,
+          "median_rre": 0.8279803177736386
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k02-to-k01",
+      "complete": true,
+      "done": 2386,
+      "planned": 2386,
+      "official_radius": {
+        "baseline": {
+          "n": 2386,
+          "main": 2288,
+          "strict": 2136,
+          "main_pct": 95.89270746018441,
+          "strict_pct": 89.52221290863369,
+          "median_rte": 0.21544546567551143,
+          "median_rre": 0.9836948386076145
+        },
+        "memory-42": {
+          "n": 2386,
+          "main": 2318,
+          "strict": 2197,
+          "main_pct": 97.15004191114836,
+          "strict_pct": 92.07879295892707,
+          "median_rte": 0.2141075888058098,
+          "median_rre": 0.9577478486178023
+        },
+        "absolute-42": {
+          "n": 2386,
+          "main": 2320,
+          "strict": 2208,
+          "main_pct": 97.2338642078793,
+          "strict_pct": 92.53981559094719,
+          "median_rte": 0.2137591967406925,
+          "median_rre": 0.9518616608613097
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1987,
+          "main": 1889,
+          "strict": 1760,
+          "main_pct": 95.06794162053347,
+          "strict_pct": 88.57574232511324,
+          "median_rte": 0.2194948316826348,
+          "median_rre": 0.9793585265566117
+        },
+        "memory-42": {
+          "n": 1987,
+          "main": 1919,
+          "strict": 1813,
+          "main_pct": 96.57775541016608,
+          "strict_pct": 91.24308002013085,
+          "median_rte": 0.2137084141028719,
+          "median_rre": 0.9477807696394928
+        },
+        "absolute-42": {
+          "n": 1987,
+          "main": 1921,
+          "strict": 1824,
+          "main_pct": 96.67840966280825,
+          "strict_pct": 91.7966784096628,
+          "median_rte": 0.21327838604079669,
+          "median_rre": 0.9404264691916685
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k02-to-k03",
+      "complete": true,
+      "done": 2386,
+      "planned": 2386,
+      "official_radius": {
+        "baseline": {
+          "n": 2328,
+          "main": 2151,
+          "strict": 1868,
+          "main_pct": 92.39690721649484,
+          "strict_pct": 80.2405498281787,
+          "median_rte": 0.2670318381392316,
+          "median_rre": 1.1977906863626646
+        },
+        "memory-42": {
+          "n": 2328,
+          "main": 2191,
+          "strict": 1934,
+          "main_pct": 94.11512027491409,
+          "strict_pct": 83.07560137457045,
+          "median_rte": 0.24701872839809275,
+          "median_rre": 1.1194385838761605
+        },
+        "absolute-42": {
+          "n": 2328,
+          "main": 2192,
+          "strict": 1942,
+          "main_pct": 94.15807560137458,
+          "strict_pct": 83.4192439862543,
+          "median_rte": 0.24674885287732734,
+          "median_rre": 1.1090486579721501
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1953,
+          "main": 1782,
+          "strict": 1551,
+          "main_pct": 91.2442396313364,
+          "strict_pct": 79.41628264208909,
+          "median_rte": 0.2673728661623538,
+          "median_rre": 1.1773206194407242
+        },
+        "memory-42": {
+          "n": 1953,
+          "main": 1819,
+          "strict": 1614,
+          "main_pct": 93.13876088069637,
+          "strict_pct": 82.642089093702,
+          "median_rte": 0.2523095567317707,
+          "median_rre": 1.0988155550046015
+        },
+        "absolute-42": {
+          "n": 1953,
+          "main": 1820,
+          "strict": 1620,
+          "main_pct": 93.18996415770609,
+          "strict_pct": 82.94930875576037,
+          "median_rte": 0.25134863067626223,
+          "median_rre": 1.094121029605149
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k02-to-k04",
+      "complete": true,
+      "done": 2386,
+      "planned": 2386,
+      "official_radius": {
+        "baseline": {
+          "n": 1576,
+          "main": 1441,
+          "strict": 1366,
+          "main_pct": 91.43401015228426,
+          "strict_pct": 86.6751269035533,
+          "median_rte": 0.2589292398316281,
+          "median_rre": 0.9743088623401457
+        },
+        "memory-42": {
+          "n": 1576,
+          "main": 1448,
+          "strict": 1384,
+          "main_pct": 91.87817258883248,
+          "strict_pct": 87.81725888324873,
+          "median_rte": 0.23809204621531388,
+          "median_rre": 0.8910817617786333
+        },
+        "absolute-42": {
+          "n": 1576,
+          "main": 1451,
+          "strict": 1385,
+          "main_pct": 92.06852791878173,
+          "strict_pct": 87.88071065989848,
+          "median_rte": 0.2373194718295501,
+          "median_rre": 0.8898791622962653
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1292,
+          "main": 1256,
+          "strict": 1223,
+          "main_pct": 97.21362229102168,
+          "strict_pct": 94.6594427244582,
+          "median_rte": 0.2457174267748516,
+          "median_rre": 0.932969388766028
+        },
+        "memory-42": {
+          "n": 1292,
+          "main": 1259,
+          "strict": 1235,
+          "main_pct": 97.44582043343654,
+          "strict_pct": 95.58823529411765,
+          "median_rte": 0.22841668764186474,
+          "median_rre": 0.8532667184487042
+        },
+        "absolute-42": {
+          "n": 1292,
+          "main": 1262,
+          "strict": 1236,
+          "main_pct": 97.6780185758514,
+          "strict_pct": 95.6656346749226,
+          "median_rte": 0.22653073348232688,
+          "median_rre": 0.8531967471402616
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k03-to-k01",
+      "complete": true,
+      "done": 3562,
+      "planned": 3562,
+      "official_radius": {
+        "baseline": {
+          "n": 2918,
+          "main": 2855,
+          "strict": 2465,
+          "main_pct": 97.84098697738177,
+          "strict_pct": 84.47566826593557,
+          "median_rte": 0.28232723054514997,
+          "median_rre": 1.200341362704501
+        },
+        "memory-42": {
+          "n": 2918,
+          "main": 2863,
+          "strict": 2398,
+          "main_pct": 98.11514736120631,
+          "strict_pct": 82.17957505140507,
+          "median_rte": 0.27787096719784954,
+          "median_rre": 1.1842570250136706
+        },
+        "absolute-42": {
+          "n": 2918,
+          "main": 2865,
+          "strict": 2404,
+          "main_pct": 98.18368745716243,
+          "strict_pct": 82.38519533927348,
+          "median_rte": 0.2734891206474013,
+          "median_rre": 1.1778649834864987
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 2918,
+          "main": 2855,
+          "strict": 2465,
+          "main_pct": 97.84098697738177,
+          "strict_pct": 84.47566826593557,
+          "median_rte": 0.28232723054514997,
+          "median_rre": 1.200341362704501
+        },
+        "memory-42": {
+          "n": 2918,
+          "main": 2863,
+          "strict": 2398,
+          "main_pct": 98.11514736120631,
+          "strict_pct": 82.17957505140507,
+          "median_rte": 0.27787096719784954,
+          "median_rre": 1.1842570250136706
+        },
+        "absolute-42": {
+          "n": 2918,
+          "main": 2865,
+          "strict": 2404,
+          "main_pct": 98.18368745716243,
+          "strict_pct": 82.38519533927348,
+          "median_rte": 0.2734891206474013,
+          "median_rre": 1.1778649834864987
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k03-to-k02",
+      "complete": true,
+      "done": 3562,
+      "planned": 3562,
+      "official_radius": {
+        "baseline": {
+          "n": 2827,
+          "main": 2740,
+          "strict": 2426,
+          "main_pct": 96.92253272019809,
+          "strict_pct": 85.81535196321188,
+          "median_rte": 0.25605975234578343,
+          "median_rre": 1.0788067190640123
+        },
+        "memory-42": {
+          "n": 2827,
+          "main": 2775,
+          "strict": 2484,
+          "main_pct": 98.16059426954368,
+          "strict_pct": 87.86699681641316,
+          "median_rte": 0.24090308592704082,
+          "median_rre": 1.005873963638864
+        },
+        "absolute-42": {
+          "n": 2827,
+          "main": 2779,
+          "strict": 2491,
+          "main_pct": 98.30208701804033,
+          "strict_pct": 88.11460912628228,
+          "median_rte": 0.24030235820907167,
+          "median_rre": 0.9992234404969382
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 2827,
+          "main": 2740,
+          "strict": 2426,
+          "main_pct": 96.92253272019809,
+          "strict_pct": 85.81535196321188,
+          "median_rte": 0.25605975234578343,
+          "median_rre": 1.0788067190640123
+        },
+        "memory-42": {
+          "n": 2827,
+          "main": 2775,
+          "strict": 2484,
+          "main_pct": 98.16059426954368,
+          "strict_pct": 87.86699681641316,
+          "median_rte": 0.24090308592704082,
+          "median_rre": 1.005873963638864
+        },
+        "absolute-42": {
+          "n": 2827,
+          "main": 2779,
+          "strict": 2491,
+          "main_pct": 98.30208701804033,
+          "strict_pct": 88.11460912628228,
+          "median_rte": 0.24030235820907167,
+          "median_rre": 0.9992234404969382
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k03-to-k04",
+      "complete": true,
+      "done": 3562,
+      "planned": 3562,
+      "official_radius": {
+        "baseline": {
+          "n": 2373,
+          "main": 2292,
+          "strict": 2091,
+          "main_pct": 96.5865992414665,
+          "strict_pct": 88.11630847029078,
+          "median_rte": 0.2991344032087215,
+          "median_rre": 1.0894005534825733
+        },
+        "memory-42": {
+          "n": 2373,
+          "main": 2301,
+          "strict": 2089,
+          "main_pct": 96.96586599241466,
+          "strict_pct": 88.03202697008007,
+          "median_rte": 0.2880420317357792,
+          "median_rre": 1.0666372277729959
+        },
+        "absolute-42": {
+          "n": 2373,
+          "main": 2302,
+          "strict": 2100,
+          "main_pct": 97.00800674252001,
+          "strict_pct": 88.49557522123894,
+          "median_rte": 0.2852969463285373,
+          "median_rre": 1.060583658746677
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 2373,
+          "main": 2292,
+          "strict": 2091,
+          "main_pct": 96.5865992414665,
+          "strict_pct": 88.11630847029078,
+          "median_rte": 0.2991344032087215,
+          "median_rre": 1.0894005534825733
+        },
+        "memory-42": {
+          "n": 2373,
+          "main": 2301,
+          "strict": 2089,
+          "main_pct": 96.96586599241466,
+          "strict_pct": 88.03202697008007,
+          "median_rte": 0.2880420317357792,
+          "median_rre": 1.0666372277729959
+        },
+        "absolute-42": {
+          "n": 2373,
+          "main": 2302,
+          "strict": 2100,
+          "main_pct": 97.00800674252001,
+          "strict_pct": 88.49557522123894,
+          "median_rte": 0.2852969463285373,
+          "median_rre": 1.060583658746677
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k04-to-k01",
+      "complete": true,
+      "done": 1519,
+      "planned": 1519,
+      "official_radius": {
+        "baseline": {
+          "n": 1395,
+          "main": 1365,
+          "strict": 1299,
+          "main_pct": 97.84946236559139,
+          "strict_pct": 93.11827956989248,
+          "median_rte": 0.2294680851979086,
+          "median_rre": 0.9368199797452184
+        },
+        "memory-42": {
+          "n": 1395,
+          "main": 1366,
+          "strict": 1308,
+          "main_pct": 97.92114695340501,
+          "strict_pct": 93.76344086021506,
+          "median_rte": 0.22194631459373182,
+          "median_rre": 0.9110613861602572
+        },
+        "absolute-42": {
+          "n": 1395,
+          "main": 1366,
+          "strict": 1309,
+          "main_pct": 97.92114695340501,
+          "strict_pct": 93.83512544802868,
+          "median_rte": 0.21962948320756334,
+          "median_rre": 0.9067799375798063
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1395,
+          "main": 1365,
+          "strict": 1299,
+          "main_pct": 97.84946236559139,
+          "strict_pct": 93.11827956989248,
+          "median_rte": 0.2294680851979086,
+          "median_rre": 0.9368199797452184
+        },
+        "memory-42": {
+          "n": 1395,
+          "main": 1366,
+          "strict": 1308,
+          "main_pct": 97.92114695340501,
+          "strict_pct": 93.76344086021506,
+          "median_rte": 0.22194631459373182,
+          "median_rre": 0.9110613861602572
+        },
+        "absolute-42": {
+          "n": 1395,
+          "main": 1366,
+          "strict": 1309,
+          "main_pct": 97.92114695340501,
+          "strict_pct": 93.83512544802868,
+          "median_rte": 0.21962948320756334,
+          "median_rre": 0.9067799375798063
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k04-to-k02",
+      "complete": true,
+      "done": 1519,
+      "planned": 1519,
+      "official_radius": {
+        "baseline": {
+          "n": 1449,
+          "main": 1364,
+          "strict": 1283,
+          "main_pct": 94.13388543823326,
+          "strict_pct": 88.54382332643202,
+          "median_rte": 0.23759992154269305,
+          "median_rre": 0.9173930515591224
+        },
+        "memory-42": {
+          "n": 1449,
+          "main": 1371,
+          "strict": 1304,
+          "main_pct": 94.61697722567288,
+          "strict_pct": 89.99309868875086,
+          "median_rte": 0.22227099139204648,
+          "median_rre": 0.8764731388452521
+        },
+        "absolute-42": {
+          "n": 1449,
+          "main": 1371,
+          "strict": 1304,
+          "main_pct": 94.61697722567288,
+          "strict_pct": 89.99309868875086,
+          "median_rte": 0.21952810593027702,
+          "median_rre": 0.8688268934310759
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1449,
+          "main": 1364,
+          "strict": 1283,
+          "main_pct": 94.13388543823326,
+          "strict_pct": 88.54382332643202,
+          "median_rte": 0.23759992154269305,
+          "median_rre": 0.9173930515591224
+        },
+        "memory-42": {
+          "n": 1449,
+          "main": 1371,
+          "strict": 1304,
+          "main_pct": 94.61697722567288,
+          "strict_pct": 89.99309868875086,
+          "median_rte": 0.22227099139204648,
+          "median_rre": 0.8764731388452521
+        },
+        "absolute-42": {
+          "n": 1449,
+          "main": 1371,
+          "strict": 1304,
+          "main_pct": 94.61697722567288,
+          "strict_pct": 89.99309868875086,
+          "median_rte": 0.21952810593027702,
+          "median_rre": 0.8688268934310759
+        }
+      }
+    },
+    {
+      "scene": "wild-karawatha-k04-to-k03",
+      "complete": true,
+      "done": 1519,
+      "planned": 1519,
+      "official_radius": {
+        "baseline": {
+          "n": 1471,
+          "main": 1449,
+          "strict": 1330,
+          "main_pct": 98.50441876274643,
+          "strict_pct": 90.41468388851122,
+          "median_rte": 0.2744476129255893,
+          "median_rre": 1.1236067853271545
+        },
+        "memory-42": {
+          "n": 1471,
+          "main": 1452,
+          "strict": 1340,
+          "main_pct": 98.70836165873556,
+          "strict_pct": 91.09449354180829,
+          "median_rte": 0.26054847053867014,
+          "median_rre": 1.0668876058914456
+        },
+        "absolute-42": {
+          "n": 1471,
+          "main": 1456,
+          "strict": 1348,
+          "main_pct": 98.98028552005438,
+          "strict_pct": 91.63834126444596,
+          "median_rte": 0.25889596281166666,
+          "median_rre": 1.0617473409600136
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1471,
+          "main": 1449,
+          "strict": 1330,
+          "main_pct": 98.50441876274643,
+          "strict_pct": 90.41468388851122,
+          "median_rte": 0.2744476129255893,
+          "median_rre": 1.1236067853271545
+        },
+        "memory-42": {
+          "n": 1471,
+          "main": 1452,
+          "strict": 1340,
+          "main_pct": 98.70836165873556,
+          "strict_pct": 91.09449354180829,
+          "median_rte": 0.26054847053867014,
+          "median_rre": 1.0668876058914456
+        },
+        "absolute-42": {
+          "n": 1471,
+          "main": 1456,
+          "strict": 1348,
+          "main_pct": 98.98028552005438,
+          "strict_pct": 91.63834126444596,
+          "median_rte": 0.25889596281166666,
+          "median_rre": 1.0617473409600136
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v01-to-v02",
+      "complete": true,
+      "done": 1438,
+      "planned": 1438,
+      "official_radius": {
+        "baseline": {
+          "n": 1438,
+          "main": 1438,
+          "strict": 1432,
+          "main_pct": 100.0,
+          "strict_pct": 99.58275382475661,
+          "median_rte": 0.1781967772109479,
+          "median_rre": 0.8429121257145442
+        },
+        "memory-42": {
+          "n": 1438,
+          "main": 1438,
+          "strict": 1435,
+          "main_pct": 100.0,
+          "strict_pct": 99.7913769123783,
+          "median_rte": 0.17191952377513514,
+          "median_rre": 0.8032653475869042
+        },
+        "absolute-42": {
+          "n": 1438,
+          "main": 1438,
+          "strict": 1435,
+          "main_pct": 100.0,
+          "strict_pct": 99.7913769123783,
+          "median_rte": 0.17117022250963515,
+          "median_rre": 0.8019837787733237
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1438,
+          "main": 1438,
+          "strict": 1432,
+          "main_pct": 100.0,
+          "strict_pct": 99.58275382475661,
+          "median_rte": 0.1781967772109479,
+          "median_rre": 0.8429121257145442
+        },
+        "memory-42": {
+          "n": 1438,
+          "main": 1438,
+          "strict": 1435,
+          "main_pct": 100.0,
+          "strict_pct": 99.7913769123783,
+          "median_rte": 0.17191952377513514,
+          "median_rre": 0.8032653475869042
+        },
+        "absolute-42": {
+          "n": 1438,
+          "main": 1438,
+          "strict": 1435,
+          "main_pct": 100.0,
+          "strict_pct": 99.7913769123783,
+          "median_rte": 0.17117022250963515,
+          "median_rre": 0.8019837787733237
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v01-to-v03",
+      "complete": true,
+      "done": 1438,
+      "planned": 1438,
+      "official_radius": {
+        "baseline": {
+          "n": 1435,
+          "main": 1435,
+          "strict": 1312,
+          "main_pct": 100.0,
+          "strict_pct": 91.42857142857143,
+          "median_rte": 0.24599195131490034,
+          "median_rre": 1.2435595493638179
+        },
+        "memory-42": {
+          "n": 1435,
+          "main": 1435,
+          "strict": 1337,
+          "main_pct": 100.0,
+          "strict_pct": 93.17073170731707,
+          "median_rte": 0.2562043467300451,
+          "median_rre": 1.1760218011389691
+        },
+        "absolute-42": {
+          "n": 1435,
+          "main": 1435,
+          "strict": 1335,
+          "main_pct": 100.0,
+          "strict_pct": 93.03135888501743,
+          "median_rte": 0.25648025440205885,
+          "median_rre": 1.1644015149454183
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1435,
+          "main": 1435,
+          "strict": 1312,
+          "main_pct": 100.0,
+          "strict_pct": 91.42857142857143,
+          "median_rte": 0.24599195131490034,
+          "median_rre": 1.2435595493638179
+        },
+        "memory-42": {
+          "n": 1435,
+          "main": 1435,
+          "strict": 1337,
+          "main_pct": 100.0,
+          "strict_pct": 93.17073170731707,
+          "median_rte": 0.2562043467300451,
+          "median_rre": 1.1760218011389691
+        },
+        "absolute-42": {
+          "n": 1435,
+          "main": 1435,
+          "strict": 1335,
+          "main_pct": 100.0,
+          "strict_pct": 93.03135888501743,
+          "median_rte": 0.25648025440205885,
+          "median_rre": 1.1644015149454183
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v01-to-v04",
+      "complete": true,
+      "done": 1438,
+      "planned": 1438,
+      "official_radius": {
+        "baseline": {
+          "n": 1428,
+          "main": 1428,
+          "strict": 1396,
+          "main_pct": 100.0,
+          "strict_pct": 97.75910364145658,
+          "median_rte": 0.20366451086464804,
+          "median_rre": 0.9067107282706777
+        },
+        "memory-42": {
+          "n": 1428,
+          "main": 1428,
+          "strict": 1407,
+          "main_pct": 100.0,
+          "strict_pct": 98.52941176470588,
+          "median_rte": 0.2041692542009203,
+          "median_rre": 0.879916830294446
+        },
+        "absolute-42": {
+          "n": 1428,
+          "main": 1428,
+          "strict": 1406,
+          "main_pct": 100.0,
+          "strict_pct": 98.4593837535014,
+          "median_rte": 0.2038573391021954,
+          "median_rre": 0.8757120627063755
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1428,
+          "main": 1428,
+          "strict": 1396,
+          "main_pct": 100.0,
+          "strict_pct": 97.75910364145658,
+          "median_rte": 0.20366451086464804,
+          "median_rre": 0.9067107282706777
+        },
+        "memory-42": {
+          "n": 1428,
+          "main": 1428,
+          "strict": 1407,
+          "main_pct": 100.0,
+          "strict_pct": 98.52941176470588,
+          "median_rte": 0.2041692542009203,
+          "median_rre": 0.879916830294446
+        },
+        "absolute-42": {
+          "n": 1428,
+          "main": 1428,
+          "strict": 1406,
+          "main_pct": 100.0,
+          "strict_pct": 98.4593837535014,
+          "median_rte": 0.2038573391021954,
+          "median_rre": 0.8757120627063755
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v02-to-v01",
+      "complete": true,
+      "done": 1421,
+      "planned": 1421,
+      "official_radius": {
+        "baseline": {
+          "n": 1421,
+          "main": 1421,
+          "strict": 1415,
+          "main_pct": 100.0,
+          "strict_pct": 99.57776213933849,
+          "median_rte": 0.1794079219228714,
+          "median_rre": 0.8613089775591766
+        },
+        "memory-42": {
+          "n": 1421,
+          "main": 1421,
+          "strict": 1417,
+          "main_pct": 100.0,
+          "strict_pct": 99.71850809289234,
+          "median_rte": 0.17405517368228168,
+          "median_rre": 0.809594064777494
+        },
+        "absolute-42": {
+          "n": 1421,
+          "main": 1421,
+          "strict": 1417,
+          "main_pct": 100.0,
+          "strict_pct": 99.71850809289234,
+          "median_rte": 0.1734573216980789,
+          "median_rre": 0.8054916146384995
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1421,
+          "main": 1421,
+          "strict": 1415,
+          "main_pct": 100.0,
+          "strict_pct": 99.57776213933849,
+          "median_rte": 0.1794079219228714,
+          "median_rre": 0.8613089775591766
+        },
+        "memory-42": {
+          "n": 1421,
+          "main": 1421,
+          "strict": 1417,
+          "main_pct": 100.0,
+          "strict_pct": 99.71850809289234,
+          "median_rte": 0.17405517368228168,
+          "median_rre": 0.809594064777494
+        },
+        "absolute-42": {
+          "n": 1421,
+          "main": 1421,
+          "strict": 1417,
+          "main_pct": 100.0,
+          "strict_pct": 99.71850809289234,
+          "median_rte": 0.1734573216980789,
+          "median_rre": 0.8054916146384995
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v02-to-v03",
+      "complete": true,
+      "done": 1421,
+      "planned": 1421,
+      "official_radius": {
+        "baseline": {
+          "n": 1421,
+          "main": 1420,
+          "strict": 1207,
+          "main_pct": 99.92962702322308,
+          "strict_pct": 84.94018296973962,
+          "median_rte": 0.31621904187950983,
+          "median_rre": 1.4156294513536156
+        },
+        "memory-42": {
+          "n": 1421,
+          "main": 1421,
+          "strict": 1218,
+          "main_pct": 100.0,
+          "strict_pct": 85.71428571428571,
+          "median_rte": 0.3097348087891781,
+          "median_rre": 1.3802954880879812
+        },
+        "absolute-42": {
+          "n": 1421,
+          "main": 1421,
+          "strict": 1224,
+          "main_pct": 100.0,
+          "strict_pct": 86.13652357494722,
+          "median_rte": 0.3090662955922579,
+          "median_rre": 1.3730447484932835
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1421,
+          "main": 1420,
+          "strict": 1207,
+          "main_pct": 99.92962702322308,
+          "strict_pct": 84.94018296973962,
+          "median_rte": 0.31621904187950983,
+          "median_rre": 1.4156294513536156
+        },
+        "memory-42": {
+          "n": 1421,
+          "main": 1421,
+          "strict": 1218,
+          "main_pct": 100.0,
+          "strict_pct": 85.71428571428571,
+          "median_rte": 0.3097348087891781,
+          "median_rre": 1.3802954880879812
+        },
+        "absolute-42": {
+          "n": 1421,
+          "main": 1421,
+          "strict": 1224,
+          "main_pct": 100.0,
+          "strict_pct": 86.13652357494722,
+          "median_rte": 0.3090662955922579,
+          "median_rre": 1.3730447484932835
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v02-to-v04",
+      "complete": true,
+      "done": 1421,
+      "planned": 1421,
+      "official_radius": {
+        "baseline": {
+          "n": 1412,
+          "main": 1403,
+          "strict": 1362,
+          "main_pct": 99.36260623229462,
+          "strict_pct": 96.45892351274787,
+          "median_rte": 0.22549720865959755,
+          "median_rre": 0.9599121337208664
+        },
+        "memory-42": {
+          "n": 1412,
+          "main": 1407,
+          "strict": 1379,
+          "main_pct": 99.64589235127478,
+          "strict_pct": 97.66288951841359,
+          "median_rte": 0.22569175020639312,
+          "median_rre": 0.8860252382133003
+        },
+        "absolute-42": {
+          "n": 1412,
+          "main": 1408,
+          "strict": 1381,
+          "main_pct": 99.71671388101983,
+          "strict_pct": 97.80453257790369,
+          "median_rte": 0.2245634153931385,
+          "median_rre": 0.8841187152054905
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1412,
+          "main": 1403,
+          "strict": 1362,
+          "main_pct": 99.36260623229462,
+          "strict_pct": 96.45892351274787,
+          "median_rte": 0.22549720865959755,
+          "median_rre": 0.9599121337208664
+        },
+        "memory-42": {
+          "n": 1412,
+          "main": 1407,
+          "strict": 1379,
+          "main_pct": 99.64589235127478,
+          "strict_pct": 97.66288951841359,
+          "median_rte": 0.22569175020639312,
+          "median_rre": 0.8860252382133003
+        },
+        "absolute-42": {
+          "n": 1412,
+          "main": 1408,
+          "strict": 1381,
+          "main_pct": 99.71671388101983,
+          "strict_pct": 97.80453257790369,
+          "median_rte": 0.2245634153931385,
+          "median_rre": 0.8841187152054905
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v03-to-v01",
+      "complete": true,
+      "done": 1834,
+      "planned": 1834,
+      "official_radius": {
+        "baseline": {
+          "n": 1749,
+          "main": 1747,
+          "strict": 1528,
+          "main_pct": 99.88564894225271,
+          "strict_pct": 87.3642081189251,
+          "median_rte": 0.27122296339993296,
+          "median_rre": 1.2674298929434633
+        },
+        "memory-42": {
+          "n": 1749,
+          "main": 1748,
+          "strict": 1528,
+          "main_pct": 99.94282447112636,
+          "strict_pct": 87.3642081189251,
+          "median_rte": 0.2689504889602164,
+          "median_rre": 1.2596556731615567
+        },
+        "absolute-42": {
+          "n": 1749,
+          "main": 1748,
+          "strict": 1531,
+          "main_pct": 99.94282447112636,
+          "strict_pct": 87.53573470554602,
+          "median_rte": 0.2662650419193371,
+          "median_rre": 1.2542125396763177
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1749,
+          "main": 1747,
+          "strict": 1528,
+          "main_pct": 99.88564894225271,
+          "strict_pct": 87.3642081189251,
+          "median_rte": 0.27122296339993296,
+          "median_rre": 1.2674298929434633
+        },
+        "memory-42": {
+          "n": 1749,
+          "main": 1748,
+          "strict": 1528,
+          "main_pct": 99.94282447112636,
+          "strict_pct": 87.3642081189251,
+          "median_rte": 0.2689504889602164,
+          "median_rre": 1.2596556731615567
+        },
+        "absolute-42": {
+          "n": 1749,
+          "main": 1748,
+          "strict": 1531,
+          "main_pct": 99.94282447112636,
+          "strict_pct": 87.53573470554602,
+          "median_rte": 0.2662650419193371,
+          "median_rre": 1.2542125396763177
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v03-to-v02",
+      "complete": true,
+      "done": 1834,
+      "planned": 1834,
+      "official_radius": {
+        "baseline": {
+          "n": 1747,
+          "main": 1745,
+          "strict": 1523,
+          "main_pct": 99.88551803091013,
+          "strict_pct": 87.17801946193474,
+          "median_rte": 0.3011822210251025,
+          "median_rre": 1.330955172182122
+        },
+        "memory-42": {
+          "n": 1747,
+          "main": 1746,
+          "strict": 1535,
+          "main_pct": 99.94275901545507,
+          "strict_pct": 87.86491127647396,
+          "median_rte": 0.298452083644404,
+          "median_rre": 1.3177075273737717
+        },
+        "absolute-42": {
+          "n": 1747,
+          "main": 1746,
+          "strict": 1537,
+          "main_pct": 99.94275901545507,
+          "strict_pct": 87.97939324556383,
+          "median_rte": 0.29729717498888925,
+          "median_rre": 1.310174859565889
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1747,
+          "main": 1745,
+          "strict": 1523,
+          "main_pct": 99.88551803091013,
+          "strict_pct": 87.17801946193474,
+          "median_rte": 0.3011822210251025,
+          "median_rre": 1.330955172182122
+        },
+        "memory-42": {
+          "n": 1747,
+          "main": 1746,
+          "strict": 1535,
+          "main_pct": 99.94275901545507,
+          "strict_pct": 87.86491127647396,
+          "median_rte": 0.298452083644404,
+          "median_rre": 1.3177075273737717
+        },
+        "absolute-42": {
+          "n": 1747,
+          "main": 1746,
+          "strict": 1537,
+          "main_pct": 99.94275901545507,
+          "strict_pct": 87.97939324556383,
+          "median_rte": 0.29729717498888925,
+          "median_rre": 1.310174859565889
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v03-to-v04",
+      "complete": true,
+      "done": 1834,
+      "planned": 1834,
+      "official_radius": {
+        "baseline": {
+          "n": 1752,
+          "main": 1737,
+          "strict": 1503,
+          "main_pct": 99.14383561643835,
+          "strict_pct": 85.78767123287672,
+          "median_rte": 0.3021456266067172,
+          "median_rre": 1.3476221587529682
+        },
+        "memory-42": {
+          "n": 1752,
+          "main": 1742,
+          "strict": 1510,
+          "main_pct": 99.42922374429224,
+          "strict_pct": 86.18721461187215,
+          "median_rte": 0.3040765848425465,
+          "median_rre": 1.3617638085284582
+        },
+        "absolute-42": {
+          "n": 1752,
+          "main": 1744,
+          "strict": 1514,
+          "main_pct": 99.54337899543378,
+          "strict_pct": 86.41552511415524,
+          "median_rte": 0.30247020161560534,
+          "median_rre": 1.356313129922328
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1752,
+          "main": 1737,
+          "strict": 1503,
+          "main_pct": 99.14383561643835,
+          "strict_pct": 85.78767123287672,
+          "median_rte": 0.3021456266067172,
+          "median_rre": 1.3476221587529682
+        },
+        "memory-42": {
+          "n": 1752,
+          "main": 1742,
+          "strict": 1510,
+          "main_pct": 99.42922374429224,
+          "strict_pct": 86.18721461187215,
+          "median_rte": 0.3040765848425465,
+          "median_rre": 1.3617638085284582
+        },
+        "absolute-42": {
+          "n": 1752,
+          "main": 1744,
+          "strict": 1514,
+          "main_pct": 99.54337899543378,
+          "strict_pct": 86.41552511415524,
+          "median_rte": 0.30247020161560534,
+          "median_rre": 1.356313129922328
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v04-to-v01",
+      "complete": true,
+      "done": 1702,
+      "planned": 1702,
+      "official_radius": {
+        "baseline": {
+          "n": 1652,
+          "main": 1641,
+          "strict": 1575,
+          "main_pct": 99.33414043583535,
+          "strict_pct": 95.33898305084746,
+          "median_rte": 0.20767057005541184,
+          "median_rre": 0.9237817013788017
+        },
+        "memory-42": {
+          "n": 1652,
+          "main": 1647,
+          "strict": 1602,
+          "main_pct": 99.69733656174334,
+          "strict_pct": 96.97336561743342,
+          "median_rte": 0.20455501815328198,
+          "median_rre": 0.8551171820346255
+        },
+        "absolute-42": {
+          "n": 1652,
+          "main": 1648,
+          "strict": 1604,
+          "main_pct": 99.75786924939467,
+          "strict_pct": 97.09443099273608,
+          "median_rte": 0.2044914056720012,
+          "median_rre": 0.8539241182763969
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1652,
+          "main": 1641,
+          "strict": 1575,
+          "main_pct": 99.33414043583535,
+          "strict_pct": 95.33898305084746,
+          "median_rte": 0.20767057005541184,
+          "median_rre": 0.9237817013788017
+        },
+        "memory-42": {
+          "n": 1652,
+          "main": 1647,
+          "strict": 1602,
+          "main_pct": 99.69733656174334,
+          "strict_pct": 96.97336561743342,
+          "median_rte": 0.20455501815328198,
+          "median_rre": 0.8551171820346255
+        },
+        "absolute-42": {
+          "n": 1652,
+          "main": 1648,
+          "strict": 1604,
+          "main_pct": 99.75786924939467,
+          "strict_pct": 97.09443099273608,
+          "median_rte": 0.2044914056720012,
+          "median_rre": 0.8539241182763969
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v04-to-v02",
+      "complete": true,
+      "done": 1702,
+      "planned": 1702,
+      "official_radius": {
+        "baseline": {
+          "n": 1656,
+          "main": 1645,
+          "strict": 1592,
+          "main_pct": 99.33574879227054,
+          "strict_pct": 96.13526570048309,
+          "median_rte": 0.2192713466897584,
+          "median_rre": 0.9732878040029322
+        },
+        "memory-42": {
+          "n": 1656,
+          "main": 1651,
+          "strict": 1613,
+          "main_pct": 99.69806763285024,
+          "strict_pct": 97.40338164251207,
+          "median_rte": 0.2150701636635412,
+          "median_rre": 0.9042079925887254
+        },
+        "absolute-42": {
+          "n": 1656,
+          "main": 1652,
+          "strict": 1614,
+          "main_pct": 99.7584541062802,
+          "strict_pct": 97.46376811594203,
+          "median_rte": 0.21512596298681147,
+          "median_rre": 0.90453503017931
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1656,
+          "main": 1645,
+          "strict": 1592,
+          "main_pct": 99.33574879227054,
+          "strict_pct": 96.13526570048309,
+          "median_rte": 0.2192713466897584,
+          "median_rre": 0.9732878040029322
+        },
+        "memory-42": {
+          "n": 1656,
+          "main": 1651,
+          "strict": 1613,
+          "main_pct": 99.69806763285024,
+          "strict_pct": 97.40338164251207,
+          "median_rte": 0.2150701636635412,
+          "median_rre": 0.9042079925887254
+        },
+        "absolute-42": {
+          "n": 1656,
+          "main": 1652,
+          "strict": 1614,
+          "main_pct": 99.7584541062802,
+          "strict_pct": 97.46376811594203,
+          "median_rte": 0.21512596298681147,
+          "median_rre": 0.90453503017931
+        }
+      }
+    },
+    {
+      "scene": "wild-venman-v04-to-v03",
+      "complete": true,
+      "done": 1702,
+      "planned": 1702,
+      "official_radius": {
+        "baseline": {
+          "n": 1692,
+          "main": 1676,
+          "strict": 1396,
+          "main_pct": 99.05437352245863,
+          "strict_pct": 82.50591016548464,
+          "median_rte": 0.30282209626068957,
+          "median_rre": 1.4044563378514026
+        },
+        "memory-42": {
+          "n": 1692,
+          "main": 1680,
+          "strict": 1430,
+          "main_pct": 99.29078014184397,
+          "strict_pct": 84.51536643026004,
+          "median_rte": 0.3043491604609021,
+          "median_rre": 1.356981776354405
+        },
+        "absolute-42": {
+          "n": 1692,
+          "main": 1680,
+          "strict": 1438,
+          "main_pct": 99.29078014184397,
+          "strict_pct": 84.98817966903073,
+          "median_rte": 0.30259886634587685,
+          "median_rre": 1.356870878219675
+        }
+      },
+      "official_disjoint": {
+        "baseline": {
+          "n": 1692,
+          "main": 1676,
+          "strict": 1396,
+          "main_pct": 99.05437352245863,
+          "strict_pct": 82.50591016548464,
+          "median_rte": 0.30282209626068957,
+          "median_rre": 1.4044563378514026
+        },
+        "memory-42": {
+          "n": 1692,
+          "main": 1680,
+          "strict": 1430,
+          "main_pct": 99.29078014184397,
+          "strict_pct": 84.51536643026004,
+          "median_rte": 0.3043491604609021,
+          "median_rre": 1.356981776354405
+        },
+        "absolute-42": {
+          "n": 1692,
+          "main": 1680,
+          "strict": 1438,
+          "main_pct": 99.29078014184397,
+          "strict_pct": 84.98817966903073,
+          "median_rte": 0.30259886634587685,
+          "median_rre": 1.356870878219675
+        }
+      }
+    }
+  ],
+  "stop": null
+}

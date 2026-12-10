@@ -1,0 +1,23 @@
+{
+  "name": "Independent history GeoTransformer with internal temporal attention and retained current evidence",
+  "output": "/output/hotfloc/geotransformer-memory-v1",
+  "samford_source": "/output/hotfloc/spatial-memory-geometry-v3",
+  "qcat_source": "/output/hotfloc/cross-scene-hard-validation-v1",
+  "model": {"fine_dim": 128, "temporal_bound": 0.1, "fine_bound": 0.1, "spatial_scale_m": 8.0},
+  "budget": {"coarse_nodes": 128, "fine_points": 2048, "coarse_pairs": 64, "loss_pairs": 16},
+  "solver": {"history_mass": 1.0, "acceptance_radius": 1.6, "refinements": 5},
+  "seed": 42,
+  "updates": 200,
+  "accumulate": 2,
+  "evaluate_every": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "coarse_loss_weight": 0.1,
+  "training": "Samford spatially isolated train/validation only. Same initialization, query order and history slot for memory and current-only. All causal past3 observations retained, never GT filtered. One history slot per training query draw; validation averages all slots per query. No-history queries remain in registration evaluation and are excluded from history-loss denominator.",
+  "selection": "Lowest mean validation fine OT NLL +0.1 coarse geometry surrogate, including step0. Fine validation uses frozen untrained history-pair proposals, not moving TopK. No registration metric or QCAT output selects weights.",
+  "architecture": "A physically separate frozen copy of original GeoTransformer for history->reference. Insert temporal attention to read current map-conditioned features immediately before final cross block; coarse outputs feed historical fine descriptors through trainable point-to-node gathered context. The original current encoder, GeoTransformer, matching scores, correspondences and pose remain untouched.",
+  "fusion": "Keep raw original current output and original pose hypothesis. Historical points become separate correspondences in current coordinates via predicted H->C only. Fixed frame-balanced robust consensus solver, exact pair deduplication within each group, original hypothesis always included, same rules for all arms. No external GT fallback or learned system gate. Preserving candidates does not guarantee non-degradation.",
+  "controls": ["baseline", "untrained-history", "trained-memory", "trained-current-only", "trained-memory-repeat-current", "trained-memory-no-temporal"],
+  "scope": "Offline submap development experiment; Samford and QCAT have been inspected previously, not blind tests. No new downloads, external odometry or encoder fine-tuning. Stop new evaluation if trained-memory introduces a new original-success error above10m; seal completed chronological prefix and audit."
+}

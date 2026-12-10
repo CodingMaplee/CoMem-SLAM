@@ -1,0 +1,16 @@
+{
+  "output": "/output/hotfloc/v1-objective-aligned-fusion-v1",
+  "parent": "/output/hotfloc/v1-joint-convergence-v1",
+  "arms": ["memory-original", "memory-balanced"],
+  "scenes_in_order": ["samford-validation", "samford-test", "qcat"],
+  "expected_queries": {"samford-validation": 208, "samford-test": 250, "qcat": 753},
+  "solvers": {
+    "fixed5": {"mode": "fixed", "refinements": 5},
+    "fixed20": {"mode": "fixed", "refinements": 20},
+    "adaptive": {"mode": "adaptive", "min_refinements": 5, "max_refinements": 20, "translation_tolerance": 0.0001, "rotation_tolerance_deg": 0.001, "patience": 2}
+  },
+  "monotonic_tolerance": 1e-12,
+  "scope": "Use exactly the2422 previously audited correspondence caches and original seed poses for two frozen seed42 models. Change hard-inlier weighted SVD to MM/IRLS with weights w*max(1-d^2/1.6^2,0), the tangent of the unchanged squared consensus score. Keep deduplication, history mass, score, candidate ordering, initial+terminal candidates only and1e-12 tie rule. No learned gate, model inference, training, downloads, active backend replacement, Git staging, commit or push. Native LGR remains5 in the frozen caches.",
+  "preregistration": "Run208 Samford validation first, then250 spatial test, then753 QCAT with unchanged weights and convergence tolerances. Compare fixed5 against oldfixed5, fixed20 against oldfixed20 and adaptive against oldadaptive. These are matched iteration caps, not guaranteed equal wall time or actual iterations. QCAT is previously inspected development data. Do not tune on test outcomes or choose steps using truth.",
+  "stopping": "After recording all variants for a query, stop if any new solver gives RTE>10m while original HOTFLoc OR either matched model's prior fixed5/fixed20 control succeeded. Preserve the completed prefix and ask the user. Stop on cache identity or candidate preservation failure. Read-only diagnosis and archiving may continue."
+}

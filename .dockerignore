@@ -1,0 +1,11 @@
+.git
+records
+results
+docs
+paper
+datasets
+outputs
+weights
+third_party/HOTFLoc/weights
+third_party/HOTFLoc/data
+**/__pycache__

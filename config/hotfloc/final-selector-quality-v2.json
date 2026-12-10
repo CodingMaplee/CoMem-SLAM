@@ -1,0 +1,22 @@
+{
+  "output": "/output/hotfloc/final-selector-quality-v2",
+  "parent": "/output/hotfloc/final-memory-selector-v1",
+  "new_development": "/output/hotfloc/selector-hard-dev-v2",
+  "model": {"dim": 256, "hidden_dim": 64, "spectral_dim": 896, "spatial_dim": 3, "residual_bound": 4.0},
+  "seeds": [42, 43, 44],
+  "modes": ["memory", "current-only"],
+  "objectives": {"binary": 0.0, "success-quality": 0.25},
+  "updates": 200,
+  "evaluate_every": 20,
+  "batch_size": 16,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "loss": {"distillation_weight": 0.05, "residual_weight": 0.001},
+  "data_gate": {"minimum_recoverable_new_failures": 3, "minimum_records_with_recoverable_failures": 2},
+  "checkpoint_selection": "Earliest minimum validation composite loss, including0, macro-averaged over the four predeclared groups Samford208,K01,K02,K04. Evaluate the same natural69+208 queries for both objectives and both modes; no outcome-selected validation denominator. These are development scores, never final-test scores.",
+  "batches": "Reuse exact frozenV1 seed-specific200 batches (8hard+8easy) from Samford352, paired across objectives/modes. New forest ground inputs never enter training. Keep original validation regression cases out of training.",
+  "quality": "Only within native successful candidates: prefer at least one actual strict1m/2deg success above all main-only2m/5deg successes. Separate from native success/failure ranking. RTE/RRE are labels only. No threshold/weight search on this cohort.",
+  "stopping": "Binary runs are unchanged frozen-training controls with new development checkpoint selection; their previously known severe behaviour is diagnostic. If a success-quality real-history arm's newly best selected nonzero checkpoint turns an original success into over10m error in either development set, preserve the current and paired same-step controls, stop further training and ask. Do not promote a degraded checkpoint, hide it by filtering or inspect V04.",
+  "scope": "First isolated objective correction after distribution audit. Same185417paramV1 architecture, original encoder, full fixedTop20, MSGV and originalGeoTransformer/LGR remain unchanged. Explicit raw historical candidate distances and historical MSGV are future separate factors, not implemented by this quality loss. No odometry, GT inference input, candidate-pool expansion or final test access."
+}

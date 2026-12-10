@@ -1,0 +1,6 @@
+{
+  "output": "/output/hotfloc/frame-truth-anchor-v6",
+  "parent_trial": "/output/hotfloc/frame-evidence-v5",
+  "arms": ["frame-cross", "frame-within"],
+  "scope": "Matched V5 frame-only controls. Only training positive selection changes from max(existing strict poses,GT) to GT alone. Same strict-failure negative set, support guards,6788 parameters, seed42 exact zero initialization,400 draws,1024x4 observed proposals, target order,256 context,200 updates,0.003 LR, original Top20/MSGV, predicted alignment, fixed solver and immutable completed V1. No inference GT, new data, extra iterations, active replacement or Git actions."
+}

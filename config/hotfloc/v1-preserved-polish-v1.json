@@ -1,0 +1,15 @@
+{
+  "output": "/output/hotfloc/v1-preserved-polish-v1",
+  "parent": "/output/hotfloc/v1-joint-convergence-v1",
+  "stopped_prior": "/output/hotfloc/v1-objective-aligned-fusion-v1",
+  "arms": ["memory-original", "memory-balanced"],
+  "methods": {"hard20-hard5": "hard", "hard20-irls5": "consensus"},
+  "prefix_refinements": 20,
+  "polish_refinements": 5,
+  "monotonic_tolerance": 1e-12,
+  "scenes_in_order": ["samford-validation", "samford-test", "qcat"],
+  "expected_queries": {"samford-validation": 208, "samford-test": 250, "qcat": 753},
+  "scope": "User authorized retaining original solver outputs before short polish, with a matched total-budget control. Reuse the frozen hard20 candidate pools and audited correspondence caches for both seed42 models. Preserve the entire original candidate prefix verbatim, then append one terminal pose per seed after5 hard or consensus-aligned updates. Both new arms have at most25 SVD updates per seed and3 candidates per seed; hard20 reference has20 and2. Neural weights, Top20/MSGV references, evidence masses, score, tie rule and native LGR5 remain fixed. No training, model forward, downloads, active backend replacement or Git staging/commit/push.",
+  "preregistration": "Freeze before validation. Complete208 Samford validation, then250 spatial test, then753 QCAT without changing polish budget, radius or candidate selection. Compare hard20-irls5 chiefly with hard20-hard5, not only hard20. Prefix20 is computationally shared by the two experimental arms; reported algorithmic caps are25 per seed, not an end-to-end wall-time equivalence. QCAT is previously inspected development data.",
+  "stopping": "After saving both methods and both models for a query, stop on any new RTE>10m when original HOTFLoc or the same model's prior hard5/hard20 control succeeded. Preserve all results and ask the user. The stopped prior experiment and severe7545 case must remain unmodified; no continuation of that stopped protocol. Read-only audit/attribution/archiving remain allowed."
+}
